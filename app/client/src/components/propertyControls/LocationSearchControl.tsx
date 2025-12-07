@@ -118,7 +118,7 @@ function MapScriptWrapper(props: MapScriptWrapperProps) {
 
           setTitle(value);
         }}
-        placeholder="Enter location"
+        placeholder="输入位置"
         ref={props.onSearchBoxMounted}
         tabIndex={-1}
       />

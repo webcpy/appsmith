@@ -38,7 +38,7 @@ function AddTabButtonComponent({ widgetId }: any) {
       size="sm"
       startIcon="plus"
     >
-      Add tab
+      添加标签页
     </Button>
   );
 }
@@ -60,7 +60,7 @@ function TabControlComponent(props: RenderComponentProps<DroppableItem>) {
       {...props}
       deleteOption={deleteOption}
       isDelete
-      placeholder="Tab title"
+      placeholder="标签页标题"
     />
   );
 }
@@ -133,7 +133,7 @@ class TabControl extends BaseControl<ControlProps, State> {
       } catch (error) {
         appsmithTelemetry.captureException(
           {
-            message: "Tab Migration Failed",
+            message: "标签页迁移失败",
             oldData: this.props.propertyValue,
           },
           { errorName: "TabMigrationError" },

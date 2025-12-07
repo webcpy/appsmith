@@ -1,6 +1,6 @@
 {
   "name": "appsmith",
-  "version": "0.1.0",
+  "version": "1.93",
   "private": true,
   "exports": {
     "./lib/*": "./lib/*.js"
@@ -14,6 +14,7 @@
     "packages/**",
     "!packages/**/build"
   ],
+  "proxy": "http://localhost:8084",
   "scripts": {
     "start": "BROWSER=none REACT_APP_ENVIRONMENT=DEVELOPMENT REACT_APP_CLIENT_LOG_LEVEL=debug node --max_old_space_size=4096 scripts/start.js",
     "build": "./build.sh",

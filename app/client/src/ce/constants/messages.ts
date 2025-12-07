@@ -1,8 +1,8 @@
 import type { PageErrorMessageProps } from "pages/common/ErrorPages/Components/PageErrorMessage";
 
 export // TODO: Fix this the next time the file is edited
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-function createMessage(format: (...strArgs: any[]) => string, ...args: any[]) {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  function createMessage(format: (...strArgs: any[]) => string, ...args: any[]) {
   return format(...args);
 }
 
@@ -12,505 +12,504 @@ function createMessage(format: (...strArgs: any[]) => string, ...args: any[]) {
 export const APPSMITH_DISPLAY_VERSION = (edition: string, version: string) =>
   `Appsmith ${edition} ${version}`;
 export const INTERCOM_CONSENT_MESSAGE = () =>
-  `Can we have your email for better support?`;
-export const YES = () => `Yes`;
-export const ARE_YOU_SURE = () => `Are you sure?`;
-export const CHAT_WITH_US = () => `Chat with us`;
+  `为了提供更好的支持，能否提供您的邮箱？`;
+export const YES = () => `是`;
+export const ARE_YOU_SURE = () => `您确定吗？`;
+export const CHAT_WITH_US = () => `与我们聊天`;
 export const ERROR_ADD_API_INVALID_URL = () =>
-  `Unable to create API. Try adding a URL to the datasource`;
-export const ERROR_MESSAGE_NAME_EMPTY = () => `Please select a name`;
+  `无法创建 API。请尝试向数据源添加 URL`;
+export const ERROR_MESSAGE_NAME_EMPTY = () => `请选择名称`;
 export const ERROR_MESSAGE_CREATE_APPLICATION = () =>
-  `We could not create the Application`;
-export const APPLICATION_NAME_UPDATE = () => `Application name updated`;
+  `我们无法创建应用程序`;
+export const APPLICATION_NAME_UPDATE = () => `应用程序名称已更新`;
 export const ERROR_EMPTY_APPLICATION_NAME = () =>
-  `Application name can't be empty`;
-export const API_PATH_START_WITH_SLASH_ERROR = () => `Path cannot start with /`;
-export const FIELD_REQUIRED_ERROR = () => `This field is required`;
+  `应用程序名称不能为空`;
+export const API_PATH_START_WITH_SLASH_ERROR = () => `路径不能以 / 开头`;
+export const FIELD_REQUIRED_ERROR = () => `此字段为必填项`;
 export const INPUT_DEFAULT_TEXT_MAX_CHAR_ERROR = (max: number) =>
-  `Default text length must be less than or equal to ${max} characters`;
+  `默认文本长度必须小于或等于 ${max} 个字符`;
 export const INPUT_TEXT_MAX_CHAR_ERROR = (max: number) =>
-  `Input text length must be less than ${max} characters`;
+  `输入文本长度必须小于 ${max} 个字符`;
 export const INPUT_DEFAULT_TEXT_MAX_NUM_ERROR = () =>
-  `Default Text value must be less than Max number allowed`;
+  `默认文本值必须小于允许的最大数字`;
 export const INPUT_DEFAULT_TEXT_MIN_NUM_ERROR = () =>
-  `Default Text value must be greater than Min number allowed`;
+  `默认文本值必须大于允许的最小数字`;
 export const INPUT_INVALID_TYPE_ERROR = () =>
-  `Type Mismatch. Please enter a valid value`;
+  `类型不匹配。请输入有效值`;
 export const VALID_FUNCTION_NAME_ERROR = () =>
-  `Must be a valid variable name (camelCase)`;
-export const UNIQUE_NAME_ERROR = () => `Name must be unique`;
-export const NAME_SPACE_ERROR = () => `Name must not have spaces`;
+  `必须是有效的变量名（驼峰命名）`;
+export const UNIQUE_NAME_ERROR = () => `名称必须唯一`;
+export const NAME_SPACE_ERROR = () => `名称不能包含空格`;
 export const APLHANUMERIC_HYPHEN_SLASH_SPACE_ERROR = () =>
-  `Name must only contain alphanumeric characters, hyphen, slash, and space`;
+  `名称只能包含字母数字字符、连字符、斜杠和空格`;
 
-export const FORM_VALIDATION_EMPTY_EMAIL = () => `Please enter an email`;
+export const FORM_VALIDATION_EMPTY_EMAIL = () => `请输入邮箱`;
 export const FORM_VALIDATION_INVALID_EMAIL = () =>
-  `Please provide a valid email address`;
-export const ENTER_VIDEO_URL = () => `Please provide a valid url`;
-export const ENTER_AUDIO_URL = () => `Please provide a valid url`;
+  `请输入有效的邮箱地址`;
+export const ENTER_VIDEO_URL = () => `请输入有效的 URL`;
+export const ENTER_AUDIO_URL = () => `请输入有效的 URL`;
 
-export const FORM_VALIDATION_EMPTY_PASSWORD = () => `Please enter the password`;
+export const FORM_VALIDATION_EMPTY_PASSWORD = () => `请输入密码`;
 export const FORM_VALIDATION_PASSWORD_RULE = () =>
-  `Please provide a password between 8 and 48 characters`;
+  `请输入 8 到 48 个字符之间的密码`;
 export const FORM_VALIDATION_INVALID_PASSWORD = FORM_VALIDATION_PASSWORD_RULE;
 
-export const LOGIN_PAGE_EMAIL_INPUT_LABEL = () => `Email`;
-export const LOGIN_PAGE_PASSWORD_INPUT_LABEL = () => `Password`;
-export const LOGIN_PAGE_EMAIL_INPUT_PLACEHOLDER = () => `Enter your email`;
+export const LOGIN_PAGE_EMAIL_INPUT_LABEL = () => `邮箱`;
+export const LOGIN_PAGE_PASSWORD_INPUT_LABEL = () => `密码`;
+export const LOGIN_PAGE_EMAIL_INPUT_PLACEHOLDER = () => `输入您的邮箱`;
 export const LOGIN_PAGE_PASSWORD_INPUT_PLACEHOLDER = () =>
-  `Enter your password`;
+  `输入您的密码`;
 export const LOGIN_PAGE_INVALID_CREDS_ERROR = () =>
-  `It looks like you may have entered incorrect/invalid credentials. Please try again or reset password using the button below.`;
+  `您输入的凭据可能不正确/无效。请重试或使用下面的按钮重置密码。`;
 export const LOGIN_PAGE_INVALID_CREDS_FORGOT_PASSWORD_LINK = () =>
-  `Reset password`;
-export const NEW_TO_APPSMITH = () => `Don't have an account?`;
-export const LOGIN_PAGE_TITLE = () => `Sign in to your account`;
-export const LOGIN_PAGE_SUBTITLE = () => `Sign in to your account`;
+  `重置密码`;
+export const NEW_TO_APPSMITH = () => `还没有账户？`;
+export const LOGIN_PAGE_TITLE = () => `登录您的账户`;
+export const LOGIN_PAGE_SUBTITLE = () => `登录您的账户`;
 
-export const LOGIN_PAGE_LOGIN_BUTTON_TEXT = () => `Sign in`;
-export const LOGIN_PAGE_FORGOT_PASSWORD_TEXT = () => `Forgot password`;
-export const LOGIN_PAGE_REMEMBER_ME_LABEL = () => `Remember`;
-export const LOGIN_PAGE_SIGN_UP_LINK_TEXT = () => `Sign up`;
-export const SIGNUP_PAGE_TITLE = () => `Create your account`;
-export const SIGNUP_PAGE_SUBTITLE = () => `Use your workspace email`;
-export const SIGNUP_PAGE_EMAIL_INPUT_LABEL = () => `Email`;
-export const SIGNUP_PAGE_EMAIL_INPUT_PLACEHOLDER = () => `Enter your email`;
-export const SIGNUP_PAGE_NAME_INPUT_PLACEHOLDER = () => `Name`;
-export const SIGNUP_PAGE_NAME_INPUT_LABEL = () => `Name`;
-export const SIGNUP_PAGE_PASSWORD_INPUT_LABEL = () => `Password`;
+export const LOGIN_PAGE_LOGIN_BUTTON_TEXT = () => `登录`;
+export const LOGIN_PAGE_FORGOT_PASSWORD_TEXT = () => `忘记密码`;
+export const LOGIN_PAGE_REMEMBER_ME_LABEL = () => `记住我`;
+export const LOGIN_PAGE_SIGN_UP_LINK_TEXT = () => `注册`;
+export const SIGNUP_PAGE_TITLE = () => `创建您的账户`;
+export const SIGNUP_PAGE_SUBTITLE = () => `使用您的工作区邮箱`;
+export const SIGNUP_PAGE_EMAIL_INPUT_LABEL = () => `邮箱`;
+export const SIGNUP_PAGE_EMAIL_INPUT_PLACEHOLDER = () => `输入您的邮箱`;
+export const SIGNUP_PAGE_NAME_INPUT_PLACEHOLDER = () => `姓名`;
+export const SIGNUP_PAGE_NAME_INPUT_LABEL = () => `姓名`;
+export const SIGNUP_PAGE_PASSWORD_INPUT_LABEL = () => `密码`;
 export const SIGNUP_PAGE_PASSWORD_INPUT_PLACEHOLDER = () =>
-  `Enter your password`;
-export const SIGNUP_PAGE_LOGIN_LINK_TEXT = () => `Sign in`;
-export const SIGNUP_PAGE_NAME_INPUT_SUBTEXT = () => `How should we call you?`;
-export const SIGNUP_PAGE_SUBMIT_BUTTON_TEXT = () => `Sign up`;
-export const ALREADY_HAVE_AN_ACCOUNT = () => `Already have an account?`;
-export const LOOKING_TO_SELF_HOST = () => "Looking to self-host Appsmith?";
-export const VISIT_OUR_DOCS = () => "Visit our docs";
-export const ALREADY_USING_APPSMITH = () => `Already using Appsmith?`;
-export const USING_APPSMITH = () => `Using Appsmith?`;
-export const YOU_VE_ALREADY_SIGNED_INTO = () => `You've already signed into`;
+  `输入您的密码`;
+export const SIGNUP_PAGE_LOGIN_LINK_TEXT = () => `登录`;
+export const SIGNUP_PAGE_NAME_INPUT_SUBTEXT = () => `我们应该如何称呼您？`;
+export const SIGNUP_PAGE_SUBMIT_BUTTON_TEXT = () => `注册`;
+export const ALREADY_HAVE_AN_ACCOUNT = () => `已有账户？`;
+export const LOOKING_TO_SELF_HOST = () => "想要自托管 Appsmith？";
+export const VISIT_OUR_DOCS = () => "访问我们的文档";
+export const ALREADY_USING_APPSMITH = () => `已在使用的 Appsmith？`;
+export const USING_APPSMITH = () => `使用 Appsmith？`;
+export const YOU_VE_ALREADY_SIGNED_INTO = () => `您已经登录到`;
 export const SIGN_IN_TO_AN_EXISTING_ORGANISATION = () =>
-  `Sign in to an existing organisation`;
+  `登录到现有组织`;
 
 export const SIGNUP_PAGE_SUCCESS = () =>
-  `Awesome! You have successfully registered.`;
-export const SIGNUP_PAGE_SUCCESS_LOGIN_BUTTON_TEXT = () => `Login`;
+  `太棒了！您已成功注册。`;
+export const SIGNUP_PAGE_SUCCESS_LOGIN_BUTTON_TEXT = () => `登录`;
 
-export const RESET_PASSWORD_PAGE_PASSWORD_INPUT_LABEL = () => `New password`;
+export const RESET_PASSWORD_PAGE_PASSWORD_INPUT_LABEL = () => `新密码`;
 export const RESET_PASSWORD_PAGE_PASSWORD_INPUT_PLACEHOLDER = () =>
-  `New Password`;
-export const RESET_PASSWORD_LOGIN_LINK_TEXT = () => `Back to sign in`;
-export const RESET_PASSWORD_PAGE_TITLE = () => `Reset password`;
-export const RESET_PASSWORD_SUBMIT_BUTTON_TEXT = () => `Reset`;
+  `新密码`;
+export const RESET_PASSWORD_LOGIN_LINK_TEXT = () => `返回登录`;
+export const RESET_PASSWORD_PAGE_TITLE = () => `重置密码`;
+export const RESET_PASSWORD_SUBMIT_BUTTON_TEXT = () => `重置`;
 export const RESET_PASSWORD_PAGE_SUBTITLE = () =>
-  `Create a new password for your account `;
+  `为您的账户创建新密码 `;
 
 export const RESET_PASSWORD_RESET_SUCCESS = () =>
-  `Your password has been reset`; //`Your password has been reset. Please login` (see next entry));
-export const RESET_PASSWORD_RESET_SUCCESS_LOGIN_LINK = () => `Login`;
+  `您的密码已重置`; //`Your password has been reset. Please login` (see next entry));
+export const RESET_PASSWORD_RESET_SUCCESS_LOGIN_LINK = () => `登录`;
 
 export const RESET_PASSWORD_EXPIRED_TOKEN = () =>
-  `The password reset link has expired. Please try generating a new link`;
+  `密码重置链接已过期。请尝试生成新链接`;
 export const RESET_PASSWORD_INVALID_TOKEN = () =>
-  `The password reset link is invalid. Please try generating a new link`;
-export const RESET_PASSWORD_FORGOT_PASSWORD_LINK = () => `Forgot password`;
+  `密码重置链接无效。请尝试生成新链接`;
+export const RESET_PASSWORD_FORGOT_PASSWORD_LINK = () => `忘记密码`;
 
-export const FORGOT_PASSWORD_PAGE_EMAIL_INPUT_LABEL = () => `Email`;
+export const FORGOT_PASSWORD_PAGE_EMAIL_INPUT_LABEL = () => `邮箱`;
 export const FORGOT_PASSWORD_PAGE_EMAIL_INPUT_PLACEHOLDER = () =>
-  `Enter your email`;
-export const FORGOT_PASSWORD_PAGE_TITLE = () => `Reset password`;
+  `输入您的邮箱`;
+export const FORGOT_PASSWORD_PAGE_TITLE = () => `重置密码`;
 export const FORGOT_PASSWORD_PAGE_SUB_TITLE = () =>
-  `Enter the email address associated with your account`;
+  `输入与您账户关联的邮箱地址`;
 export const FORGOT_PASSWORD_PAGE_SUBTITLE = () =>
-  `We will send a reset link to the email below`;
-export const FORGOT_PASSWORD_PAGE_SUBMIT_BUTTON_TEXT = () => `Send reset link`;
+  `我们将向下面的邮箱发送重置链接`;
+export const FORGOT_PASSWORD_PAGE_SUBMIT_BUTTON_TEXT = () => `发送重置链接`;
 export const FORGOT_PASSWORD_SUCCESS_TEXT = (email: string) =>
-  `A password reset link has been sent to your email address ${email} registered with Appsmith.`;
+  `密码重置链接已发送到您在 Appsmith 注册的邮箱地址 ${email}。`;
 
-export const VERIFICATION_PENDING_TITLE = () => `Check your inbox`;
+export const VERIFICATION_PENDING_TITLE = () => `检查您的收件箱`;
 export const VERIFICATION_PENDING_BODY = () =>
-  `To finish your account setup click on the verification link we have sent in an email to `;
+  `要完成账户设置，请点击我们通过邮件发送给您的验证链接 `;
 
-export const VERIFICATION_PENDING_NOT_YOU = () => `Not you?`;
+export const VERIFICATION_PENDING_NOT_YOU = () => `不是您？`;
 
 export const VERIFICATION_PENDING_NO_EMAIL = () =>
-  `No email in your inbox or spam folder?`;
+  `收件箱或垃圾邮件文件夹中没有邮件？`;
 
-export const VERIFICATION_PENDING_RESEND_LINK = () => `Resend link`;
+export const VERIFICATION_PENDING_RESEND_LINK = () => `重新发送链接`;
 
 export const VERIFY_ERROR_ALREADY_VERIFIED_TITLE = () =>
-  `Email already verified`;
+  `邮箱已验证`;
 
-export const VERIFY_ERROR_EXPIRED_TITLE = () => "Oops, this link has expired";
+export const VERIFY_ERROR_EXPIRED_TITLE = () => "糟糕，此链接已过期";
 
 export const VERIFY_ERROR_MISMATCH_TITLE = () =>
-  "This link seems damaged. Please request a new link";
+  "此链接似乎已损坏。请请求新链接";
 
-export const PRIVACY_POLICY_LINK = () => `Privacy policy`;
-export const TERMS_AND_CONDITIONS_LINK = () => `Terms and conditions`;
+export const PRIVACY_POLICY_LINK = () => `隐私政策`;
+export const TERMS_AND_CONDITIONS_LINK = () => `条款和条件`;
 
 export const ERROR_500 = () =>
-  `We apologize, something went wrong. We're trying to fix things.`;
+  `抱歉，出现了问题。我们正在尝试修复。`;
 export const ERROR_0 = () =>
-  `We could not connect to our servers. Please check your network connection`;
+  `我们无法连接到服务器。请检查您的网络连接`;
 export const ERROR_401 = () =>
-  `We are unable to verify your identity. Please login again.`;
+  `我们无法验证您的身份。请重新登录。`;
 export const ERROR_413 = (maxFileSize: number) =>
-  `Payload too large. File size cannot exceed ${maxFileSize}MB.`;
-export const GENERIC_API_EXECUTION_ERROR = () => `API execution error`;
-export const APPSMITH_HTTP_ERROR_413 = () => `413 CONTENT_TOO_LARGE`;
+  `负载过大。文件大小不能超过 ${maxFileSize}MB。`;
+export const GENERIC_API_EXECUTION_ERROR = () => `API 执行错误`;
+export const APPSMITH_HTTP_ERROR_413 = () => `413 内容过大`;
 export const ERROR_403 = (entity: string, userEmail: string) =>
-  `Sorry, but your account (${userEmail}) does not seem to have the required access to update this ${entity}. Please get in touch with your Appsmith admin to resolve this.`;
+  `抱歉，您的账户（${userEmail}）似乎没有更新此 ${entity} 所需的访问权限。请联系您的 Appsmith 管理员解决此问题。`;
 export const PAGE_NOT_FOUND_ERROR = () =>
-  `The page you’re looking for either does not exist, or cannot be found`;
-export const INVALID_URL_ERROR = () => `Invalid URL`;
-export const INVALID_NAME_ERROR = () => `Invalid name`;
-export const MAKE_APPLICATION_PUBLIC = () => "Make application public";
+  `您要查找的页面不存在或无法找到`;
+export const INVALID_URL_ERROR = () => `无效的 URL`;
+export const INVALID_NAME_ERROR = () => `无效的名称`;
+export const MAKE_APPLICATION_PUBLIC = () => "将应用程序设为公开";
 export const MAKE_APPLICATION_PUBLIC_TOOLTIP = () =>
-  "A public app is accessible to anyone who can access your instance of appsmith";
-export const INVITE_TAB = () => "Invite";
+  "公开应用可供任何能够访问您的 Appsmith 实例的人访问";
+export const INVITE_TAB = () => "邀请";
 export const INVITE_USERS_VALIDATION_EMAIL_LIST = () =>
-  `Invalid email address(es) found`;
-export const INVITE_USERS_VALIDATION_ROLE_EMPTY = () => `Please select a role`;
-export const APPLICATION_INVITE = (name: string) => `Invite users to ${name}`;
+  `发现无效的邮箱地址`;
+export const INVITE_USERS_VALIDATION_ROLE_EMPTY = () => `请选择角色`;
+export const APPLICATION_INVITE = (name: string) => `邀请用户加入 ${name}`;
 export const INVITE_USERS_EMAIL_LIST_PLACEHOLDER = () =>
-  `Comma separated emails`;
-export const INVITE_USERS_ROLE_SELECT_PLACEHOLDER = () => `Select role`;
-export const INVITE_USERS_ROLE_SELECT_LABEL = () => `Role`;
-export const INVITE_USERS_EMAIL_LIST_LABEL = () => `User emails`;
-export const INVITE_USERS_ADD_EMAIL_LIST_FIELD = () => `Add more`;
-export const INVITE_USERS_MESSAGE = () => `Invite users`;
-export const INVITE_USERS_PLACEHOLDER = () => `Enter email address(es)`;
-export const INVITE_USERS_SUBMIT_BUTTON_TEXT = () => `Invite users`;
+  `逗号分隔的邮箱`;
+export const INVITE_USERS_ROLE_SELECT_PLACEHOLDER = () => `选择角色`;
+export const INVITE_USERS_ROLE_SELECT_LABEL = () => `角色`;
+export const INVITE_USERS_EMAIL_LIST_LABEL = () => `用户邮箱`;
+export const INVITE_USERS_ADD_EMAIL_LIST_FIELD = () => `添加更多`;
+export const INVITE_USERS_MESSAGE = () => `邀请用户`;
+export const INVITE_USERS_PLACEHOLDER = () => `输入邮箱地址`;
+export const INVITE_USERS_SUBMIT_BUTTON_TEXT = () => `邀请用户`;
 export const INVITE_USERS_SUBMIT_SUCCESS = (
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   cloudHosting?: boolean,
-) => `The users have been invited successfully`;
+) => `用户已成功邀请`;
 export const INVITE_USER_SUBMIT_SUCCESS = (
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   cloudHosting?: boolean,
-) => `The user has been invited successfully`;
+) => `用户已成功邀请`;
 export const INVITE_USERS_VALIDATION_EMAILS_EMPTY = () =>
-  `Please enter the user emails`;
+  `请输入用户邮箱`;
 export const INVITE_USER_RAMP_TEXT = () =>
-  "Users will have access to all applications in the workspace. For application-level access, try out our ";
+  "用户将有权访问工作区中的所有应用程序。要获得应用程序级别的访问权限，请试用我们的 ";
 export const CUSTOM_ROLES_RAMP_TEXT = () =>
-  "To build and assign custom roles, try out our ";
-export const ASSIGN_CUSTOM_ROLE = () => "Assign Custom Role";
-export const CUSTOM_ROLE_TEXT = () => "Custom role";
+  "要构建和分配自定义角色，请试用我们的 ";
+export const ASSIGN_CUSTOM_ROLE = () => "分配自定义角色";
+export const CUSTOM_ROLE_TEXT = () => "自定义角色";
 export const CUSTOM_ROLE_DISABLED_OPTION_TEXT = () =>
-  "Can access specific applications or only certain pages and queries within an application";
+  "可以访问特定应用程序或仅访问应用程序内的某些页面和查询";
 export const USERS_HAVE_ACCESS_TO_ALL_APPS = () =>
-  "Users will have access to all applications in this workspace";
+  "用户将有权访问此工作区中的所有应用程序";
 export const USERS_HAVE_ACCESS_TO_ONLY_THIS_APP = () =>
-  "Users will only have access to this application";
-export const NO_USERS_INVITED = () => "You haven't invited any users yet";
-export const BUSINESS_EDITION_TEXT = () => "business plan";
-export const ENTERPRISE_EDITION_TEXT = () => "enterprise plan";
+  "用户只能访问此应用程序";
+export const NO_USERS_INVITED = () => "您还没有邀请任何用户";
+export const BUSINESS_EDITION_TEXT = () => "商业计划";
+export const ENTERPRISE_EDITION_TEXT = () => "企业计划";
 export const PARTNER_PROGRAM_CALLOUT = (
   email: string,
-) => `${email} is outside your organisation. If you’re building this app
-for someone else, you should check out our partner program.`;
+) => `${email} 不在您的组织内。如果您正在为其他人构建此应用，您应该查看我们的合作伙伴计划。`;
 export const PARTNER_PROGRAM_CALLOUT_LINK = () =>
-  `Learn about Appsmith Partner Program`;
-export const NEW_APPLICATION = () => `New application`;
-export const APPLICATIONS = () => `Applications`;
-export const FIXED_APPLICATIONS = () => `Classic Applications`;
-export const AI_AGENTS_APPLICATIONS = () => `AI Agents`;
+  `了解 Appsmith 合作伙伴计划`;
+export const NEW_APPLICATION = () => `新建应用程序`;
+export const APPLICATIONS = () => `应用程序`;
+export const FIXED_APPLICATIONS = () => `经典应用程序`;
+export const AI_AGENTS_APPLICATIONS = () => `AI 智能体`;
 export const AI_APPLICATION_CARD_LIST_ZERO_STATE = () =>
-  `There are no AI Agents in this workspace.`;
+  `此工作区中没有 AI 智能体。`;
 export const AI_AGENT_AUTH_SUBTITLE = () =>
-  `Sign up with any Google account.\n Support for email will be available soon.`;
+  `使用任何 Google 账户注册。\n 邮箱支持即将推出。`;
 
 export const USER_PROFILE_PICTURE_UPLOAD_FAILED = () =>
-  "Unable to upload display picture.";
+  "无法上传显示图片。";
 export const UPDATE_USER_DETAILS_FAILED = () =>
-  "Unable to update user details.";
+  "无法更新用户详细信息。";
 export const USER_DISPLAY_PICTURE_FILE_INVALID = () =>
-  "File content doesn't seem to be an image. Please verify.";
+  "文件内容似乎不是图片。请验证。";
 export const USER_DISPLAY_NAME_CHAR_CHECK_FAILED = () =>
-  "No special characters allowed except .'-";
-export const USER_DISPLAY_NAME_PLACEHOLDER = () => "Display name";
-export const USER_DISPLAY_PICTURE_PLACEHOLDER = () => "Display picture";
-export const USER_EMAIL_PLACEHOLDER = () => "Email";
-export const USER_RESET_PASSWORD = () => "Reset password";
+  "除 .'- 外不允许使用特殊字符";
+export const USER_DISPLAY_NAME_PLACEHOLDER = () => "显示名称";
+export const USER_DISPLAY_PICTURE_PLACEHOLDER = () => "显示图片";
+export const USER_EMAIL_PLACEHOLDER = () => "邮箱";
+export const USER_RESET_PASSWORD = () => "重置密码";
 
-export const CREATE_PASSWORD_RESET_SUCCESS = () => `Your password has been set`;
-export const CREATE_PASSWORD_RESET_SUCCESS_LOGIN_LINK = () => `Login`;
+export const CREATE_PASSWORD_RESET_SUCCESS = () => `您的密码已设置`;
+export const CREATE_PASSWORD_RESET_SUCCESS_LOGIN_LINK = () => `登录`;
 
-export const FORGOT_PASSWORD_PAGE_LOGIN_LINK = () => `Back to sign in`;
+export const FORGOT_PASSWORD_PAGE_LOGIN_LINK = () => `返回登录`;
 export const ADD_API_TO_PAGE_SUCCESS_MESSAGE = (actionName: string) =>
-  `${actionName} API added to page`;
-export const INPUT_WIDGET_DEFAULT_VALIDATION_ERROR = () => `Invalid input`;
+  `${actionName} API 已添加到页面`;
+export const INPUT_WIDGET_DEFAULT_VALIDATION_ERROR = () => `无效输入`;
 
-export const AUTOFIT_ALL_COLUMNS = () => `Autofit all columns`;
-export const AUTOFIT_THIS_COLUMN = () => `Autofit this column`;
-export const AUTOFIT_COLUMN = () => `Autofit column`;
+export const AUTOFIT_ALL_COLUMNS = () => `自动调整所有列`;
+export const AUTOFIT_THIS_COLUMN = () => `自动调整此列`;
+export const AUTOFIT_COLUMN = () => `自动调整列`;
 
-export const DATE_WIDGET_DEFAULT_VALIDATION_ERROR = () => "Date out of range";
+export const DATE_WIDGET_DEFAULT_VALIDATION_ERROR = () => "日期超出范围";
 
-export const TIMEZONE = () => `Timezone`;
-export const ENABLE_TIME = () => `Enable Time`;
+export const TIMEZONE = () => `时区`;
+export const ENABLE_TIME = () => `启用时间`;
 
-export const EDIT_APP = () => `Edit app`;
-export const FORK_APP = () => `Fork app`;
-export const SIGN_IN = () => `Sign in`;
-export const SHARE_APP = () => `Share app`;
-export const ALL_APPS = () => `All apps`;
-export const KNOW_MORE = () => "Know more";
+export const EDIT_APP = () => `编辑应用`;
+export const FORK_APP = () => `Fork 应用`;
+export const SIGN_IN = () => `登录`;
+export const SHARE_APP = () => `分享应用`;
+export const ALL_APPS = () => `所有应用`;
+export const KNOW_MORE = () => "了解更多";
 
 export const EDITOR_HEADER = {
-  saving: () => "Saving",
-  saveFailed: () => "Save failed",
-  share: () => "Share",
+  saving: () => "保存中",
+  saveFailed: () => "保存失败",
+  share: () => "分享",
   previewTooltip: {
-    text: () => "Preview",
+    text: () => "预览",
     shortcut: () => "P",
   },
 };
 
 // Homepage
-export const CREATE_NEW_APPLICATION = () => `Create new`;
-export const SEARCH_APPS = () => `Search for apps...`;
-export const GETTING_STARTED = () => `Getting started`;
-export const WORKSPACES_HEADING = () => `Workspaces`;
-export const CREATE_A_NEW_WORKSPACE = () => `Create a new workspace`;
-export const WELCOME_TOUR = () => `Welcome tour`;
+export const CREATE_NEW_APPLICATION = () => `新建`;
+export const SEARCH_APPS = () => `搜索应用...`;
+export const GETTING_STARTED = () => `入门指南`;
+export const WORKSPACES_HEADING = () => `工作区`;
+export const CREATE_A_NEW_WORKSPACE = () => `创建新工作区`;
+export const WELCOME_TOUR = () => `欢迎导览`;
 export const NO_APPS_FOUND = () =>
-  `Whale! Whale! This name doesn't ring a bell!`;
+  `哎呀！这个名字听起来不熟悉！`;
 export const APPLICATION_CARD_LIST_ZERO_STATE = () =>
-  `There are no applications in this workspace.`;
+  `此工作区中没有应用程序。`;
 export const NEW_APPLICATION_CARD_LIST_ZERO_STATE = () =>
-  `There are no new applications in this workspace.`;
-export const TRY_GUIDED_TOUR = () => `Try guided tour`;
-export const JOIN_OUR_DISCORD = () => `Join our discord`;
-export const WHATS_NEW = () => `What's new?`;
-export const WORKSPACE_ACTION_BUTTON = () => "Create new";
-export const NEW_APP = () => "Application";
-export const NEW_APP_FROM_TEMPLATE = () => "Templates";
-export const NO_WORKSPACE_HEADING = () => "Oops! No workspace found";
+  `此工作区中没有新应用程序。`;
+export const TRY_GUIDED_TOUR = () => `尝试引导导览`;
+export const JOIN_OUR_DISCORD = () => `加入我们的 Discord`;
+export const WHATS_NEW = () => `有什么新功能？`;
+export const WORKSPACE_ACTION_BUTTON = () => "新建";
+export const NEW_APP = () => "应用程序";
+export const NEW_APP_FROM_TEMPLATE = () => "模板";
+export const NO_WORKSPACE_HEADING = () => "糟糕！未找到工作区";
 export const NO_WORKSPACE_DESCRIPTION = () =>
-  "You can find workspace list on the left sidebar, try selecting one of them to access a workspace.";
+  "您可以在左侧边栏找到工作区列表，尝试选择其中一个来访问工作区。";
 
 // Lightning menu
-export const LIGHTNING_MENU_DATA_API = () => `Use data from an API`;
-export const LIGHTNING_MENU_DATA_QUERY = () => `Use data from a query`;
-export const LIGHTNING_MENU_DATA_TOOLTIP = () => `Quick start data binding`;
-export const LIGHTNING_MENU_DATA_WIDGET = () => `Use data from a widget`;
-export const LIGHTNING_MENU_QUERY_CREATE_NEW = () => `Create new query`;
-export const LIGHTNING_MENU_API_CREATE_NEW = () => `Create new API`;
+export const LIGHTNING_MENU_DATA_API = () => `使用来自 API 的数据`;
+export const LIGHTNING_MENU_DATA_QUERY = () => `使用来自查询的数据`;
+export const LIGHTNING_MENU_DATA_TOOLTIP = () => `快速开始数据绑定`;
+export const LIGHTNING_MENU_DATA_WIDGET = () => `使用来自组件的数据`;
+export const LIGHTNING_MENU_QUERY_CREATE_NEW = () => `创建新查询`;
+export const LIGHTNING_MENU_API_CREATE_NEW = () => `创建新 API`;
 
-export const LIGHTNING_MENU_OPTION_TEXT = () => `Plain text`;
-export const LIGHTNING_MENU_OPTION_JS = () => `Write JS`;
-export const LIGHTNING_MENU_OPTION_HTML = () => `Write HTML`;
+export const LIGHTNING_MENU_OPTION_TEXT = () => `纯文本`;
+export const LIGHTNING_MENU_OPTION_JS = () => `编写 JS`;
+export const LIGHTNING_MENU_OPTION_HTML = () => `编写 HTML`;
 export const CHECK_REQUEST_BODY = () =>
-  `Please check your request configuration to debug`;
-export const DONT_SHOW_THIS_AGAIN = () => `Don't show this again`;
+  `请检查您的请求配置以进行调试`;
+export const DONT_SHOW_THIS_AGAIN = () => `不再显示`;
 
 export const TABLE_FILTER_COLUMN_TYPE_CALLOUT = () =>
-  `Change column datatype to see filter operators`;
+  `更改列数据类型以查看筛选运算符`;
 
 export const SAVE_HOTKEY_TOASTER_MESSAGE = () =>
-  "Don't worry about saving, we've got you covered!";
+  "不用担心保存，我们已经为您处理好了！";
 
-export const WIDGET_SIDEBAR_TITLE = () => `Widgets`;
+export const WIDGET_SIDEBAR_TITLE = () => `组件`;
 export const WIDGET_SIDEBAR_CAPTION = () =>
-  `Drag a widget and drop it on the canvas`;
+  `拖拽组件并将其放到画布上`;
 export const GOOGLE_RECAPTCHA_KEY_ERROR = () =>
-  `Google reCAPTCHA token generation failed! Please check the reCAPTCHA site key.`;
+  `Google reCAPTCHA 令牌生成失败！请检查 reCAPTCHA 站点密钥。`;
 export const GOOGLE_RECAPTCHA_DOMAIN_ERROR = () =>
-  `Google reCAPTCHA token generation failed! Please check the allowed domains.`;
+  `Google reCAPTCHA 令牌生成失败！请检查允许的域名。`;
 
 export const SERVER_API_TIMEOUT_ERROR = () =>
-  `Appsmith server is taking too long to respond. Please try again after some time`;
-export const DEFAULT_ERROR_MESSAGE = () => `There was an unexpected error`;
-export const REMOVE_FILE_TOOL_TIP = () => "Remove Upload";
+  `Appsmith 服务器响应时间过长。请稍后再试`;
+export const DEFAULT_ERROR_MESSAGE = () => `发生了意外错误`;
+export const REMOVE_FILE_TOOL_TIP = () => "移除上传";
 export const ERROR_FILE_TOO_LARGE = (fileSize: string) =>
-  `File size should be less than ${fileSize}!`;
+  `文件大小应小于 ${fileSize}！`;
 export const ERROR_DATEPICKER_MIN_DATE = () =>
-  `Min date cannot be greater than current widget value`;
+  `最小日期不能大于当前组件值`;
 export const ERROR_DATEPICKER_MAX_DATE = () =>
-  `Min date cannot be greater than current widget value`;
-export const ERROR_WIDGET_DOWNLOAD = (err: string) => `Download failed. ${err}`;
+  `最小日期不能大于当前组件值`;
+export const ERROR_WIDGET_DOWNLOAD = (err: string) => `下载失败。${err}`;
 export const ERROR_PLUGIN_ACTION_EXECUTE = (actionName: string) =>
-  `${actionName} failed to execute`;
+  `${actionName} 执行失败`;
 export const ACTION_EXECUTION_CANCELLED = (actionName: string) =>
-  `${actionName} was cancelled`;
+  `${actionName} 已取消`;
 export const ERROR_FAIL_ON_PAGE_LOAD_ACTIONS = () =>
-  `Failed to execute actions during page load`;
+  `页面加载期间执行操作失败`;
 export const ERROR_ACTION_EXECUTE_FAIL = (actionName: string) =>
-  `${actionName} action returned an error response`;
+  `${actionName} 操作返回了错误响应`;
 export const ACTION_MOVE_SUCCESS = (actionName: string, pageName: string) =>
-  `${actionName} action moved to page ${pageName} successfully`;
+  `${actionName} 操作已成功移动到页面 ${pageName}`;
 export const ERROR_ACTION_MOVE_FAIL = (actionName: string) =>
-  `Error while moving action ${actionName}`;
+  `移动操作 ${actionName} 时出错`;
 export const ACTION_COPY_SUCCESS = (actionName: string, pageName: string) =>
-  `${actionName} action copied ${pageName.length > 0 ? "to page " + pageName : ""} successfully`;
+  `${actionName} 操作已成功复制${pageName.length > 0 ? "到页面 " + pageName : ""}`;
 export const ERROR_ACTION_COPY_FAIL = (actionName: string) =>
-  `Error while copying action ${actionName}`;
+  `复制操作 ${actionName} 时出错`;
 export const ERROR_ACTION_RENAME_FAIL = (actionName: string) =>
-  `Unable to update action name to ${actionName}`;
+  `无法将操作名称更新为 ${actionName}`;
 
 // Action Names Messages
 export const ACTION_NAME_PLACEHOLDER = (type: string) =>
-  `Name of the ${type} in camelCase`;
-export const ACTION_INVALID_NAME_ERROR = () => "Please enter a valid name";
+  `${type} 的名称（驼峰命名）`;
+export const ACTION_INVALID_NAME_ERROR = () => "请输入有效名称";
 export const ACTION_NAME_CONFLICT_ERROR = (name: string) =>
-  `${name} is already being used or is a restricted keyword.`;
+  `${name} 已被使用或是保留关键字。`;
 export const ENTITY_EXPLORER_ACTION_NAME_CONFLICT_ERROR = (name: string) =>
-  `${name} is already being used.`;
+  `${name} 已被使用。`;
 
 export const ACTION_ID_NOT_FOUND_IN_URL =
-  "No correct API id or Query id found in the url.";
+  "URL 中未找到正确的 API id 或 Query id。";
 export const JS_OBJECT_ID_NOT_FOUND_IN_URL =
-  "No correct JS Object id found in the url.";
+  "URL 中未找到正确的 JS Object id。";
 
 export const DATASOURCE_CREATE = (dsName: string) =>
-  `${dsName} datasource created`;
+  `${dsName} 数据源已创建`;
 export const DATASOURCE_DELETE = (dsName: string) =>
-  `${dsName} datasource deleted successfully`;
+  `${dsName} 数据源已成功删除`;
 export const DATASOURCE_UPDATE = (dsName: string) =>
-  `${dsName} datasource updated successfully`;
+  `${dsName} 数据源已成功更新`;
 export const DATASOURCE_VALID = (dsName: string) =>
-  `${dsName} datasource is valid`;
-export const EDIT_DATASOURCE = () => "Edit configuration";
-export const SAVE_DATASOURCE = () => "Save URL";
-export const EDIT_DATASOURCE_TOOLTIP = () => "Edit datasource";
-export const SAVE_DATASOURCE_TOOLTIP = () => "Save URL as a datasource";
+  `${dsName} 数据源有效`;
+export const EDIT_DATASOURCE = () => "编辑配置";
+export const SAVE_DATASOURCE = () => "保存 URL";
+export const EDIT_DATASOURCE_TOOLTIP = () => "编辑数据源";
+export const SAVE_DATASOURCE_TOOLTIP = () => "将 URL 保存为数据源";
 export const SAVE_DATASOURCE_MESSAGE = () =>
-  "Save the URL as a datasource to access authentication settings";
+  "将 URL 保存为数据源以访问身份验证设置";
 export const EDIT_DATASOURCE_MESSAGE = () =>
-  "Edit datasource to access authentication settings";
-export const OAUTH_ERROR = () => "OAuth Error";
+  "编辑数据源以访问身份验证设置";
+export const OAUTH_ERROR = () => "OAuth 错误";
 export const OAUTH_2_0 = () => "OAuth 2.0";
-export const ENABLE = () => "Enable";
-export const UPGRADE = () => "Upgrade";
-export const EDIT = () => "Edit";
-export const CONFIGURE = () => "Configure";
-export const UNEXPECTED_ERROR = () => "An unexpected error occurred";
-export const EXPECTED_ERROR = () => "An error occurred";
+export const ENABLE = () => "启用";
+export const UPGRADE = () => "升级";
+export const EDIT = () => "编辑";
+export const CONFIGURE = () => "配置";
+export const UNEXPECTED_ERROR = () => "发生了意外错误";
+export const EXPECTED_ERROR = () => "发生了错误";
 export const NO_DATASOURCE_FOR_QUERY = () =>
-  `Seems like you don’t have any Datasources to create a query`;
-export const ACTION_EDITOR_REFRESH = () => "Refresh";
-export const INVALID_FORM_CONFIGURATION = () => "Invalid form configuration";
-export const ACTION_RUN_BUTTON_MESSAGE_FIRST_HALF = () => "🙌 Click on";
+  `看起来您没有任何数据源来创建查询`;
+export const ACTION_EDITOR_REFRESH = () => "刷新";
+export const INVALID_FORM_CONFIGURATION = () => "无效的表单配置";
+export const ACTION_RUN_BUTTON_MESSAGE_FIRST_HALF = () => "🙌 点击";
 export const ACTION_RUN_BUTTON_MESSAGE_SECOND_HALF = () =>
-  "after adding your query";
-export const CREATE_NEW_DATASOURCE = () => "Create datasource";
-export const CREATE_NEW_DATASOURCE_DATABASE_HEADER = () => "Databases";
-export const CREATE_NEW_DATASOURCE_MOST_POPULAR_HEADER = () => "Most Popular";
+  "在添加查询后";
+export const CREATE_NEW_DATASOURCE = () => "创建数据源";
+export const CREATE_NEW_DATASOURCE_DATABASE_HEADER = () => "数据库";
+export const CREATE_NEW_DATASOURCE_MOST_POPULAR_HEADER = () => "最受欢迎";
 export const CREATE_NEW_DATASOURCE_REST_API = () => "REST API";
-export const SAMPLE_DATASOURCES = () => "Sample Datasources";
+export const SAMPLE_DATASOURCES = () => "示例数据源";
 export const SAMPLE_DATASOURCE_SUBHEADING = () =>
-  "Use sample datasources if you don’t have a datasource for testing";
-export const EDIT_DS_CONFIG = () => "Edit datasource configuration";
-export const NOT_FOUND = () => "Not found";
+  "如果您没有用于测试的数据源，请使用示例数据源";
+export const EDIT_DS_CONFIG = () => "编辑数据源配置";
+export const NOT_FOUND = () => "未找到";
 export const CREATE_NEW_DATASOURCE_AUTHENTICATED_REST_API = () =>
-  "Authenticated API";
+  "已认证的 API";
 export const CREATE_NEW_DATASOURCE_GRAPHQL_API = () => "GraphQL API";
-export const CREATE_NEW_API_SECTION_HEADER = () => "APIs";
-export const CREATE_NEW_SAAS_SECTION_HEADER = () => "SaaS Integrations";
-export const CREATE_NEW_AI_SECTION_HEADER = () => "AI Integrations";
-export const CONNECT_A_DATASOURCE_HEADING = () => "Connect a datasource";
+export const CREATE_NEW_API_SECTION_HEADER = () => "API";
+export const CREATE_NEW_SAAS_SECTION_HEADER = () => "SaaS 集成";
+export const CREATE_NEW_AI_SECTION_HEADER = () => "AI 集成";
+export const CONNECT_A_DATASOURCE_HEADING = () => "连接数据源";
 export const CONNECT_A_DATASOURCE_SUBHEADING = () =>
-  "Select a sample datasource or connect your own";
-export const SEARCH_FOR_DATASOURCES = () => "Search for datasources";
-export const EMPTY_SEARCH_DATASOURCES_TITLE = () => "No results found";
+  "选择示例数据源或连接您自己的";
+export const SEARCH_FOR_DATASOURCES = () => "搜索数据源";
+export const EMPTY_SEARCH_DATASOURCES_TITLE = () => "未找到结果";
 export const EMPTY_SEARCH_DATASOURCES_DESCRIPTION = () =>
-  "Please try again with a different search";
+  "请使用不同的搜索词重试";
 
 export const ERROR_EVAL_ERROR_GENERIC = () =>
-  `Unexpected error occurred while evaluating the application`;
+  `评估应用程序时发生意外错误`;
 
 export const ERROR_EVAL_TRIGGER = (message: string) =>
-  `Error occurred while evaluating trigger: ${message}`;
+  `评估触发器时发生错误：${message}`;
 
-export const WIDGET_COPY = (widgetName: string) => `Copied ${widgetName}`;
+export const WIDGET_COPY = (widgetName: string) => `已复制 ${widgetName}`;
 export const ERROR_WIDGET_COPY_NO_WIDGET_SELECTED = () =>
-  `Please select a widget to copy`;
+  `请选择要复制的组件`;
 export const ERROR_WIDGET_COPY_NOT_ALLOWED = () =>
-  `This selected widget cannot be copied.`;
-export const WIDGET_CUT = (widgetName: string) => `Cut ${widgetName}`;
+  `无法复制此选定的组件。`;
+export const WIDGET_CUT = (widgetName: string) => `已剪切 ${widgetName}`;
 export const ERROR_WIDGET_CUT_NO_WIDGET_SELECTED = () =>
-  `Please select a widget to cut`;
+  `请选择要剪切的组件`;
 export const ERROR_WIDGET_CUT_NOT_ALLOWED = () =>
-  `This selected widget cannot be cut.`;
+  `无法剪切此选定的组件。`;
 export const ERROR_PASTE_ANVIL_LAYOUT_SYSTEM_CONFLICT = () =>
-  `Apps made with Anvil α are not compatible with widgets from the classic layout system`;
+  `使用 Anvil α 制作的应用与经典布局系统的组件不兼容`;
 export const ERROR_PASTE_FIXED_LAYOUT_SYSTEM_CONFLICT = () =>
-  `Apps using the classic layout system are not compatible with Anvil α widgets`;
+  `使用经典布局系统的应用与 Anvil α 组件不兼容`;
 export const SELECT_ALL_WIDGETS_MSG = () =>
-  `All widgets in this page including modals have been selected`;
-export const ERROR_ADD_WIDGET_FROM_QUERY = () => `Failed to add widget`;
+  `此页面中的所有组件（包括模态框）已被选中`;
+export const ERROR_ADD_WIDGET_FROM_QUERY = () => `添加组件失败`;
 
 export const REST_API_AUTHORIZATION_SUCCESSFUL = () =>
-  "Authorization was successful!";
+  "授权成功！";
 export const REST_API_AUTHORIZATION_FAILED = () =>
-  "Authorization failed. Please check your details or try again.";
+  "授权失败。请检查您的详细信息或重试。";
 // Todo: improve this for appsmith_error error message
 export const REST_API_AUTHORIZATION_APPSMITH_ERROR = () =>
-  "Something went wrong.";
+  "出现了问题。";
 
-export const OAUTH_AUTHORIZATION_SUCCESSFUL = "Authorization was successful!";
+export const OAUTH_AUTHORIZATION_SUCCESSFUL = "授权成功！";
 export const OAUTH_AUTHORIZATION_FAILED =
-  "Authorization failed. Please check your details or try again.";
+  "授权失败。请检查您的详细信息或重试。";
 // Todo: improve this for appsmith_error error message
-export const OAUTH_AUTHORIZATION_APPSMITH_ERROR = "Something went wrong.";
-export const OAUTH_APPSMITH_TOKEN_NOT_FOUND = "Appsmith token not found";
+export const OAUTH_AUTHORIZATION_APPSMITH_ERROR = "出现了问题。";
+export const OAUTH_APPSMITH_TOKEN_NOT_FOUND = "未找到 Appsmith 令牌";
 
 export const GSHEET_AUTHORIZATION_ERROR =
-  "Authorisation failed, to continue using this data source authorize now.";
+  "授权失败，要继续使用此数据源，请立即授权。";
 export const GSHEET_FILES_NOT_SELECTED =
-  "Datasource does not have access to any files, please authorize google sheets to use this data source";
-export const FILES_NOT_SELECTED_EVENT = () => "Files not selected";
+  "数据源无法访问任何文件，请授权 Google Sheets 以使用此数据源";
+export const FILES_NOT_SELECTED_EVENT = () => "未选择文件";
 
 export const LOCAL_STORAGE_QUOTA_EXCEEDED_MESSAGE = () =>
-  "Error saving a key in localStorage. You have exceeded the allowed storage size limit";
+  "在 localStorage 中保存密钥时出错。您已超过允许的存储大小限制";
 export const LOCAL_STORAGE_NO_SPACE_LEFT_ON_DEVICE_MESSAGE = () =>
-  "Error saving a key in localStorage. You have run out of disk space";
+  "在 localStorage 中保存密钥时出错。您的磁盘空间已用完";
 export const LOCAL_STORAGE_NOT_SUPPORTED_APP_MIGHT_NOT_WORK_AS_EXPECTED = () =>
-  "LocalStorage is not supported on your device. Some features including the Appsmith store won't work.";
+  "您的设备不支持 LocalStorage。包括 Appsmith 存储在内的一些功能将无法工作。";
 
 export const OMNIBAR_PLACEHOLDER = () =>
-  `Search widgets, queries or create new`;
-export const OMNIBAR_PLACEHOLDER_NAV = () => "Search widgets and queries";
+  `搜索组件、查询或创建新项`;
+export const OMNIBAR_PLACEHOLDER_NAV = () => "搜索组件和查询";
 export const CREATE_NEW_OMNIBAR_PLACEHOLDER = () =>
-  "Create a new query, API or JS Object";
-export const HELPBAR_PLACEHOLDER = () => "Search";
-export const NO_SEARCH_DATA_TEXT = () => "No results found";
+  "创建新查询、API 或 JS 对象";
+export const HELPBAR_PLACEHOLDER = () => "搜索";
+export const NO_SEARCH_DATA_TEXT = () => "未找到结果";
 
 export const WIDGET_BIND_HELP = () =>
-  "Having trouble taking inputs from widgets?";
+  "在从组件获取输入时遇到问题？";
 
-export const BACK_TO_HOMEPAGE = () => "Go back to homepage";
+export const BACK_TO_HOMEPAGE = () => "返回首页";
 
 // error pages
 export const PAGE_NOT_FOUND_TITLE = () => "404";
-export const PAGE_NOT_FOUND = () => "Page not found";
+export const PAGE_NOT_FOUND = () => "页面未找到";
 export const PAGE_SERVER_TIMEOUT_ERROR_CODE = () => "504";
 export const PAGE_SERVER_TIMEOUT_TITLE = () =>
-  "Appsmith server is taking too long to respond";
+  "Appsmith 服务器响应时间过长";
 export const PAGE_SERVER_TIMEOUT_DESCRIPTION = () =>
-  `Please retry after some time`;
-export const PAGE_CLIENT_ERROR_TITLE = () => "Whoops something went wrong!";
+  `请稍后重试`;
+export const PAGE_CLIENT_ERROR_TITLE = () => "糟糕，出现了问题！";
 export const PAGE_CLIENT_ERROR_DESCRIPTION = () =>
-  "This is embarrassing, please contact Appsmith support for help";
+  "这很尴尬，请联系 Appsmith 支持获取帮助";
 
 export const PAGE_SERVER_UNAVAILABLE_ERROR_CODE = () => "503";
 
 // Modules
-export const CONVERT_MODULE_CTA_TEXT = () => "Create module";
-export const CONVERT_MODULE_TO_NEW_PKG_OPTION = () => "Add to a new package";
+export const CONVERT_MODULE_CTA_TEXT = () => "创建模块";
+export const CONVERT_MODULE_TO_NEW_PKG_OPTION = () => "添加到新包";
 export const PACKAGE_UPGRADING_ACTION_STATUS = (action: string) =>
-  `You're not able to ${action} while package references are updating. Please wait until the update is complete.`;
+  `在包引用更新时，您无法 ${action}。请等待更新完成。`;
 
 // cloudHosting used in EE
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export const PAGE_SERVER_UNAVAILABLE_TITLE = (cloudHosting: boolean) =>
-  "Appsmith server unavailable";
+  "Appsmith 服务器不可用";
 
 export const PAGE_SERVER_UNAVAILABLE_DESCRIPTION = () =>
-  "Please try again later";
+  "请稍后重试";
 
 export const PAGE_SERVER_UNAVAILABLE_ERROR_MESSAGES = (
   cloudHosting: boolean,
@@ -518,7 +517,7 @@ export const PAGE_SERVER_UNAVAILABLE_ERROR_MESSAGES = (
   if (cloudHosting) {
     return [
       {
-        text: "If the problem persists, please contact customer support",
+        text: "如果问题持续存在，请联系客户支持",
         links: [
           {
             from: 40,
@@ -532,11 +531,11 @@ export const PAGE_SERVER_UNAVAILABLE_ERROR_MESSAGES = (
   } else {
     return [
       {
-        text: "If the problem persists, please contact your admin",
+        text: "如果问题持续存在，请联系您的管理员",
         addNewLine: true,
       },
       {
-        text: "You can find more information on how to debug and access the logs here",
+        text: "您可以在此处找到有关如何调试和访问日志的更多信息",
         links: [
           {
             from: 66,
@@ -547,7 +546,7 @@ export const PAGE_SERVER_UNAVAILABLE_ERROR_MESSAGES = (
         addNewLine: true,
       },
       {
-        text: "A quick view of the server logs is accessible here",
+        text: "可以在此处快速查看服务器日志",
         links: [
           {
             from: 46,
@@ -561,78 +560,78 @@ export const PAGE_SERVER_UNAVAILABLE_ERROR_MESSAGES = (
 };
 
 // comments
-export const POST = () => "Post";
-export const CANCEL = () => "Cancel";
-export const REMOVE = () => "Remove";
-export const CREATE = () => "Create";
+export const POST = () => "发布";
+export const CANCEL = () => "取消";
+export const REMOVE = () => "移除";
+export const CREATE = () => "创建";
 
 // Showcase Carousel
-export const NEXT = () => "NEXT";
-export const BACK = () => "BACK";
-export const SKIP = () => "SKIP";
+export const NEXT = () => "下一步";
+export const BACK = () => "返回";
+export const SKIP = () => "跳过";
 
 // Debugger
-export const CLICK_ON = () => "🙌 Click on ";
-export const PRESS = () => "🎉 Press ";
-export const OPEN_THE_DEBUGGER = () => " to show/hide the debugger";
+export const CLICK_ON = () => "🙌 点击 ";
+export const PRESS = () => "🎉 按 ";
+export const OPEN_THE_DEBUGGER = () => " 显示/隐藏调试器";
 export const DEBUGGER_QUERY_RESPONSE_SECOND_HALF = () =>
-  " to see more info in the debugger";
-export const LOGS_FILTER_OPTION_ALL = () => "Show all logs";
-export const LOGS_FILTER_OPTION_ERROR = () => "Error logs";
-export const LOGS_FILTER_OPTION_CONSOLE = () => "Console logs";
-export const LOGS_FILTER_OPTION_SYSTEM = () => "System logs";
-export const NO_LOGS = () => "No logs to show";
-export const NO_ERRORS = () => "No signs of trouble here!";
-export const DEBUGGER_ERRORS = () => "Linter";
-export const DEBUGGER_RESPONSE = () => "Response";
-export const DEBUGGER_HEADERS = () => "Headers";
-export const DEBUGGER_LOGS = () => "Logs";
-export const DEBUGGER_STATE = () => "State";
+  " 在调试器中查看更多信息";
+export const LOGS_FILTER_OPTION_ALL = () => "显示所有日志";
+export const LOGS_FILTER_OPTION_ERROR = () => "错误日志";
+export const LOGS_FILTER_OPTION_CONSOLE = () => "控制台日志";
+export const LOGS_FILTER_OPTION_SYSTEM = () => "系统日志";
+export const NO_LOGS = () => "没有日志可显示";
+export const NO_ERRORS = () => "这里没有问题的迹象！";
+export const DEBUGGER_ERRORS = () => "代码检查";
+export const DEBUGGER_RESPONSE = () => "响应";
+export const DEBUGGER_HEADERS = () => "请求头";
+export const DEBUGGER_LOGS = () => "日志";
+export const DEBUGGER_STATE = () => "状态";
 
-export const INSPECT_ENTITY = () => "Inspect entity";
-export const INSPECT_ENTITY_BLANK_STATE = () => "Select an entity to inspect";
+export const INSPECT_ENTITY = () => "检查实体";
+export const INSPECT_ENTITY_BLANK_STATE = () => "选择要检查的实体";
 export const VALUE_IS_INVALID = (propertyPath: string) =>
-  `The value at ${propertyPath} is invalid`;
-export const ACTION_CONFIGURATION_UPDATED = () => "Configuration updated";
-export const WIDGET_PROPERTIES_UPDATED = () => "Widget properties were updated";
-export const EMPTY_RESPONSE_FIRST_HALF = () => "🙌 Click on";
-export const EMPTY_RESPONSE_LAST_HALF = () => "to get a response";
-export const EMPTY_RESPONSE_RUN = () => "Click ‘Run’ to get a response";
+  `${propertyPath} 处的值无效`;
+export const ACTION_CONFIGURATION_UPDATED = () => "配置已更新";
+export const WIDGET_PROPERTIES_UPDATED = () => "组件属性已更新";
+export const EMPTY_RESPONSE_FIRST_HALF = () => "🙌 点击";
+export const EMPTY_RESPONSE_LAST_HALF = () => "获取响应";
+export const EMPTY_RESPONSE_RUN = () => "点击'运行'获取响应";
 export const EMPTY_JS_RESPONSE_LAST_HALF = () =>
-  "to view response of selected function";
-export const INVALID_EMAIL = () => "Please enter a valid email";
+  "查看所选函数的响应";
+export const INVALID_EMAIL = () => "请输入有效邮箱";
 export const DEBUGGER_INTERCOM_TEXT = (text: string) =>
-  `Hi, \nI'm facing the following error on Appsmith, can you please help? \n\n${text}`;
+  `您好，\n我在 Appsmith 上遇到以下错误，您能帮助我吗？\n\n${text}`;
 export const DEBUGGER_TRIGGER_ERROR = (propertyName: string) =>
-  `Error occurred while evaluating trigger ${propertyName}`;
+  `评估触发器 ${propertyName} 时发生错误`;
 
-export const TROUBLESHOOT_ISSUE = () => "Troubleshoot issue";
-export const DEBUGGER_OPEN_DOCUMENTATION = () => "Open documentation";
-export const DEBUGGER_SEARCH_SNIPPET = () => "Browse code snippets";
-export const DEBUGGER_APPSMITH_SUPPORT = () => "Get Appsmith support";
+export const TROUBLESHOOT_ISSUE = () => "排查问题";
+export const DEBUGGER_OPEN_DOCUMENTATION = () => "打开文档";
+export const DEBUGGER_SEARCH_SNIPPET = () => "浏览代码片段";
+export const DEBUGGER_APPSMITH_SUPPORT = () => "获取 Appsmith 支持";
 
 //action creator menu
-export const NO_ACTION = () => `No action`;
-export const EXECUTE_A_QUERY = () => `Execute a query`;
-export const NAVIGATE_TO = () => `Navigate to`;
-export const SHOW_ALERT = () => `Show alert`;
-export const SHOW_MODAL = () => `Show modal`;
-export const CLOSE_MODAL = () => `Close modal`;
-export const CLOSE = () => `Close`;
-export const STORE_VALUE = () => `Store value`;
-export const REMOVE_VALUE = () => `Remove value`;
-export const CLEAR_STORE = () => `Clear store`;
-export const DOWNLOAD = () => `Download`;
-export const COPY_TO_CLIPBOARD = () => `Copy to clipboard`;
-export const RESET_WIDGET = () => `Reset widget`;
-export const EXECUTE_JS_FUNCTION = () => `Execute a JS function`;
-export const SET_INTERVAL = () => `Set interval`;
-export const CLEAR_INTERVAL = () => `Clear interval`;
-export const GET_GEO_LOCATION = () => `Get geolocation`;
-export const WATCH_GEO_LOCATION = () => `Watch geolocation`;
-export const STOP_WATCH_GEO_LOCATION = () => `Stop watching geolocation`;
-export const POST_MESSAGE = () => `Post message`;
-export const LOGOUT_USER = () => `Logout user`;
+export const NO_ACTION = () => `无操作`;
+export const EXECUTE_A_QUERY = () => `执行查询`;
+export const NAVIGATE_TO = () => `导航到`;
+export const SHOW_ALERT = () => `显示提示`;
+export const SHOW_MODAL = () => `显示模态框`;
+export const CLOSE_MODAL = () => `关闭模态框`;
+export const CLOSE = () => `关闭`;
+export const STORE_VALUE = () => `存储值`;
+export const REMOVE_VALUE = () => `移除值`;
+export const CLEAR_STORE = () => `清空存储`;
+export const DOWNLOAD = () => `下载`;
+export const COPY_TO_CLIPBOARD = () => `复制到剪贴板`;
+export const RESET_WIDGET = () => `重置组件`;
+export const EXECUTE_JS_FUNCTION = () => `执行 JS 函数`;
+export const SET_INTERVAL = () => `设置间隔`;
+export const CLEAR_INTERVAL = () => `清除间隔`;
+export const GET_GEO_LOCATION = () => `获取地理位置`;
+export const WATCH_GEO_LOCATION = () => `监听地理位置`;
+export const STOP_WATCH_GEO_LOCATION = () => `停止监听地理位置`;
+export const POST_MESSAGE = () => `发送消息`;
+export const LOGOUT_USER = () => `登出用户`;
 
 //js actions
 export const JS_ACTION_COPY_SUCCESS = (actionName: string, pageName: string) =>
@@ -650,586 +649,585 @@ export const ERROR_JS_COLLECTION_RENAME_FAIL = (actionName: string) =>
 export const PARSE_JS_FUNCTION_ERROR = (message: string) =>
   `Syntax error: ${message}`;
 
-export const EXECUTING_FUNCTION = () => `Executing function`;
-export const UPDATING_JS_COLLECTION = () => `Updating...`;
+export const EXECUTING_FUNCTION = () => `正在执行函数`;
+export const UPDATING_JS_COLLECTION = () => `更新中...`;
 export const EMPTY_JS_OBJECT = () =>
-  `Nothing to show, write some code to get response`;
+  `没有内容可显示，编写一些代码以获取响应`;
 export const EXPORT_DEFAULT_BEGINNING = () =>
-  `Start object with export default`;
+  `使用 export default 开始对象`;
 export const ACTION_EXECUTION_FAILED = (actionName: string) =>
-  `The action "${actionName}" has failed.`;
-export const CANNOT_GENERATE_SCHEMA = () => "Can't generate schema";
-export const JS_EXECUTION_TRIGGERED = () => "Function triggered";
-export const JS_EXECUTION_SUCCESS = () => "Function executed";
-export const JS_EXECUTION_FAILURE = () => "Function execution failed";
+  `操作 "${actionName}" 已失败。`;
+export const CANNOT_GENERATE_SCHEMA = () => "无法生成架构";
+export const JS_EXECUTION_TRIGGERED = () => "函数已触发";
+export const JS_EXECUTION_SUCCESS = () => "函数已执行";
+export const JS_EXECUTION_FAILURE = () => "函数执行失败";
 export const JS_EXECUTION_FAILURE_TOASTER = () =>
-  "There was an error while executing function";
-export const JS_SETTINGS_ONPAGELOAD = () => "Run function on page load (Beta)";
+  "执行函数时发生错误";
+export const JS_SETTINGS_ONPAGELOAD = () => "页面加载时运行函数（测试版）";
 export const JS_SETTINGS_ONPAGELOAD_SUBTEXT = () =>
-  "Will refresh data every time page is reloaded";
+  "每次重新加载页面时都会刷新数据";
 export const JS_SETTINGS_CONFIRM_EXECUTION = () =>
-  "Request confirmation before calling function?";
+  "调用函数前请求确认？";
 export const JS_SETTINGS_CONFIRM_EXECUTION_SUBTEXT = () =>
-  "Ask confirmation from the user every time before refreshing data";
+  "每次刷新数据前都向用户请求确认";
 export const JS_SETTINGS_EXECUTE_TIMEOUT = () =>
-  "Function timeout (in milliseconds)";
-export const FUNCTION_SETTINGS_HEADING = () => "Function settings";
-export const NO_JS_FUNCTIONS = () => "There is no function in this JS Object";
+  "函数超时（毫秒）";
+export const FUNCTION_SETTINGS_HEADING = () => "函数设置";
+export const NO_JS_FUNCTIONS = () => "此 JS 对象中没有函数";
 export const NO_JS_FUNCTION_TO_RUN = (JSObjectName: string) =>
-  `${JSObjectName} has no function`;
+  `${JSObjectName} 没有函数`;
 export const NO_JS_FUNCTION_RETURN_VALUE = (JSFunctionName: string) =>
-  `${JSFunctionName} did not return any data. Did you add a return statement?`;
-export const MORE_ON_QUERY_SETTINGS = () => "More on query settings";
+  `${JSFunctionName} 没有返回任何数据。您是否添加了 return 语句？`;
+export const MORE_ON_QUERY_SETTINGS = () => "更多查询设置";
 
 export const REMOVE_CONFIRM_BEFORE_CALLING_HEADING = () =>
-  `Remove 'Confirm before calling' `;
+  `移除"调用前确认" `;
 export const REMOVE_CONFIRM_BEFORE_CALLING_DESCRIPTION =
-  () => `By turning off this setting, you won't be able to undo or turn on this setting again,
-as it has been deprecated. Are you sure you want to proceed?`;
+  () => `关闭此设置后，您将无法撤销或再次打开此设置，因为它已被弃用。您确定要继续吗？`;
 
 // Import/Export Application features
 export const ERROR_IMPORTING_APPLICATION_TO_WORKSPACE = () =>
-  "Error importing application. No workspace found";
-export const IMPORT_APPLICATION_MODAL_TITLE = () => "Import application";
+  "导入应用程序时出错。未找到工作区";
+export const IMPORT_APPLICATION_MODAL_TITLE = () => "导入应用程序";
 export const IMPORT_APPLICATION_MODAL_LABEL = () =>
-  "Where would you like to import your application from?";
-export const IMPORT_APP_FROM_FILE_TITLE = () => "Import from file";
-export const UPLOADING_JSON = () => "Uploading JSON file";
-export const UPLOADING_APPLICATION = () => "Uploading application";
+  "您想从哪里导入应用程序？";
+export const IMPORT_APP_FROM_FILE_TITLE = () => "从文件导入";
+export const UPLOADING_JSON = () => "正在上传 JSON 文件";
+export const UPLOADING_APPLICATION = () => "正在上传应用程序";
 export const IMPORT_APP_FROM_GIT_TITLE = (isBeta: boolean = true) =>
-  `Import from Git repository ${isBeta ? "(Beta)" : ""}`;
+  `从 Git 仓库导入 ${isBeta ? "（测试版）" : ""}`;
 export const IMPORT_APP_FROM_FILE_MESSAGE = () =>
-  "Drag and drop your file or upload from your computer";
+  "拖放文件或从计算机上传";
 export const IMPORT_APP_FROM_GIT_MESSAGE = () =>
-  "Import from a Git repository using its SSH URL";
-export const IMPORT_FROM_GIT_REPOSITORY = () => "Import from Git repository";
+  "使用 SSH URL 从 Git 仓库导入";
+export const IMPORT_FROM_GIT_REPOSITORY = () => "从 Git 仓库导入";
 export const RECONNECT_MISSING_DATASOURCE_CREDENTIALS = () =>
-  "Reconnect missing datasource credentials";
+  "重新连接缺失的数据源凭据";
 export const RECONNECT_MISSING_DATASOURCE_CREDENTIALS_DESCRIPTION = () =>
-  "Fill these with utmost care as the application will not behave normally otherwise";
+  "请仔细填写，否则应用程序将无法正常运行";
 export const RECONNECT_MISSING_DATASOURCE_CREDENTIALS_DESCRIPTION_FOR_AGENTS =
-  () => "Ensure your agent is ready by integrating the required datasources.";
+  () => "通过集成所需的数据源确保您的智能体已准备就绪。";
 export const RECONNECT_DATASOURCE_SUCCESS_MESSAGE1 = () =>
-  "These datasources were imported successfully!";
+  "这些数据源已成功导入！";
 export const RECONNECT_DATASOURCE_SUCCESS_MESSAGE2 = () =>
-  "Please fill up the missing datasources";
-export const ADD_MISSING_DATASOURCES = () => "Add missing datasources";
+  "请填写缺失的数据源";
+export const ADD_MISSING_DATASOURCES = () => "添加缺失的数据源";
 export const SKIP_TO_APPLICATION_TOOLTIP_HEADER = () =>
-  "This action is irreversible.";
+  "此操作不可逆。";
 export const SKIP_TO_APPLICATION_TOOLTIP_DESCRIPTION = () =>
-  `Skip this step to configure datasources later`;
-export const SKIP_TO_APPLICATION = () => "Go to application";
-export const SKIP_TO_APPLICATION_FOR_AGENTS = () => "Go to agent";
-export const SKIP_CONFIGURATION = () => "Skip configuration";
+  `跳过此步骤，稍后配置数据源`;
+export const SKIP_TO_APPLICATION = () => "前往应用程序";
+export const SKIP_TO_APPLICATION_FOR_AGENTS = () => "前往智能体";
+export const SKIP_CONFIGURATION = () => "跳过配置";
 export const SELECT_A_METHOD_TO_ADD_CREDENTIALS = () =>
-  "Select a method to add credentials";
-export const DELETE_CONFIRMATION_MODAL_TITLE = () => `Are you sure?`;
+  "选择添加凭据的方法";
+export const DELETE_CONFIRMATION_MODAL_TITLE = () => `您确定吗？`;
 export const DELETE_CONFIRMATION_MODAL_SUBTITLE = (
   name?: string | null,
   entityType?: string,
 ) =>
-  `You want to remove ${name} from this ${
-    entityType === "Application" ? "application" : "workspace"
-  }`;
+  `您想从此${entityType === "Application" ? "应用程序" : "工作区"}中移除 ${name}`;
 export const PARSING_ERROR = () =>
-  "Syntax error: Unable to parse code, please check error logs to debug";
+  "语法错误：无法解析代码，请检查错误日志以进行调试";
 export const PARSING_WARNING = () =>
-  "Linting errors: Please resolve linting errors before using these functions";
+  "代码检查错误：请在使用这些函数之前解决代码检查错误";
 export const JS_FUNCTION_CREATE_SUCCESS = () =>
-  "New JS function added successfully";
+  "新 JS 函数已成功添加";
 export const JS_FUNCTION_UPDATE_SUCCESS = () =>
-  "JS Function updated successfully";
+  "JS 函数已成功更新";
 export const JS_FUNCTION_DELETE_SUCCESS = () =>
-  "JS function deleted successfully";
-export const JS_OBJECT_BODY_INVALID = () => "JS Object could not be parsed";
+  "JS 函数已成功删除";
+export const JS_OBJECT_BODY_INVALID = () => "无法解析 JS 对象";
 export const JS_ACTION_EXECUTION_ERROR = (jsFunctionName: string) =>
-  `An error occured while trying to execute ${jsFunctionName}, please check error logs to debug`;
+  `尝试执行 ${jsFunctionName} 时发生错误，请检查错误日志以进行调试`;
 //Editor Page
-export const EDITOR_HEADER_SAVE_INDICATOR = () => "Saved";
+export const EDITOR_HEADER_SAVE_INDICATOR = () => "已保存";
 
 //Import Application Succesful
-export const IMPORT_APP_SUCCESSFUL = () => "Application imported successfully";
+export const IMPORT_APP_SUCCESSFUL = () => "应用程序已成功导入";
 //Unable to import application in workspace
 export const UNABLE_TO_IMPORT_APP = () =>
-  "Unable to import application in workspace";
-//
+  "无法在工作区中导入应用";
+
 export const ERROR_IN_EXPORTING_APP = () =>
-  "Error exporting application. Please try again.";
-//undo redo
+  "导出应用时出错，请重试。";
+
+// 撤销/重做
 export const WIDGET_REMOVED = (widgetName: string) =>
-  `${widgetName} is removed`;
+  `${widgetName} 已被移除`;
 export const WIDGET_ADDED = (widgetName: string) =>
-  `${widgetName} is added back`;
+  `${widgetName} 已恢复`;
 export const BULK_WIDGET_REMOVED = (widgetName: string) =>
-  `${widgetName} widgets are removed`;
+  `${widgetName} 个组件已被移除`;
 export const BULK_WIDGET_ADDED = (widgetName: string) =>
-  `${widgetName} widgets are added back`;
+  `${widgetName} 个组件已恢复`;
 
 export const ACTION_CONFIGURATION_CHANGED = (name: string) =>
-  `${name}'s configuration has changed`;
+  `${name} 的配置已更改`;
 
-// Generate page from DB Messages
+// 从数据库生成页面的消息
 
 export const UNSUPPORTED_PLUGIN_DIALOG_TITLE = () =>
-  `We could not auto-generate a page from this Datasource`;
+  `我们无法从此数据源自动生成页面`;
 
 export const UNSUPPORTED_PLUGIN_DIALOG_SUBTITLE = () =>
-  `You can continue building your app with it using our drag & drop builder`;
+  `您可以使用我们的拖放构建器继续构建您的应用`;
 export const UNSUPPORTED_PLUGIN_DIALOG_MAIN_HEADING = () =>
-  `Issue with auto generation`;
+  `自动生成出现问题`;
 
 export const BUILD_FROM_SCRATCH_ACTION_SUBTITLE = () =>
-  "Start from scratch and create your custom UI";
+  "从零开始，创建您自己的自定义界面";
 
-export const BUILD_FROM_SCRATCH_ACTION_TITLE = () => "Build with drag & drop";
+export const BUILD_FROM_SCRATCH_ACTION_TITLE = () => "使用拖放方式构建";
 
-export const GENERATE_PAGE_ACTION_TITLE = () => "Generate page with data";
+export const GENERATE_PAGE_ACTION_TITLE = () => "根据数据生成页面";
 
 export const GENERATE_PAGE_FORM_TITLE = () =>
-  "Generate a page based on your data";
+  "基于您的数据生成页面";
 export const GENERATE_PAGE_FORM_SUB_TITLE = () =>
-  "Use your datasource's schema to generate a simple CRUD page.";
+  "使用您数据源的结构自动生成一个简单的 CRUD 页面。";
 
 export const GEN_CRUD_SUCCESS_MESSAGE = () =>
-  "Hurray! Your application is ready for use.";
-export const GEN_CRUD_INFO_DIALOG_TITLE = () => "How it works?";
+  "太棒了！您的应用已准备就绪，可以使用了。";
+export const GEN_CRUD_INFO_DIALOG_TITLE = () => "它是如何工作的？";
 export const GEN_CRUD_INFO_DIALOG_SUBTITLE = () =>
-  "CRUD page is generated from selected datasource. You can use the form to modify data. Since all your data is already connected, you can add more queries and modify the bindings";
-export const GEN_CRUD_COLUMN_HEADER_TITLE = () => "Column headers fetched";
-export const GEN_CRUD_NO_COLUMNS = () => "No columns found";
-export const GEN_CRUD_DATASOURCE_DROPDOWN_LABEL = () => "Select datasource";
-export const GEN_CRUD_TABLE_HEADER_LABEL = () => "Table header index";
+  "CRUD 页面由所选数据源自动生成。您可以使用表单修改数据。由于所有数据均已连接，您可以添加更多查询并修改绑定。";
+export const GEN_CRUD_COLUMN_HEADER_TITLE = () => "已获取列标题";
+export const GEN_CRUD_NO_COLUMNS = () => "未找到任何列";
+export const GEN_CRUD_DATASOURCE_DROPDOWN_LABEL = () => "选择数据源";
+export const GEN_CRUD_TABLE_HEADER_LABEL = () => "表格标题行索引";
 export const GEN_CRUD_TABLE_HEADER_TOOLTIP_DESC = () =>
-  "Row index of the column headers in the sheet table";
-// Actions Right pane
-export const SEE_CONNECTED_ENTITIES = () => "See all connected entities";
-export const INCOMING_ENTITIES = () => "Incoming entities";
-export const NO_INCOMING_ENTITIES = () => "No incoming entities";
-export const OUTGOING_ENTITIES = () => "Outgoing entities";
-export const NO_OUTGOING_ENTITIES = () => "No outgoing entities";
-export const NO_CONNECTIONS = () => "No connections to show here";
-export const BACK_TO_CANVAS = () => "Back to canvas";
+  "表格中列标题所在的行索引";
+
+// 右侧面板 - 动作
+export const SEE_CONNECTED_ENTITIES = () => "查看所有关联实体";
+export const INCOMING_ENTITIES = () => "传入实体";
+export const NO_INCOMING_ENTITIES = () => "无传入实体";
+export const OUTGOING_ENTITIES = () => "传出实体";
+export const NO_OUTGOING_ENTITIES = () => "无传出实体";
+export const NO_CONNECTIONS = () => "此处无可显示的连接";
+export const BACK_TO_CANVAS = () => "返回画布";
 export const SUGGESTED_WIDGET_DESCRIPTION = () =>
-  "This will add a new widget to the canvas.";
-export const ADD_NEW_WIDGET = () => "Add a widget";
-export const SUGGESTED_WIDGETS = () => "Suggested widgets";
-export const SUGGESTED_WIDGET_TOOLTIP = () => "Add to canvas";
-export const WELCOME_TOUR_STICKY_BUTTON_TEXT = () => "Next mission";
-export const BINDING_SECTION_LABEL = () => "Bindings";
+  "这将在画布上添加一个新组件。";
+export const ADD_NEW_WIDGET = () => "添加组件";
+export const SUGGESTED_WIDGETS = () => "推荐组件";
+export const SUGGESTED_WIDGET_TOOLTIP = () => "添加到画布";
+export const WELCOME_TOUR_STICKY_BUTTON_TEXT = () => "下一步任务";
+export const BINDING_SECTION_LABEL = () => "数据绑定";
 export const ADD_NEW_WIDGET_SUB_HEADING = () =>
-  "Select how you want to display data.";
-export const CONNECT_EXISTING_WIDGET_LABEL = () => "Select a widget";
+  "选择您希望展示数据的方式。";
+export const CONNECT_EXISTING_WIDGET_LABEL = () => "选择一个组件";
 export const CONNECT_EXISTING_WIDGET_SUB_HEADING = () =>
-  "Replace the data of an existing widget";
-export const NO_EXISTING_WIDGETS = () => "Display data in a new widget";
-export const BINDING_WALKTHROUGH_TITLE = () => "Display your data";
+  "替换现有组件的数据";
+export const NO_EXISTING_WIDGETS = () => "在新组件中显示数据";
+export const BINDING_WALKTHROUGH_TITLE = () => "展示您的数据";
 export const BINDING_WALKTHROUGH_DESC = () =>
-  "You can replace data of an existing widget of your page or you can select a new widget.";
+  "您可以替换页面中已有组件的数据，也可以选择一个新组件来展示数据。";
 export const BINDINGS_DISABLED_TOOLTIP = () =>
-  "You can display data when you have a successful response to your query";
+  "当您的查询返回成功响应后，即可展示数据。";
 
-// Data Sources pane
-export const EMPTY_ACTIVE_DATA_SOURCES = () => "No active datasources found.";
+// 数据源面板
+export const EMPTY_ACTIVE_DATA_SOURCES = () => "未找到活跃的数据源。";
 
-// Datasource structure
+// 数据源结构
 
 export const SCHEMA_NOT_AVAILABLE = () =>
-  "We can't show schema for this datasource";
-export const TABLE_NOT_FOUND = () => "Table not found.";
+  "我们无法为此数据源显示结构";
+export const TABLE_NOT_FOUND = () => "未找到表格。";
 export const DATASOURCE_STRUCTURE_INPUT_PLACEHOLDER_TEXT = (name: string) =>
-  `Search tables in ${name}`;
-export const SCHEMA_LABEL = () => "Schema";
+  `在 ${name} 中搜索表格`;
+export const SCHEMA_LABEL = () => "结构";
 export const STRUCTURE_NOT_FETCHED = () =>
-  "We could not fetch the schema of the database.";
+  "我们无法获取数据库的结构。";
 export const TEST_DATASOURCE_AND_FIX_ERRORS = () =>
-  "Test the datasource and fix the errors.";
-export const LOADING_SCHEMA = () => "Loading schema...";
-export const SCHEMA_WALKTHROUGH_TITLE = () => "Query data fast";
+  "测试数据源并修复错误。";
+export const LOADING_SCHEMA = () => "正在加载结构...";
+export const SCHEMA_WALKTHROUGH_TITLE = () => "快速查询数据";
 export const SCHEMA_WALKTHROUGH_DESC = () =>
-  "Select a template from a database table to quickly create your first query. ";
-export const SUGGESTED_TAG = () => "Suggested";
+  "从数据库表中选择一个模板，快速创建您的第一个查询。";
+export const SUGGESTED_TAG = () => "推荐";
 
-// structure - View Mode
+// 结构 - 查看模式
 
-export const DATASOURCE_VIEW_DATA_TAB = () => "View data";
-export const DATASOURCE_CONFIGURATIONS_TAB = () => "Configurations";
-export const DATASOURCE_NO_RECORDS_TO_SHOW = () => "No data records to show";
+export const DATASOURCE_VIEW_DATA_TAB = () => "查看数据";
+export const DATASOURCE_CONFIGURATIONS_TAB = () => "配置";
+export const DATASOURCE_NO_RECORDS_TO_SHOW = () => "无数据记录可显示";
 
-// Git sync
-export const CONNECTED_TO_GIT = () => "Connected to Git";
+// Git 同步
+export const CONNECTED_TO_GIT = () => "已连接到 Git";
 
 export const GIT_DISCONNECT_POPUP_TITLE = () =>
-  `This will disconnect the Git repository from this application`;
+  `这将断开此应用与 Git 仓库的连接`;
 
 export const GIT_DISCONNECT_POPUP_SUBTITLE = () =>
-  `Git features will no more be shown for this application`;
-export const GIT_DISCONNECT_POPUP_MAIN_HEADING = () => `Are you sure?`;
+  `此应用将不再显示 Git 相关功能`;
+export const GIT_DISCONNECT_POPUP_MAIN_HEADING = () => `您确定吗？`;
 
-export const CONFIGURE_GIT = () => "Configure Git";
-export const IMPORT_APP = () => "Import app via Git";
-export const SETTINGS_GIT = () => "Settings";
-export const IMPORT_APP_CTA = () => "Import app";
+export const CONFIGURE_GIT = () => "配置 Git";
+export const IMPORT_APP = () => "通过 Git 导入应用";
+export const SETTINGS_GIT = () => "设置";
+export const IMPORT_APP_CTA = () => "导入应用";
 
-export const GIT_CONNECTION = () => "Git connection";
-export const GIT_IMPORT = () => "Git import";
-export const MERGE = () => "Merge";
-export const GIT_SETTINGS = () => "Git settings";
-export const CONNECT_TO_GIT = () => "Connect to Git repository";
+export const GIT_CONNECTION = () => "Git 连接";
+export const GIT_IMPORT = () => "Git 导入";
+export const MERGE = () => "合并";
+export const GIT_SETTINGS = () => "Git 设置";
+export const CONNECT_TO_GIT = () => "连接到 Git 仓库";
 export const CONNECT_TO_GIT_SUBTITLE = () =>
-  "Checkout branches, make commits, and deploy your application";
-export const REMOTE_URL = () => "Remote URL";
+  "切换分支、提交更改并部署您的应用";
+export const REMOTE_URL = () => "远程 URL";
 export const REMOTE_URL_INFO = () =>
-  `Create an empty Git repository and paste the remote URL here.`;
-export const IMPORT_URL_INFO = () => `Paste the remote URL here:`;
-export const REMOTE_URL_VIA = () => "Remote URL via";
+  `创建一个空的 Git 仓库，并在此粘贴远程 URL。`;
+export const IMPORT_URL_INFO = () => `在此处粘贴远程 URL：`;
+export const REMOTE_URL_VIA = () => "远程 URL 来源";
 
-export const USER_PROFILE_SETTINGS_TITLE = () => "User settings";
-export const GIT_USER_SETTINGS_TITLE = () => "Git author";
+export const USER_PROFILE_SETTINGS_TITLE = () => "用户设置";
+export const GIT_USER_SETTINGS_TITLE = () => "Git 作者";
 
-export const USE_DEFAULT_CONFIGURATION = () => "Use default configuration";
-export const AUTHOR_NAME_ONLY = () => "Name";
-export const AUTHOR_EMAIL_ONLY = () => "E-mail";
-export const AUTHOR_NAME = () => "Author name";
-export const AUTHOR_EMAIL = () => "Author email";
-export const AUTHOR_NAME_CANNOT_BE_EMPTY = () => "Author name cannot be empty";
+export const USE_DEFAULT_CONFIGURATION = () => "使用默认配置";
+export const AUTHOR_NAME_ONLY = () => "姓名";
+export const AUTHOR_EMAIL_ONLY = () => "邮箱";
+export const AUTHOR_NAME = () => "作者姓名";
+export const AUTHOR_EMAIL = () => "作者邮箱";
+export const AUTHOR_NAME_CANNOT_BE_EMPTY = () => "作者姓名不能为空";
 export const AUTHOR_EMAIL_CANNOT_BE_EMPTY = () =>
-  "Author email cannot be empty";
+  "作者邮箱不能为空";
 
-export const NAME_YOUR_NEW_BRANCH = () => "Name your new branch";
-export const SWITCH_BRANCHES = () => "Switch branches";
+export const NAME_YOUR_NEW_BRANCH = () => "为新分支命名";
+export const SWITCH_BRANCHES = () => "切换分支";
 
-export const DOCUMENTATION = () => "Documentation";
-export const DOCUMENTATION_TOOLTIP = () => "Open docs in new tab";
-export const CONNECT = () => "Connect";
-export const LATEST_DP_TITLE = () => "Latest deployed preview";
-export const LATEST_DP_SUBTITLE = () => "last deployed";
-export const CHECK_DP = () => "CHECK";
-export const DEPLOY_TO_CLOUD = () => "Deploy to cloud";
+export const DOCUMENTATION = () => "文档";
+export const DOCUMENTATION_TOOLTIP = () => "在新标签页中打开文档";
+export const CONNECT = () => "连接";
+export const LATEST_DP_TITLE = () => "最新部署预览";
+export const LATEST_DP_SUBTITLE = () => "上次部署";
+export const CHECK_DP = () => "查看";
+export const DEPLOY_TO_CLOUD = () => "部署到云端";
 export const DEPLOY_WITHOUT_GIT = () =>
-  "Deploy your application without version control";
-export const COMMIT_CHANGES = () => "Commit changes";
-export const COMMIT_TO = () => "Commit to";
-export const COMMIT_AND_PUSH = () => "Commit & push";
-export const PULL_CHANGES = () => "Pull changes";
+  "在不使用版本控制的情况下部署您的应用";
+export const COMMIT_CHANGES = () => "提交更改";
+export const COMMIT_TO = () => "提交至";
+export const COMMIT_AND_PUSH = () => "提交并推送";
+export const PULL_CHANGES = () => "拉取更改";
 export const REGENERATE_SSH_KEY = (keyType: string, keySize: number) =>
-  `Regenerate ${keyType} ${keySize} key`;
+  `重新生成 ${keyType} ${keySize} 密钥`;
 export const GENERATE_SSH_KEY = (keyType: string, keySize: number) =>
-  `${keyType} ${keySize} key`;
+  `${keyType} ${keySize} 密钥`;
 export const SSH_KEY_PLATFORM = (name: string) => ` (${name})`;
-export const SSH_KEY = () => "SSH key";
-export const COPY_SSH_KEY = () => "Copy SSH key";
-export const SSH_KEY_GENERATED = () => "SSH key generated";
+export const SSH_KEY = () => "SSH 密钥";
+export const COPY_SSH_KEY = () => "复制 SSH 密钥";
+export const SSH_KEY_GENERATED = () => "SSH 密钥已生成";
 export const REGENERATE_KEY_CONFIRM_MESSAGE = () =>
-  "This might cause the application to break. This key needs to be updated in your Git repository too!";
+  "这可能会导致应用中断。此密钥也需要在您的 Git 仓库中更新！";
 export const DEPLOY_KEY_USAGE_GUIDE_MESSAGE = () =>
-  "Paste this key in your repository settings and give it write access.";
+  "请将此密钥粘贴到您的仓库设置中，并授予写入权限。";
 export const COMMITTING_AND_PUSHING_CHANGES = () =>
-  "Committing and pushing changes...";
+  "正在提交并推送更改...";
 export const DISCARDING_AND_PULLING_CHANGES = () =>
-  "Discarding and pulling changes...";
-export const DISCARD_SUCCESS = () => "Discarded changes successfully.";
-export const DISCARD_AND_PULL_SUCCESS = () => "Pulled from remote successfully";
+  "正在丢弃并拉取更改...";
+export const DISCARD_SUCCESS = () => "已成功丢弃更改。";
+export const DISCARD_AND_PULL_SUCCESS = () => "已成功从远程拉取。";
 
-export const IS_MERGING = () => "Merging changes...";
+export const IS_MERGING = () => "正在合并更改...";
 
-export const MERGE_CHANGES = () => "Merge changes";
-export const SELECT_BRANCH_TO_MERGE = () => "Select branch to merge";
-export const CONNECT_GIT_BETA = () => "Connect Git (Beta)";
-export const RETRY = () => "Retry";
-export const CREATE_NEW_BRANCH = () => "Create new branch";
-export const ERROR_WHILE_PULLING_CHANGES = () => "ERROR WHILE PULLING CHANGES";
-export const SUBMIT = () => "Submit";
+export const MERGE_CHANGES = () => "合并更改";
+export const SELECT_BRANCH_TO_MERGE = () => "选择要合并的分支";
+export const CONNECT_GIT_BETA = () => "连接 Git（Beta）";
+export const RETRY = () => "重试";
+export const CREATE_NEW_BRANCH = () => "创建新分支";
+export const ERROR_WHILE_PULLING_CHANGES = () => "拉取更改时出错";
+export const SUBMIT = () => "提交";
 export const GIT_USER_UPDATED_SUCCESSFULLY = () =>
-  "Git user updated successfully";
+  "Git 用户信息已成功更新";
 export const REMOTE_URL_INPUT_PLACEHOLDER = () =>
   "git@example.com:user/repository.git";
-export const GIT_COMMIT_MESSAGE_PLACEHOLDER = () => "Your commit message here";
-export const INVALID_USER_DETAILS_MSG = () => "Please enter valid user details";
+export const GIT_COMMIT_MESSAGE_PLACEHOLDER = () => "在此输入提交信息";
+export const INVALID_USER_DETAILS_MSG = () => "请输入有效的用户信息";
 export const PASTE_SSH_URL_INFO = () =>
-  "Please enter a valid SSH URL of your repository";
-export const GENERATE_KEY = () => "Generate key";
-export const UPDATE_CONFIG = () => "Update config";
-export const CONNECT_BTN_LABEL = () => "Connect";
-export const IMPORT_BTN_LABEL = () => "Import";
-export const FETCH_GIT_STATUS = () => "Fetching status...";
-export const FETCH_MERGE_STATUS = () => "Checking mergeability...";
+  "请输入有效的仓库 SSH 地址";
+export const GENERATE_KEY = () => "生成密钥";
+export const UPDATE_CONFIG = () => "更新配置";
+export const CONNECT_BTN_LABEL = () => "连接";
+export const IMPORT_BTN_LABEL = () => "导入";
+export const FETCH_GIT_STATUS = () => "正在获取状态...";
+export const FETCH_MERGE_STATUS = () => "正在检查是否可合并...";
 export const NO_MERGE_CONFLICT = () =>
-  "This branch has no conflicts with the base branch.";
-export const MERGE_CONFLICT_ERROR = () => "Merge conflicts found!";
-export const FETCH_MERGE_STATUS_FAILURE = () => "Unable to fetch merge status";
+  "此分支与基础分支无冲突。";
+export const MERGE_CONFLICT_ERROR = () => "发现合并冲突！";
+export const FETCH_MERGE_STATUS_FAILURE = () => "无法获取合并状态";
 export const GIT_UPSTREAM_CHANGES = () =>
-  "Looks like there are pending upstream changes. We will pull the changes and push them to your repository.";
+  "看起来有上游待处理的更改。我们将拉取这些更改并推送到您的仓库。";
 export const GIT_CONFLICTING_INFO = () =>
-  "Please resolve the merge conflicts manually on your repository.";
+  "请在您的仓库中手动解决合并冲突。";
 export const CANNOT_PULL_WITH_LOCAL_UNCOMMITTED_CHANGES = () =>
-  "You have uncommitted changes. Please commit or discard before pulling the remote changes.";
+  "您有未提交的本地更改。请先提交或丢弃后再拉取远程更改。";
 export const CANNOT_MERGE_DUE_TO_UNCOMMITTED_CHANGES = () =>
-  "Your current branch has uncommitted changes. Please commit them before proceeding to merge.";
+  "当前分支有未提交的更改。请先提交后再进行合并。";
 
 export const DISCONNECT_SERVICE_SUBHEADER = () =>
-  "Changes to this section can disrupt user authentication. Proceed with caution.";
+  "对此部分的更改可能会影响用户身份验证。请谨慎操作。";
 export const DISCONNECT_SERVICE_WARNING = () =>
-  "will be removed as primary method of authentication";
+  "将被移除作为主要的身份验证方式";
 export const AUTHENTICATION_METHOD_ENABLED = (methodName: string) => `
-  ${methodName} authentication is enabled
+  ${methodName} 身份验证已启用
 `;
 
 export const REVOKE_EXISTING_REPOSITORIES = () =>
-  "Revoke existing repositories";
+  "撤销现有仓库";
 export const REVOKE_EXISTING_REPOSITORIES_INFO = () =>
-  "To make space for newer repositories, you can remove existing repositories.";
-export const CONTACT_SUPPORT = () => "Contact support";
+  "为了给新仓库腾出空间，您可以移除现有的仓库。";
+export const CONTACT_SUPPORT = () => "联系支持";
 export const CONTACT_SALES_MESSAGE_ON_INTERCOM = (workspaceName: string) =>
-  `Hey there, thanks for getting in touch! We understand that you’d like to extend the number of private repos for your ${workspaceName}. Could you tell us how many private repositories you require and why? We'll get back to you in a short while.`;
-export const REPOSITORY_LIMIT_REACHED = () => "Repository limit reached";
+  `您好，感谢联系！我们了解到您希望为您的 ${workspaceName} 增加私有仓库数量。请问您需要多少个私有仓库？用途是什么？我们会尽快与您联系。`;
+export const REPOSITORY_LIMIT_REACHED = () => "仓库数量已达上限";
 export const REPOSITORY_LIMIT_REACHED_INFO = () =>
-  "Adding and using upto 3 repositories is free. To add more repositories, kindly upgrade.";
+  "免费用户最多可添加并使用 3 个仓库。如需添加更多，请升级套餐。";
 export const APPLICATION_IMPORT_SUCCESS = () =>
-  `Your application is ready to use.`;
+  `您的应用已准备就绪，可以使用了。`;
 export const APPLICATION_IMPORT_SUCCESS_DESCRIPTION = () =>
-  "All your datasources are configured and ready to use.";
+  "您的所有数据源均已配置完成，随时可用。";
 export const NONE_REVERSIBLE_MESSAGE = () =>
-  "This action is non-reversible. Please proceed with caution.";
+  "此操作不可逆，请谨慎操作。";
 export const CONTACT_SUPPORT_TO_UPGRADE = () =>
-  "Please contact support to upgrade. You can add unlimited private repositories in upgraded plan.";
+  "请联系支持团队进行升级。升级后，您可以添加无限数量的私有仓库。";
 export const REVOKE_CAUSE_APPLICATION_BREAK = () =>
-  "Revoking your repository might cause the application to break.";
-export const REVOKE_GIT = () => "Revoke access";
-export const DISCONNECT = () => "Disconnect";
-export const REVOKE = () => "Revoke";
-export const REVOKE_ACCESS = () => "Revoke Access";
-export const GIT_DISCONNECTION_SUBMENU = () => "Git Connection > Disconnect";
+  "撤销仓库访问权限可能会导致应用无法正常运行。";
+export const REVOKE_GIT = () => "撤销访问";
+export const DISCONNECT = () => "断开连接";
+export const REVOKE = () => "撤销";
+export const REVOKE_ACCESS = () => "撤销访问权限";
+export const GIT_DISCONNECTION_SUBMENU = () => "Git 连接 > 断开连接";
 export const DISCONNECT_FROM_GIT = (name: string) =>
-  `Disconnect ${name} from Git`;
-export const GIT_REVOKE_ACCESS = (name: string) => `Revoke access to ${name}`;
+  `将 ${name} 从 Git 断开连接`;
+export const GIT_REVOKE_ACCESS = (name: string) => `撤销对 ${name} 的访问权限`;
 export const GIT_TYPE_REPO_NAME_FOR_REVOKING_ACCESS = (name: string) =>
-  `Type “${name}” in the input box to revoke access.`;
-export const APPLICATION_NAME = () => "Application name";
-export const OPEN_REPO = () => "Open repository";
-export const CONNECTING_REPO = () => "Connecting to Git repository";
-export const IMPORTING_APP_FROM_GIT = () => "Importing application from Git";
+  `请在输入框中输入 “${name}” 以撤销访问权限。`;
+export const APPLICATION_NAME = () => "应用名称";
+export const OPEN_REPO = () => "打开仓库";
+export const CONNECTING_REPO = () => "正在连接 Git 仓库";
+export const IMPORTING_APP_FROM_GIT = () => "正在从 Git 导入应用";
 export const CONFIRM_SSH_KEY = () =>
-  "Please make sure your SSH key has write access.";
-export const READ_DOCUMENTATION = () => "Read documentation";
-export const LEARN_MORE = () => "Learn more";
+  "请确保您的 SSH 密钥具有写入权限。";
+export const READ_DOCUMENTATION = () => "阅读文档";
+export const LEARN_MORE = () => "了解更多";
 
-export const I_UNDERSTAND = () => "I understand";
-export const GIT_NO_UPDATED_TOOLTIP = () => "No new updates to push";
+export const I_UNDERSTAND = () => "我已了解";
+export const GIT_NO_UPDATED_TOOLTIP = () => "没有新的更新可推送";
 
-export const FIND_OR_CREATE_A_BRANCH = () => "Find or create a branch";
-export const SYNC_BRANCHES = () => "Sync branches";
+export const FIND_OR_CREATE_A_BRANCH = () => "查找或创建分支";
+export const SYNC_BRANCHES = () => "同步分支";
 
 export const CONFLICTS_FOUND = () =>
-  "Conflicts found. Please resolve them and pull again.";
-export const UNCOMMITTED_CHANGES = () => "You have uncommitted changes";
+  "发现冲突。请解决冲突后重新拉取。";
+export const UNCOMMITTED_CHANGES = () => "您有未提交的更改";
 export const NO_COMMITS_TO_PULL = () =>
-  "No commits to pull. This branch is in sync with the remote repository";
+  "无可拉取的提交。此分支已与远程仓库同步。";
 export const CONFLICTS_FOUND_WHILE_PULLING_CHANGES = () =>
-  "Conflicts found while pulling changes.";
-export const NOT_LIVE_FOR_YOU_YET = () => "It's not live for you yet";
-export const COMING_SOON = () => "Coming Soon!";
+  "拉取更改时发现冲突。";
+export const NOT_LIVE_FOR_YOU_YET = () => "此功能尚未对您开放";
+export const COMING_SOON = () => "即将推出！";
 export const CONNECTING_TO_REPO_DISABLED = () =>
-  "Connecting to a Git repository is disabled";
-export const DURING_ONBOARDING_TOUR = () => "during the onboarding tour";
-export const MERGED_SUCCESSFULLY = () => "Merged successfully";
+  "连接 Git 仓库功能已禁用";
+export const DURING_ONBOARDING_TOUR = () => "在新手引导过程中";
+export const MERGED_SUCCESSFULLY = () => "合并成功";
 export const DISCARD_CHANGES_WARNING = () =>
-  "This action will replace your local changes with the latest remote version.";
-export const DISCARD_CHANGES = () => "Discard & pull";
+  "此操作将用远程最新版本覆盖您的本地更改。";
+export const DISCARD_CHANGES = () => "丢弃并拉取";
 
 // GIT DEPLOY begin
-export const DEPLOY = () => "Deploy";
-export const DEPLOY_YOUR_APPLICATION = () => "Deploy your application";
-export const CHANGES_APP_SETTINGS = () => "Application settings modified";
-export const CHANGES_THEME = () => "Theme modified";
+export const DEPLOY = () => "部署";
+export const DEPLOY_YOUR_APPLICATION = () => "部署您的应用";
+export const CHANGES_APP_SETTINGS = () => "应用设置已修改";
+export const CHANGES_THEME = () => "主题已修改";
 export const CHANGES_SINCE_LAST_DEPLOYMENT = () =>
-  "Changes since last deployment";
-export const CHANGES_ONLY_USER = () => "Changes since last commit";
+  "自上次部署以来的更改";
+export const CHANGES_ONLY_USER = () => "自上次提交以来的更改";
 export const CHANGES_MADE_SINCE_LAST_COMMIT = () =>
-  "Changes made since last commit";
+  "自上次提交以来所做的更改";
 export const CHANGES_ONLY_MIGRATION = () =>
-  "Appsmith update changes since last commit";
+  "自上次提交以来 Appsmith 平台更新产生的更改";
 export const CHANGES_USER_AND_MIGRATION = () =>
-  "Appsmith update and user changes since last commit";
+  "自上次提交以来 Appsmith 平台更新和用户所做的更改";
 export const CURRENT_PAGE_DISCARD_WARNING = (page: string) =>
-  `Current page (${page}) is in the discard list.`;
+  `当前页面（${page}）在丢弃列表中。`;
 export const DISCARD_MESSAGE = () =>
-  `Some changes may reappear after discarding them, these changes support new features in Appsmith. You can safely commit them to your repository.`;
+  `某些更改在丢弃后可能会再次出现，这些更改用于支持 Appsmith 的新功能。您可以安全地将它们提交到您的仓库中。`;
 // GIT DEPLOY end
 
 // GIT CHANGE LIST begin
 export const CHANGES_FROM_APPSMITH = () =>
-  "Some changes are platform upgrades from Appsmith.";
+  "部分更改来自 Appsmith 平台升级。";
 export const TRY_TO_PULL = () =>
-  "We will try to pull before pushing your changes.";
+  "在推送您的更改前，我们将尝试先拉取远程更新。";
 export const NOT_PUSHED_YET = () =>
-  "These are the commits that haven't been pushed to remote yet.";
+  "以下提交尚未推送到远程仓库。";
 // GIT CHANGE LIST end
 
 // GIT DELETE BRANCH begin
-export const DELETE = () => "Delete";
-export const LOCAL_BRANCHES = () => "Local branches";
-export const REMOTE_BRANCHES = () => "Remote branches";
+export const DELETE = () => "删除";
+export const LOCAL_BRANCHES = () => "本地分支";
+export const REMOTE_BRANCHES = () => "远程分支";
 
 export const DELETE_BRANCH_SUCCESS = (branchName: string) =>
-  `Successfully deleted branch: ${branchName}`;
+  `成功删除分支：${branchName}`;
 
 // warnings
 export const DELETE_BRANCH_WARNING_CHECKED_OUT = (currentBranchName: string) =>
-  `Cannot delete checked out branch. Please check out other branch before deleting ${currentBranchName}.`;
+  `无法删除当前检出的分支。请先切换到其他分支，再删除 ${currentBranchName}。`;
 export const DELETE_BRANCH_WARNING_DEFAULT = (defaultBranchName: string) =>
-  `Cannot delete default branch: ${defaultBranchName}`;
+  `无法删除默认分支：${defaultBranchName}`;
 // GIT DELETE BRANCH end
 
 // GIT ERRORS begin
 export const ERROR_GIT_AUTH_FAIL = () =>
-  "Please make sure that regenerated SSH key is added and has write access to the repository.";
+  "请确保已将重新生成的 SSH 密钥添加到仓库，并授予写入权限。";
 export const ERROR_GIT_INVALID_REMOTE = () =>
-  "Either the remote repository doesn't exist or is unreachable.";
+  "远程仓库不存在或无法访问。";
 // GIT ERRORS end
 
 // Git Connect V2
-export const CHOOSE_A_GIT_PROVIDER_STEP = () => "Choose a Git provider";
-export const GENERATE_SSH_KEY_STEP = () => "Generate SSH key";
-export const ADD_DEPLOY_KEY_STEP = () => "Add deploy key";
+export const CHOOSE_A_GIT_PROVIDER_STEP = () => "选择 Git 服务提供商";
+export const GENERATE_SSH_KEY_STEP = () => "生成 SSH 密钥";
+export const ADD_DEPLOY_KEY_STEP = () => "添加部署密钥";
 export const CHOOSE_GIT_PROVIDER_QUESTION = () =>
-  "To begin with, choose your Git service provider";
+  "首先，请选择您的 Git 服务提供商";
 export const IS_EMPTY_REPO_QUESTION = () =>
-  "Do you have an existing empty repository to connect to Git?";
-export const HOW_TO_CREATE_EMPTY_REPO = () => "How to create a new repository?";
+  "您是否已有可用于连接的空仓库？";
+export const HOW_TO_CREATE_EMPTY_REPO = () => "如何创建新仓库？";
 export const IMPORT_APP_IF_NOT_EMPTY = () =>
-  "If you already have an app connected to Git, you can import it to the workspace.";
+  "如果您已有连接到 Git 的应用，可以将其导入到当前工作区。";
 export const IMPORT_ARTIFACT_IF_NOT_EMPTY = (artifactType: string) =>
-  `If you already have an ${artifactType.toLocaleLowerCase()} connected to Git, you can import it to the workspace.`;
+  `如果您已有连接到 Git 的 ${artifactType.toLocaleLowerCase()}，可以将其导入到当前工作区。`;
 export const I_HAVE_EXISTING_ARTIFACT_REPO = (artifactType: string) =>
-  `I have an existing appsmith ${artifactType.toLocaleLowerCase()} connected to Git`;
+  `我已有连接到 Git 的 Appsmith ${artifactType.toLocaleLowerCase()}`;
 export const I_HAVE_EXISTING_REPO = () =>
-  "I have an existing appsmith app connected to Git";
+  "我已有连接到 Git 的 Appsmith 应用";
 export const ERROR_REPO_NOT_EMPTY_TITLE = () =>
-  "The repo you added isn't empty";
+  "您添加的仓库不是空的";
 export const ERROR_REPO_NOT_EMPTY_MESSAGE = () =>
-  "Kindly create a new repository and provide its remote SSH URL here. We require an empty repository to continue.";
-export const READ_DOCS = () => "Read Docs";
+  "请创建一个新的空仓库，并在此处提供其远程 SSH URL。我们需要一个空仓库才能继续。";
+export const READ_DOCS = () => "阅读文档";
 export const COPY_SSH_URL_MESSAGE = () =>
-  "To generate the SSH Key, in your repo, copy the Remote SSH URL & paste it in the input field below.";
-export const REMOTE_URL_INPUT_LABEL = () => "Remote SSH URL";
+  "要生成 SSH 密钥，请在您的仓库中复制远程 SSH URL 并粘贴到下方输入框中。";
+export const REMOTE_URL_INPUT_LABEL = () => "远程 SSH URL";
 export const HOW_TO_COPY_REMOTE_URL = () =>
-  "How to copy & paste SSH remote URL";
-export const ERROR_SSH_KEY_MISCONF_TITLE = () => "SSH key misconfiguration";
+  "如何复制并粘贴 SSH 远程 URL？";
+export const ERROR_SSH_KEY_MISCONF_TITLE = () => "SSH 密钥配置错误";
 export const ERROR_SSH_KEY_MISCONF_MESSAGE = () =>
-  "It seems that your SSH key hasn't been added to your repository. To proceed, please revisit the steps below and configure your SSH key correctly.";
+  "看起来您的 SSH 密钥尚未添加到仓库中。请返回以下步骤，正确配置您的 SSH 密钥。";
 export const ADD_DEPLOY_KEY_STEP_TITLE = () =>
-  "Add deploy key & give write access";
+  "添加部署密钥并授予写入权限";
 export const HOW_TO_ADD_DEPLOY_KEY = () =>
-  "How to paste SSH Key in repo and give write access?";
+  "如何在仓库中粘贴 SSH 密钥并授予写入权限？";
 export const CONSENT_ADDED_DEPLOY_KEY = () =>
-  "I've added the deploy key and gave it write access";
-export const PREVIOUS_STEP = () => "Previous step";
-export const GIT_AUTHOR = () => "Git author";
-export const DISCONNECT_GIT = () => "Disconnect Git";
+  "我已添加部署密钥并授予写入权限";
+export const PREVIOUS_STEP = () => "上一步";
+export const GIT_AUTHOR = () => "Git 作者";
+export const DISCONNECT_GIT = () => "断开 Git 连接";
 export const DISCONNECT_GIT_MESSAGE = () =>
-  "This is irreversible. If you wish to reconnect, you will have to connect a new empty repository.";
-export const GENERATE_DEPLOY_KEY_TITLE = () => "Deploy key";
+  "此操作不可逆。如需重新连接，您必须连接一个新的空仓库。";
+export const GENERATE_DEPLOY_KEY_TITLE = () => "部署密钥";
 export const GENERATE_DEPLOY_KEY_MESSAGE = () =>
-  "Generate a new deploy key. Then, add the new key to your Git repository to restore this app’s connection.";
-export const GENERATE_DEPLOY_KEY_BTN = () => "Generate deploy key";
-export const GENERATE_DEPLOY_KEY_MODAL_TITLE = () => "Generate deploy key";
-export const GENERATE_DEPLOY_KEY_MODAL_WAIT_TEXT = () => "Saving deploy key...";
+  "生成一个新的部署密钥。然后，将新密钥添加到您的 Git 仓库以恢复此应用的连接。";
+export const GENERATE_DEPLOY_KEY_BTN = () => "生成部署密钥";
+export const GENERATE_DEPLOY_KEY_MODAL_TITLE = () => "生成部署密钥";
+export const GENERATE_DEPLOY_KEY_MODAL_WAIT_TEXT = () => "正在保存部署密钥...";
 export const INVALID_DEPLOY_KEY_WARNING = () =>
-  "Your current deploy key may be invalid or outdated. Try generating a new key below and adding it to your Git repository.";
-export const AUTOCOMMIT = () => "Auto - commit";
+  "您当前的部署密钥可能无效或已过期。请尝试在下方生成新密钥并添加到您的 Git 仓库中。";
+export const AUTOCOMMIT = () => "自动提交";
 export const AUTOCOMMIT_MESSAGE = () =>
-  "Enable/disable auto migrations from Appsmith.";
-export const AUTOCOMMIT_ENABLE = () => "Enable auto - commit";
-export const AUTOCOMMIT_DISABLE = () => "Disable auto - commit";
+  "启用/禁用来自 Appsmith 的自动迁移提交。";
+export const AUTOCOMMIT_ENABLE = () => "启用自动提交";
+export const AUTOCOMMIT_DISABLE = () => "禁用自动提交";
 export const AUTOCOMMIT_CONFIRM_DISABLE_MESSAGE = () =>
-  "Disabling auto-commit may result in uncommitted system changes after an Appsmith instance upgrade, requiring manual handling and potential discrepancies in Git versioning.";
+  "禁用自动提交后，在 Appsmith 实例升级后可能会产生未提交的系统更改，需要手动处理，并可能导致 Git 版本不一致。";
 export const AUTOCOMMIT_IN_PROGRESS_MESSAGE = () =>
-  "Auto-committing Appsmith upgrade changes...";
+  "正在自动提交 Appsmith 升级产生的更改...";
 export const AUTOCOMMIT_ENABLED_TOAST = () =>
-  "Auto-commit enabled successfully";
+  "已成功启用自动提交";
 export const AUTOCOMMIT_DISABLED_TOAST = () =>
-  "Auto-commit disabled successfully";
+  "已成功禁用自动提交";
 export const NEED_EMPTY_REPO_MESSAGE = () =>
-  "You need an empty repository to connect to Git on Appsmith, please create one on your Git service provider to continue.";
+  "您需要一个空仓库才能在 Appsmith 中连接 Git。请在您的 Git 服务提供商处创建一个空仓库以继续。";
 export const GIT_IMPORT_WAITING = () =>
-  "Please wait while we import the app...";
+  "正在导入应用，请稍候...";
 export const GIT_CONNECT_WAITING = () =>
-  "Please wait while we connect to Git...";
-export const CONNECT_GIT_TEXT = () => "Connect Git";
+  "正在连接 Git，请稍候...";
+export const CONNECT_GIT_TEXT = () => "连接 Git";
 export const ERROR_SSH_RECONNECT_MESSAGE = () =>
-  "We couldn't connect to the repo due to a missing deploy key. You can fix this in two ways:";
+  "由于缺少部署密钥，我们无法连接到仓库。您可以通过以下两种方式修复：";
 export const ERROR_SSH_RECONNECT_OPTION1 = () =>
-  "Copy the SSH key below and add it to your repository.";
+  "复制下方的 SSH 密钥并将其添加到您的仓库中。";
 export const ERROR_SSH_RECONNECT_OPTION2 = () =>
-  "If you want to connect a new repository, you can disconnect and do that instead.";
-export const COPIED_SSH_KEY = () => "Copied SSH key";
-export const NO_COPIED_SSH_KEY = () => "Could not copy SSH key";
+  "如果您想连接新仓库，也可以先断开当前连接，再进行操作。";
+export const COPIED_SSH_KEY = () => "已复制 SSH 密钥";
+export const NO_COPIED_SSH_KEY = () => "无法复制 SSH 密钥";
 // Git Connect V2 end
 
 // Git Branch Protection
-export const UPDATE = () => "Update";
-export const DEFAULT_BRANCH = () => "Default branch";
+export const UPDATE = () => "更新";
+export const DEFAULT_BRANCH = () => "默认分支";
 export const DEFAULT_BRANCH_DESC = (artifactNoun: string) =>
-  `This is the base branch of the ${artifactNoun}. Users launching the ${artifactNoun} from the dashboard will see the deployed version from this branch.`;
-export const BRANCH_PROTECTION = () => "Branch protection";
+  `这是 ${artifactNoun} 的基础分支。用户从仪表盘启动 ${artifactNoun} 时，将看到从此分支部署的版本。`;
+export const BRANCH_PROTECTION = () => "分支保护";
 export const BRANCH_PROTECTION_DESC = () =>
-  "Protected branches enable you to enforce Git workflows. Changes to the app are not allowed in the protected branches.";
-export const GO_TO_SETTINGS = () => "Go to settings";
+  "受保护的分支可帮助您强制执行 Git 工作流。在受保护的分支中不允许对应用进行更改。";
+export const GO_TO_SETTINGS = () => "前往设置";
 export const NOW_PROTECT_BRANCH = () =>
-  "You can now protect your default branch.";
+  "您现在可以保护您的默认分支了。";
 export const APPSMITH_ENTERPRISE = () => "Appsmith Enterprise";
-export const PROTECT_BRANCH_SUCCESS = () => "Changed protected branches";
+export const PROTECT_BRANCH_SUCCESS = () => "已更新受保护的分支";
 export const UPDATE_DEFAULT_BRANCH_SUCCESS = (branchName: string) =>
-  `Updated default branch ${!!branchName ? `to ${branchName}` : ""}`;
+  `默认分支已更新${!!branchName ? `为 ${branchName}` : ""}`;
 export const CONTACT_ADMIN_FOR_GIT = () =>
-  "Please contact your workspace admin to connect your app to a git repo";
+  "请联系您的工作区管理员，将您的应用连接到 Git 仓库";
 export const BRANCH_PROTECTION_CALLOUT_MSG = () =>
-  "The branch is protected; please switch to or create a new branch to edit the app.";
+  "当前分支已受保护；请切换到其他分支或创建新分支以编辑应用。";
 export const BRANCH_PROTECTION_CALLOUT_CREATE_BRANCH = () =>
-  "Create new branch";
-export const BRANCH_PROTECTION_CALLOUT_UNPROTECT = () => "Unprotect branch";
+  "创建新分支";
+export const BRANCH_PROTECTION_CALLOUT_UNPROTECT = () => "取消保护分支";
 export const BRANCH_PROTECTION_CALLOUT_UNPROTECT_LOADING = () =>
-  "Unprotecting branch ...";
-export const BRANCH_PROTECTION_PROTECTED = () => "Protected";
+  "正在取消分支保护...";
+export const BRANCH_PROTECTION_PROTECTED = () => "已保护";
 // Git Branch Protection end
 
 // Git Connection Success
-export const GIT_CONNECT_SUCCESS_TITLE = () => "Successfully connected to Git";
+export const GIT_CONNECT_SUCCESS_TITLE = () => "已成功连接到 Git";
 export const GIT_CONNECT_SUCCESS_MESSAGE = () =>
-  "Now you can start collaborating with your team members by committing, merging and deploying your app";
+  "现在，您可以通过提交、合并和部署应用，与团队成员协作开发。";
 export const GIT_CONNECT_SUCCESS_ACTION_CONTINUE = (
   artifactType: string = "applications",
-) => `Continue to edit ${artifactType}`;
-export const GIT_CONNECT_SUCCESS_ACTION_SETTINGS = () => "Protect your branch";
+) => `继续编辑 ${artifactType}`;
+export const GIT_CONNECT_SUCCESS_ACTION_SETTINGS = () => "保护您的分支";
 export const GIT_CONNECT_SUCCESS_PROTECTION_MSG = () =>
-  "We recommend protecting your default branch to have a seamless collaboration.";
+  "我们建议保护您的默认分支，以实现顺畅的团队协作。";
 export const GIT_CONNECT_SUCCESS_GENERIC_MESSAGE = (artifactType: string) =>
-  `You're all set! Your ${artifactType} is now connected to Git.`;
-export const GIT_CONNECT_SUCCESS_REPO_NAME = () => "Repository name";
-export const GIT_CONNECT_SUCCESS_DEFAULT_BRANCH = () => "Default branch";
+  `一切就绪！您的 ${artifactType} 现已连接到 Git。`;
+export const GIT_CONNECT_SUCCESS_REPO_NAME = () => "仓库名称";
+export const GIT_CONNECT_SUCCESS_DEFAULT_BRANCH = () => "默认分支";
 export const GIT_CONNECT_SUCCESS_DEFAULT_BRANCH_TOOLTIP = () =>
-  "This is the base branch of the app. Users launching the app from the dashboard will see the deployed version from this branch.";
+  "这是应用的基础分支。用户从仪表盘启动应用时，将看到从此分支部署的版本。";
 export const GIT_CONNECT_SUCCESS_PROTECTION_DOC_CTA = () =>
-  "Learn more about branch protection";
+  "了解有关分支保护的更多信息";
 export const GIT_CONNECT_SUCCESS_GENERIC_DOC_CTA = () =>
-  "Learn more about how to work with Git.";
+  "了解如何使用 Git 协作开发。";
 // Git Connection Success end
 
-export const GENERAL = () => "General";
-export const BRANCH = () => "Branch";
+export const GENERAL = () => "通用";
+export const BRANCH = () => "分支";
 
-export const CONTINUOUS_DELIVERY = () => "Continuous delivery";
-export const CONFIGURE_CD_TITLE = () => "Configure continuous delivery";
+export const CONTINUOUS_DELIVERY = () => "持续交付";
+export const CONFIGURE_CD_TITLE = () => "配置持续交付";
 export const CONFIGURE_CD_DESC = () =>
-  "To automatically trigger a pull when changes occur on the remote branch, consider upgrading to our enterprise plan for enhanced functionality";
-export const TRY_APPSMITH_ENTERPRISE = () => "Try Appsmith Enterprise";
+  "若要在远程分支发生更改时自动触发拉取操作，请考虑升级至我们的企业版以获得增强功能。";
+export const TRY_APPSMITH_ENTERPRISE = () => "试用 Appsmith Enterprise";
 
 export const NAV_DESCRIPTION = () =>
-  `Navigate to any page, widget or file across this project.`;
+  `在此项目中快速导航到任意页面、组件或文件。`;
 export const ACTION_OPERATION_DESCRIPTION = () =>
-  `Create a new query, API or JS Object`;
+  `创建新的查询、API 或 JS 对象`;
 export const TABLE_WIDGET_VALIDATION_ASSIST_PROMPT = () =>
-  `Access the current cell using `;
+  `使用以下方式访问当前单元格：`;
 
 export const TRIGGER_ACTION_VALIDATION_ERROR = (
   functionName: string,
@@ -1237,1536 +1235,1545 @@ export const TRIGGER_ACTION_VALIDATION_ERROR = (
   expectedType: string,
   received: string,
 ) =>
-  `${functionName} expected ${expectedType} for '${argumentName}' argument but received ${received}`;
+  `${functionName} 期望参数 '${argumentName}' 为 ${expectedType} 类型，但收到的是 ${received}`;
 
 // Comment card tooltips
-export const MORE_OPTIONS = () => "More options";
-export const ADD_REACTION = () => "Add reaction";
-export const RESOLVE_THREAD = () => "Resolve thread";
-export const RESOLVED_THREAD = () => "Resolved thread";
-export const EMOJI = () => "Emoji";
+export const MORE_OPTIONS = () => "更多选项";
+export const ADD_REACTION = () => "添加表情反应";
+export const RESOLVE_THREAD = () => "解决讨论";
+export const RESOLVED_THREAD = () => "已解决的讨论";
+export const EMOJI = () => "表情符号";
 
 // Sniping mode messages
 export const SNIPING_SELECT_WIDGET_AGAIN = () =>
-  "Unable to detect the widget, please select the widget again.";
+  "无法识别该组件，请重新选择组件。";
 
 export const SNIPING_NOT_SUPPORTED = () =>
-  "Binding on selection is not supported for this type of widget!";
+  "此类组件不支持通过选择进行绑定！";
 
-//First Time User Onboarding
-//Checklist page
+// First Time User Onboarding
+// Checklist page
 export enum ONBOARDING_CHECKLIST_ACTIONS {
-  CONNECT_A_DATASOURCE = "Connect datasource",
-  CREATE_A_QUERY = "Create a query",
-  ADD_WIDGETS = "Add widgets",
-  CONNECT_DATA_TO_WIDGET = "Connect data to widget",
-  DEPLOY_APPLICATIONS = "Deploy application",
+  CONNECT_A_DATASOURCE = "连接数据源",
+  CREATE_A_QUERY = "创建查询",
+  ADD_WIDGETS = "添加组件",
+  CONNECT_DATA_TO_WIDGET = "将数据连接到组件",
+  DEPLOY_APPLICATIONS = "部署应用",
 }
 
 export const ONBOARDING_CHECKLIST_BANNER_HEADER = () =>
-  "Amazing work! You’ve explored the basics of Appsmith";
+  "太棒了！您已掌握 Appsmith 的基本操作";
 export const ONBOARDING_CHECKLIST_BANNER_BODY = () =>
-  "You can carry on here, or explore the homepage to see how your projects are stored.";
-export const ONBOARDING_CHECKLIST_BANNER_BUTTON = () => "Explore homepage";
+  "您可以继续在此处操作，也可以前往首页查看项目是如何组织的。";
+export const ONBOARDING_CHECKLIST_BANNER_BUTTON = () => "探索首页";
 export const ONBOARDING_SKIPPED_FIRST_TIME_USER = () =>
-  "Skipped onboarding tour";
-export const ONBOARDING_CHECKLIST_HEADER = () => "👋 Welcome to Appsmith!";
+  "跳过了新手引导";
+export const ONBOARDING_CHECKLIST_HEADER = () => "👋 欢迎使用 Appsmith！";
 export const ONBOARDING_CHECKLIST_BODY = () =>
-  "Let’s get you started on your first application, explore Appsmith yourself or follow our guide below to discover what Appsmith can do.";
-export const ONBOARDING_CHECKLIST_COMPLETE_TEXT = () => "complete";
+  "让我们开始构建您的第一个应用吧！您可以自行探索 Appsmith，也可以按照下方指南了解 Appsmith 的强大功能。";
+export const ONBOARDING_CHECKLIST_COMPLETE_TEXT = () => "已完成";
 
 export const SIGNPOSTING_POPUP_SUBTITLE = () =>
-  "Here’s what you need to do to build your first app:";
+  "以下是构建您的第一个应用所需完成的步骤：";
 export const SIGNPOSTING_SUCCESS_POPUP = {
-  title: () => "🎉 Awesome! You’ve explored the basics of Appsmith",
+  title: () => "🎉 太棒了！您已掌握 Appsmith 的基本操作",
   subtitle: () =>
-    "You can carry on building the app from here on. If you are still not sure, checkout our documentation or try guided tour.",
+    "您可以继续在此构建应用。如果仍有疑问，请查阅我们的文档或尝试引导式教程。",
 };
 
 export const ONBOARDING_CHECKLIST_CONNECT_DATA_SOURCE = {
-  bold: () => "Connect to a datasource",
-  normal: () => "So your UI can talk to your data.",
+  bold: () => "连接数据源",
+  normal: () => "让您的界面能够与数据通信。",
 };
 
 export const ONBOARDING_CHECKLIST_CREATE_A_QUERY = {
-  bold: () => "Write your first query",
-  normal: () => "To get the data to present in widgets",
+  bold: () => "编写您的第一个查询",
+  normal: () => "用于获取要在组件中展示的数据",
 };
 
 export const ONBOARDING_CHECKLIST_ADD_WIDGETS = {
-  bold: () => "Drop a widget on the canvas",
-  normal: () => "To start building your UI",
+  bold: () => "在画布上放置一个组件",
+  normal: () => "开始构建您的用户界面",
 };
 
 export const ONBOARDING_CHECKLIST_CONNECT_DATA_TO_WIDGET = {
-  bold: () => "Connect queries and widgets",
-  normal: () => "using query names in bindings {{}}",
+  bold: () => "连接查询与组件",
+  normal: () => "在绑定中使用查询名称 {{}}",
 };
 
 export const ONBOARDING_CHECKLIST_DEPLOY_APPLICATIONS = {
-  bold: () => "Deploy your application",
-  normal: () => "To see your live app and share it with end-users.",
+  bold: () => "部署您的应用",
+  normal: () => "查看线上版本并分享给最终用户。",
 };
 
-export const SIGNPOSTING_LAST_STEP_TOOLTIP = () => "Almost there!";
+export const SIGNPOSTING_LAST_STEP_TOOLTIP = () => "快完成了！";
 export const SIGNPOSTING_TOOLTIP = {
   DEFAULT: {
     content: () =>
-      "Finish these 5 steps to learn the basics in-order to build an app & deploy it. This would take 5 mins of your time.",
+      "完成以下 5 个步骤，快速掌握构建和部署应用的基础知识。只需 5 分钟即可完成。",
   },
   CONNECT_A_DATASOURCE: {
-    content: () => "Let's add a datasource",
+    content: () => "让我们添加一个数据源",
   },
   CREATE_QUERY: {
-    content: () => "Datasource connected. Let's write your first query now.",
+    content: () => "数据源已连接。现在来编写您的第一个查询吧。",
   },
   ADD_WIDGET: {
-    content: () => "The query seems fine, right? Let's build our UI next.",
+    content: () => "查询看起来没问题，对吧？接下来我们来构建界面。",
   },
   CONNECT_DATA_TO_WIDGET: {
     content: () =>
-      "That was easy. Connect the query you wrote in Step 2 to present data in this widget.",
+      "很简单吧！将第 2 步编写的查询连接到此组件，以展示数据。",
   },
   DEPLOY_APPLICATION: {
     content: () =>
-      "Deploy your app to see it live and share it with your users.",
+      "部署您的应用，即可在线预览并分享给用户。",
   },
   DOCUMENTATION: {
-    content: () => "Open documentation",
+    content: () => "打开文档",
   },
 };
 
 export const ONBOARDING_CHECKLIST_FOOTER = () =>
-  "Not sure where to start? Take the welcome tour";
+  "不知道从哪里开始？试试欢迎引导教程";
 
 export const ONBOARDING_TELEMETRY_POPUP = () =>
-  "We only collect usage data to make Appsmith better for everyone. Visit admin settings to toggle this off.";
+  "我们仅收集使用数据，以帮助 Appsmith 不断改进。您可在管理员设置中关闭此功能。";
 
-//Introduction modal
+// Introduction modal
 export const HOW_APPSMITH_WORKS = () =>
-  "Here’s a quick overview of how Appsmith works. ";
+  "以下是 Appsmith 工作方式的快速概览。";
 export const ONBOARDING_INTRO_CONNECT_YOUR_DATABASE = () =>
-  "Connect to your database or APIs";
+  "连接您的数据库或 API";
 export const DRAG_AND_DROP = () =>
-  "Drag and drop pre-built widgets to build UI";
+  "拖放预置组件，快速搭建 UI";
 export const CUSTOMIZE_WIDGET_STYLING = () =>
-  "Customise the styling of every widget. Then bind your data to the widget and use JS to write any logic.";
+  "自定义每个组件的样式，然后将数据绑定到组件，并使用 JavaScript 编写任意逻辑。";
 export const ONBOARDING_INTRO_PUBLISH = () =>
-  "Publish & Share with permissions";
+  "发布并设置权限共享";
 export const CHOOSE_ACCESS_CONTROL_ROLES = () =>
-  "Instantly publish & share your apps with users. Choose from pre-defined access control roles.";
-export const BUILD_MY_FIRST_APP = () => "Build on my own";
+  "立即发布并分享您的应用。可从预设的访问控制角色中选择权限。";
+export const BUILD_MY_FIRST_APP = () => "我自己动手构建";
 export const ONBOARDING_INTRO_FOOTER = () =>
-  "Let’s start building your first application";
-export const START_TUTORIAL = () => "Start tutorial";
-export const WELCOME_TO_APPSMITH = () => "Welcome to Appsmith!";
+  "让我们开始构建您的第一个应用吧";
+export const START_TUTORIAL = () => "开始教程";
+export const WELCOME_TO_APPSMITH = () => "欢迎使用 Appsmith！";
 export const QUERY_YOUR_DATABASE = () =>
-  "Query your own database or API inside Appsmith. Write JS to construct dynamic queries.";
+  "在 Appsmith 中直接查询您的数据库或 API。使用 JavaScript 构建动态查询。";
 export const SIGNPOSTING_INFO_MENU = {
-  documentation: () => "Open documentation",
+  documentation: () => "打开文档",
 };
 
-//Statusbar
-export const ONBOARDING_STATUS_STEPS_FIRST = () => "First, add a datasource";
-export const ONBOARDING_STATUS_STEPS_FIRST_ALT = () => "Next, add a datasource";
-export const ONBOARDING_STATUS_STEPS_SECOND = () => "Next, create a query";
-export const ONBOARDING_STATUS_STEPS_THIRD = () => "Next, add a widget";
-export const ONBOARDING_STATUS_STEPS_THIRD_ALT = () => "First, add a widget";
+// Statusbar
+export const ONBOARDING_STATUS_STEPS_FIRST = () => "首先，添加一个数据源";
+export const ONBOARDING_STATUS_STEPS_FIRST_ALT = () => "接下来，添加一个数据源";
+export const ONBOARDING_STATUS_STEPS_SECOND = () => "接下来，创建一个查询";
+export const ONBOARDING_STATUS_STEPS_THIRD = () => "接下来，添加一个组件";
+export const ONBOARDING_STATUS_STEPS_THIRD_ALT = () => "首先，添加一个组件";
 export const ONBOARDING_STATUS_STEPS_FOURTH = () =>
-  "Next, connect data to widget";
+  "接下来，将数据连接到组件";
 export const ONBOARDING_STATUS_STEPS_FIVETH = () =>
-  "Next, deploy your application";
-export const ONBOARDING_STATUS_STEPS_SIXTH = () => "Completed 🎉";
-export const ONBOARDING_STATUS_GET_STARTED = () => "Get started";
+  "接下来，部署您的应用";
+export const ONBOARDING_STATUS_STEPS_SIXTH = () => "已完成 🎉";
+export const ONBOARDING_STATUS_GET_STARTED = () => "开始使用";
 
-//Tasks
-//1. datasource
+// Tasks
+// 1. datasource
 export const ONBOARDING_TASK_DATASOURCE_HEADER = () =>
-  "Start by adding your first datasource";
+  "从添加您的第一个数据源开始";
 export const ONBOARDING_TASK_DATASOURCE_BODY = () =>
-  "Adding a datasource makes creating applications more powerful. Don’t worry if you don’t have any data on hand, we have a sample dataset that you can use.";
-export const ONBOARDING_TASK_DATASOURCE_BUTTON = () => "Add a datasource";
-export const ONBOARDING_TASK_DATASOURCE_FOOTER_ACTION = () => "add a widget";
-export const ONBOARDING_TASK_DATASOURCE_FOOTER = () => "first.";
-//2. query
-export const ONBOARDING_TASK_QUERY_HEADER = () => "Next, create a query";
+  "添加数据源能让应用开发更强大。如果您手头没有数据也不用担心，我们提供了示例数据集供您使用。";
+export const ONBOARDING_TASK_DATASOURCE_BUTTON = () => "添加数据源";
+export const ONBOARDING_TASK_DATASOURCE_FOOTER_ACTION = () => "添加组件";
+export const ONBOARDING_TASK_DATASOURCE_FOOTER = () => "先。";
+// 2. query
+export const ONBOARDING_TASK_QUERY_HEADER = () => "接下来，创建一个查询";
 export const ONBOARDING_TASK_QUERY_BODY = () =>
-  "Great job adding a datasource! The next thing you can do is create a query on your data.";
-export const ONBOARDING_TASK_QUERY_BUTTON = () => "Create a query";
-export const ONBOARDING_TASK_QUERY_FOOTER_ACTION = () => "add a widget";
-//2. widget
+  "太棒了，您已成功添加数据源！下一步是基于该数据创建一个查询。";
+export const ONBOARDING_TASK_QUERY_BUTTON = () => "创建查询";
+export const ONBOARDING_TASK_QUERY_FOOTER_ACTION = () => "添加组件";
+// 2. widget
 export const ONBOARDING_TASK_WIDGET_HEADER = () =>
-  "Next, add a widget to start displaying data";
+  "接下来，添加一个组件以开始展示数据";
 export const ONBOARDING_TASK_WIDGET_BODY = () =>
-  "Great job adding a datasource! The next thing you can do is add widget to start visualizing your data.";
-export const ONBOARDING_TASK_WIDGET_BUTTON = () => "Add a widget";
+  "太棒了，您已成功添加数据源！下一步是添加组件，开始可视化您的数据。";
+export const ONBOARDING_TASK_WIDGET_BUTTON = () => "添加组件";
 export const ONBOARDING_TASK_WIDGET_FOOTER_ACTION = () =>
-  "deploy your application";
-export const ONBOARDING_TASK_FOOTER = () => "Alternatively, you can also";
+  "部署您的应用";
+export const ONBOARDING_TASK_FOOTER = () => "或者，您也可以";
 
-export const USE_SNIPPET = () => "Snippet";
-export const SNIPPET_TOOLTIP = () => "Search code snippets";
+export const USE_SNIPPET = () => "代码片段";
+export const SNIPPET_TOOLTIP = () => "搜索代码片段";
 
-//Welcome page
-export const WELCOME_HEADER = () => "Almost there";
-export const WELCOME_BODY = () => "Let's setup your account first";
-export const WELCOME_ACTION = () => "Get started";
+// Welcome page
+export const WELCOME_HEADER = () => "快完成了";
+export const WELCOME_BODY = () => "请先设置您的账户";
+export const WELCOME_ACTION = () => "开始使用";
 export const PRODUCT_UPDATES_CONFIRMATION_LABEL = () =>
-  "I accept receiving security and product updates";
+  "我同意接收安全与产品更新通知";
 
 // API Editor
 export const API_EDITOR_TAB_TITLES = {
-  HEADERS: () => "Headers",
-  PARAMS: () => "Params",
-  BODY: () => "Body",
-  PAGINATION: () => "Pagination",
-  AUTHENTICATION: () => "Authentication",
-  SETTINGS: () => "Settings",
+  HEADERS: () => "请求头",
+  PARAMS: () => "参数",
+  BODY: () => "请求体",
+  PAGINATION: () => "分页",
+  AUTHENTICATION: () => "认证",
+  SETTINGS: () => "设置",
 };
 export const ACTION_EXECUTION_MESSAGE = (actionType: string) =>
-  `Sending the ${actionType} request`;
-export const ACTION_EXECUTION_CANCEL = () => "Cancel request";
+  `正在发送 ${actionType} 请求`;
+export const ACTION_EXECUTION_CANCEL = () => "取消请求";
 
-export const WELCOME_FORM_HEADER = () => "Let us get to know you better!";
-export const WELCOME_FORM_FIRST_NAME = () => "First name";
-export const WELCOME_FORM_LAST_NAME = () => "Last name";
-export const WELCOME_FORM_EMAIL_ID = () => "Email";
-export const WELCOME_FORM_CREATE_PASSWORD = () => "Enter password";
-export const WELCOME_FORM_VERIFY_PASSWORD = () => "Verify password";
+export const WELCOME_FORM_HEADER = () => "让我们更好地了解您！";
+export const WELCOME_FORM_FIRST_NAME = () => "名字";
+export const WELCOME_FORM_LAST_NAME = () => "姓氏";
+export const WELCOME_FORM_EMAIL_ID = () => "邮箱";
+export const WELCOME_FORM_CREATE_PASSWORD = () => "输入密码";
+export const WELCOME_FORM_VERIFY_PASSWORD = () => "确认密码";
 export const WELCOME_FORM_DATA_COLLECTION_HEADER = () =>
-  "Usage data preference";
+  "使用数据偏好设置";
 export const WELCOME_FORM_DATA_COLLECTION_BODY = () =>
-  "Share anonymous usage data to help improve the product.";
-export const WELCOME_FORM_DATA_COLLECTION_LINK = () => "See what is shared";
+  "分享匿名使用数据，帮助我们改进产品。";
+export const WELCOME_FORM_DATA_COLLECTION_LINK = () => "查看具体共享内容";
 export const WELCOME_FORM_DATA_COLLECTION_LABEL_ENABLE = () =>
-  "Share data & make Appsmith better!";
+  "分享数据，让 Appsmith 变得更好！";
 export const WELCOME_FORM_DATA_COLLECTION_LABEL_DISABLE = () =>
-  "Don't share any data";
-export const WELCOME_FORM_NEWLETTER_HEADER = () => "Stay in touch";
+  "不分享任何数据";
+export const WELCOME_FORM_NEWLETTER_HEADER = () => "保持联系";
 export const WELCOME_FORM_NEWLETTER_LABEL = () =>
-  "Get updates about what we are cooking. We will not spam you.";
-export const WELCOME_FORM_SUBMIT_LABEL = () => "Make your first app";
+  "获取我们的最新动态。我们绝不会发送垃圾邮件。";
+export const WELCOME_FORM_SUBMIT_LABEL = () => "创建您的第一个应用";
 
-//help tooltips
-export const ACCOUNT_TOOLTIP = () => "Your account";
-export const RENAME_APPLICATION_TOOLTIP = () => "Rename application";
-export const LOGO_TOOLTIP = () => "Back to homepage";
-export const ADD_PAGE_TOOLTIP = () => "Add a new page";
+// Help tooltips
+export const ACCOUNT_TOOLTIP = () => "您的账户";
+export const RENAME_APPLICATION_TOOLTIP = () => "重命名应用";
+export const LOGO_TOOLTIP = () => "返回首页";
+export const ADD_PAGE_TOOLTIP = () => "添加新页面";
 export const ADD_DATASOURCE_TOOLTIP = () =>
-  "Add datasource or create new query";
-export const ADD_WIDGET_TOOLTIP = () => "Find and add a widget";
-export const HELP_RESOURCE_TOOLTIP = () => "Help and resources";
-export const COPY_ELEMENT = () => "Copy element";
-export const SHOW_TEMPLATES = () => "Add a query";
+  "添加数据源或创建新查询";
+export const ADD_WIDGET_TOOLTIP = () => "查找并添加组件";
+export const HELP_RESOURCE_TOOLTIP = () => "帮助与资源";
+export const COPY_ELEMENT = () => "复制元素";
+export const SHOW_TEMPLATES = () => "添加查询";
 export const LAYOUT_DROPDOWN_TOOLTIP = () =>
-  "Choose how your application looks on desktop, tablet and mobile devices";
+  "选择您的应用在桌面端、平板和移动端的显示方式";
 export const DEPLOY_BUTTON_TOOLTIP = () =>
-  "Deploy the current version of the application";
-export const SHARE_BUTTON_TOOLTIP = () => "Invite your team to Appsmith";
+  "部署当前版本的应用";
+export const SHARE_BUTTON_TOOLTIP = () => "邀请团队成员加入 Appsmith";
 export const SHARE_BUTTON_TOOLTIP_WITH_USER = (length: number) => () =>
-  `Shared with ${length} other`;
-export const DEBUGGER_TOOLTIP = () => "Open Debugger";
-export const PAGE_PROPERTIES_TOOLTIP = () => "Page properties";
-export const CLEAR_LOG_TOOLTIP = () => "Clear logs";
-export const ADD_JS_ACTION = () => "Add a new JS Object";
-export const ENTITY_MORE_ACTIONS_TOOLTIP = () => "More actions";
-export const NOTIFICATIONS_TOOLTIP = () => "Notifications";
+  `已与 ${length} 位其他用户共享`;
+export const DEBUGGER_TOOLTIP = () => "打开调试器";
+export const PAGE_PROPERTIES_TOOLTIP = () => "页面属性";
+export const CLEAR_LOG_TOOLTIP = () => "清空日志";
+export const ADD_JS_ACTION = () => "添加新的 JS 对象";
+export const ENTITY_MORE_ACTIONS_TOOLTIP = () => "更多操作";
+export const NOTIFICATIONS_TOOLTIP = () => "通知";
 
 // Navigation Menu
-export const DEPLOY_MENU_OPTION = () => "Deploy";
-export const CURRENT_DEPLOY_PREVIEW_OPTION = () => "Current deployed version";
-export const CONNECT_TO_GIT_OPTION = () => "Connect to Git repository";
-//
-export const GO_TO_PAGE = () => "Go to page";
-export const DEFAULT_PAGE_TOOLTIP = () => "Default page";
-export const HIDDEN_TOOLTIP = () => "Hidden";
-export const CLONE_TOOLTIP = () => "Clone";
-export const DELETE_TOOLTIP = () => "Delete";
-export const SETTINGS_TOOLTIP = () => "Settings";
+export const DEPLOY_MENU_OPTION = () => "部署";
+export const CURRENT_DEPLOY_PREVIEW_OPTION = () => "当前已部署版本";
+export const CONNECT_TO_GIT_OPTION = () => "连接到 Git 仓库";
 
-//settings
-export const ADMIN_SETTINGS = () => "Admin settings";
-export const HELP = () => "Help";
+//
+export const GO_TO_PAGE = () => "跳转到页面";
+export const DEFAULT_PAGE_TOOLTIP = () => "默认页面";
+export const HIDDEN_TOOLTIP = () => "隐藏";
+export const CLONE_TOOLTIP = () => "克隆";
+export const DELETE_TOOLTIP = () => "删除";
+export const SETTINGS_TOOLTIP = () => "设置";
+
+// settings
+export const ADMIN_SETTINGS = () => "管理员设置";
+export const HELP = () => "帮助";
 export const RESTART_BANNER_BODY = () =>
-  "Hang in there. This should be done soon.";
-export const RESTART_BANNER_HEADER = () => "Restarting your server";
+  "请稍等，操作即将完成。";
+export const RESTART_BANNER_HEADER = () => "正在重启您的服务器";
 export const RESTART_ERROR_BODY = () =>
-  "You can try restarting the server again for the settings to take place.";
-export const RESTART_ERROR_HEADER = () => "Restarting failed";
-export const RETRY_BUTTON = () => "Retry";
+  "您可以尝试再次重启服务器，以使设置生效。";
+export const RESTART_ERROR_HEADER = () => "重启失败";
+export const RETRY_BUTTON = () => "重试";
 export const INFO_VERSION_MISMATCH_FOUND_RELOAD_REQUEST = () =>
-  "Hey! There is a new version of Appsmith available. Please consider refreshing your window.";
+  "嘿！有新版本的 Appsmith 可用，请考虑刷新页面。";
 export const TEST_EMAIL_SUCCESS = (email: string) => () =>
-  `Test email sent, please check the inbox of ${email}`;
-export const TEST_EMAIL_SUCCESS_TROUBLESHOOT = () => "Troubleshoot";
-export const TEST_EMAIL_FAILURE = () => "Sending test email failed";
+  `测试邮件已发送，请检查 ${email} 的收件箱。`;
+export const TEST_EMAIL_SUCCESS_TROUBLESHOOT = () => "排查问题";
+export const TEST_EMAIL_FAILURE = () => "发送测试邮件失败";
 
 export const ADMIN_SETTINGS_EMAIL_WARNING = () =>
-  "Please ensure that the SMTP server is correctly configured. This will be used to send emails about forgot password and email verification.";
+  "请确保 SMTP 服务器配置正确。该配置将用于发送密码重置和邮箱验证邮件。";
 export const DISCONNECT_AUTH_ERROR = () =>
-  "Cannot disconnect the only connected authentication method.";
-export const MANDATORY_FIELDS_ERROR = () => "Mandatory fields cannot be empty";
+  "无法断开唯一已连接的身份验证方式。";
+export const MANDATORY_FIELDS_ERROR = () => "必填字段不能为空";
 export const FORM_LOGIN_DESC = () =>
-  "Enable your organization to sign in with Appsmith Form.";
+  "允许组织成员通过 Appsmith 表单登录。";
 export const GOOGLE_AUTH_DESC = () =>
-  "Enable your organization to sign in with Google (OAuth 2.0) single sign-on (SSO).";
+  "允许组织成员通过 Google（OAuth 2.0）单点登录（SSO）登录。";
 export const GITHUB_AUTH_DESC = () =>
-  "Enable your organization to sign in with GitHub (OAuth 2.0) single sign-on (SSO).";
+  "允许组织成员通过 GitHub（OAuth 2.0）单点登录（SSO）登录。";
 export const SAML_AUTH_DESC = () =>
-  "Enable your organization to sign in with your preferred SAML2 compliant provider.";
+  "允许组织成员通过您选择的 SAML2 兼容提供商登录。";
 export const OIDC_AUTH_DESC = () =>
-  "Enable your organization to sign in with your preferred OIDC compliant provider.";
-export const SAVE_BUTTON = () => "Save Changes";
-export const SAVE_AND_RESTART_BUTTON = () => "Save & Restart";
-export const SAVE_AND_REFRESH_BUTTON = () => "Save & Refresh";
-export const RESET_BUTTON = () => "Reset";
-export const BUSINESS_TAG = () => "Business";
-export const ENTERPRISE_TAG = () => "Enterprise";
+  "允许组织成员通过您选择的 OIDC 兼容提供商登录。";
+export const SAVE_BUTTON = () => "保存更改";
+export const SAVE_AND_RESTART_BUTTON = () => "保存并重启";
+export const SAVE_AND_REFRESH_BUTTON = () => "保存并刷新";
+export const RESET_BUTTON = () => "重置";
+export const BUSINESS_TAG = () => "商业版";
+export const ENTERPRISE_TAG = () => "企业版";
 
 // Upgrade pages begin
-export const AVAILABLE_ON_BUSINESS = () => "Available on a business plan only";
+export const AVAILABLE_ON_BUSINESS = () => "仅限商业版可用";
 export const EXCLUSIVE_TO_BUSINESS = (
   featureName: string,
   planName: "business" | "enterprise" = "business",
 ) =>
-  `The ${featureName} feature is exclusive to workspaces on the ${planName} plan`;
-export const AVAILABLE_ON_ENTERPRISE = () => "Available on Appsmith Enterprise";
+  `${featureName} 功能仅限使用 ${planName} 计划的工作区使用。`;
+export const AVAILABLE_ON_ENTERPRISE = () => "仅限 Appsmith 企业版可用";
 // Upgrade pages end
 
 // Audit logs begin
-export const AUDIT_LOGS = () => "Audit logs";
-export const TRY_AGAIN_WITH_YOUR_FILTER = () => "Try again with your filter";
+export const AUDIT_LOGS = () => "审计日志";
+export const TRY_AGAIN_WITH_YOUR_FILTER = () => "请使用您的筛选条件重试";
 
 // Audit logs Upgrade page begin
 export const INTRODUCING = (featureName: string) =>
-  `Introducing ${featureName}`;
+  `推出 ${featureName}`;
 export const AUDIT_LOGS_UPGRADE_PAGE_SUB_HEADING = () =>
-  "See a timestamped trail of events in your workspace. Filter by type of event, user, resource ID, and time. Drill down into each event to investigate further.";
-export const SECURITY_AND_COMPLIANCE = () => "Security & compliance";
+  "查看工作区中带时间戳的事件记录。可按事件类型、用户、资源 ID 和时间进行筛选，并深入查看每个事件以进一步调查。";
+export const SECURITY_AND_COMPLIANCE = () => "安全与合规";
 export const SECURITY_AND_COMPLIANCE_DETAIL1 = () =>
-  "Proactively derisk misconfigured permissions, roll back changes from a critical security event, and keep checks against your compliance policies.";
+  "主动降低权限配置错误带来的风险，在发生关键安全事件后回滚变更，并持续对照您的合规策略进行检查。";
 export const SECURITY_AND_COMPLIANCE_DETAIL2 = () =>
-  "Exports to popular compliance tools coming soon";
-export const DEBUGGING = () => "Debugging";
+  "即将支持导出至主流合规工具";
+export const DEBUGGING = () => "调试";
 export const DEBUGGING_DETAIL1 = () =>
-  "Debug with a timeline of events filtered by user and resource ID, correlate them with end-user and app developer actions, and investigate back to the last known good state of your app.";
-export const INCIDENT_MANAGEMENT = () => "Incident management";
+  "通过按用户和资源 ID 筛选的事件时间线进行调试，将其与最终用户和开发者操作关联，并回溯到应用的上一个已知良好状态。";
+export const INCIDENT_MANAGEMENT = () => "事件管理";
 export const INCIDENT_MANAGEMENT_DETAIL1 = () =>
-  "Go back in time from an incident to see who did what, correlate events with breaking changes, and run RCAs to remediate incidents for now and the future.";
+  "从事件发生时刻回溯，查看谁执行了哪些操作，将事件与破坏性变更关联，并开展根本原因分析（RCA），以预防未来类似事件。";
 // Audit logs Upgrade page end
 // Audit logs end
 
 // Access control upgrade page begin
 export const GRANULAR_ACCESS_CONTROL_FOR_TEAMS = () =>
-  "granular access controls for teams";
+  "面向团队的精细化访问控制";
 export const ACCESS_CONTROL_UPGRADE_PAGE_SUB_HEADING = () =>
-  "Control all permissions for all resources in your apps in a workspace. Manage permissions granularly by attributes. Use permissions and user groups to easily define access levels.";
+  "全面控制工作区内所有应用资源的权限。通过属性进行细粒度权限管理。结合权限与用户组，轻松定义访问级别。";
 export const SECURITY_APPS_LEAST_PRIVILEGE = () =>
-  "Secure apps by the least privilege needed";
+  "基于最小必要权限保障应用安全";
 export const SECURITY_APPS_LEAST_PRIVILEGE_DETAIL1 = () =>
-  `Create roles by the least privilege needed as defaults, <span>e.g.: View only</span>, assign them to users in groups, <span>e.g.: Marketing</span>, and modify for special access, <span>e.g.: Content creators_Execute queries</span>`;
+  `创建基于最小必要权限的默认角色，<span>例如：仅查看</span>，并将这些角色分配给用户组，<span>例如：市场部</span>，再针对特殊需求进行调整，<span>例如：内容创作者_执行查询</span>。`;
 export const PREVENT_ACCIDENTAL_DAMAGE = () =>
-  "Prevent accidental damage to data";
+  "防止意外损坏数据";
 export const PREVENT_ACCIDENTAL_DAMAGE_DETAIL1 = () =>
-  `Assign edit and delete permissions to an entire group, then modify granularly so non-native users of your data don’t drop a table or bulk-delete streaming data records before you can say, “Retrieve”.`;
+  `为整个用户组分配编辑和删除权限，再进行精细化调整，确保非专业用户不会在您喊出“恢复”之前误删数据表或批量删除流式数据记录。`;
 export const RESTRICT_PUBLIC_EXPOSURE = () =>
-  "Restrict public exposure of sensitive data";
+  "限制敏感数据的公开暴露";
 export const RESTRICT_PUBLIC_EXPOSURE_DETAIL1 = () =>
-  "Proactively disallow groups of non-admin or non-super-admin users from publicly sharing your app or exporting app data out of your environment, domain, and security perimeters.";
+  "主动禁止非管理员或非超级管理员用户组将您的应用公开分享，或将应用数据导出到您的环境、域名和安全边界之外。";
 export const ACCESS_CONTROL_UPGRADE_PAGE_FOOTER = () =>
-  "Unlock granular access controls along with audit logs and SSO for enhanced security and reliability with an upgrade to our business plan.";
+  "升级至我们的商业版，即可解锁精细化访问控制、审计日志和单点登录（SSO），全面提升安全性与可靠性。";
 // Access control upgrade page end
 
 // Provisioning upgrade page begin
 export const USER_PROVISIONING_FOR_ENTERPRISES = () =>
-  "Manage Appsmith users via your identity provider";
+  "通过您的身份提供商集中管理 Appsmith 用户";
 export const PROVISIONING_UPGRADE_PAGE_SUB_HEADING = () =>
-  `Add and remove Appsmith users centrally. Sync existing groups to Appsmith.`;
+  `集中添加和移除 Appsmith 用户，并将现有用户组同步至 Appsmith。`;
 export const PROVISION_DEPROVISION_USERS = () =>
-  "Provision and deprovision users from your IdP";
+  "通过身份提供商（IdP）配置/取消配置用户";
 export const PROVISION_DEPROVISION_USERS_DETAIL1 = () =>
-  `Control user authorization and access to Appsmith workspaces and apps via your IdP using the SCIM protocol.<div>&nbsp;</div><div><span style="font-style: italic;font-weight: normal;">More protocols coming soon</span></div>`;
-export const AUTO_GROUP_SYNC = () => "Automatic group sync";
+  `通过 IdP 使用 SCIM 协议，集中控制用户对 Appsmith 工作区和应用的授权与访问。<div>&nbsp;</div><div><span style="font-style: italic;font-weight: normal;">更多协议即将支持</span></div>`;
+export const AUTO_GROUP_SYNC = () => "自动同步用户组";
 export const AUTO_GROUP_SYNC_DETAIL1 = () =>
-  `Easily manage access for groups when you sync them to Appsmith from your IdP.`;
+  `从 IdP 同步用户组到 Appsmith 后，可轻松管理各组的访问权限。`;
 export const PROVISIONING_UPGRADE_PAGE_FOOTER = () =>
-  "Secure your Appsmith apps with Granular Access Controls, Audit Logs, Custom SSO, and more on Appsmith Enterprise.";
+  "在 Appsmith 企业版中，通过精细化访问控制、审计日志、自定义 SSO 等功能，全面保障您的应用安全。";
 // Provisioning upgrade page end
 
 //
 export const WELCOME_FORM_NON_SUPER_USER_ROLE_DROPDOWN = () =>
-  "Tell us about your primary skillset";
-export const WELCOME_FORM_NON_SUPER_USER_ROLE = () => "Role";
+  "请告诉我们您的主要技能方向";
+export const WELCOME_FORM_NON_SUPER_USER_ROLE = () => "角色";
 export const WELCOME_FORM_NON_SUPER_USER_USE_CASE = () =>
-  "What would you like to use Appsmith for?";
+  "您希望用 Appsmith 做什么？";
 export const WELCOME_FORM_NON_SUPER_USER_PROFICIENCY_LEVEL = () =>
-  "What is your general development proficiency?";
-export const WELCOME_FORM_FULL_NAME = () => "What’s your full name?";
+  "您的整体开发熟练程度如何？";
+export const WELCOME_FORM_FULL_NAME = () => "您的全名是？";
 
 export const WELCOME_FORM_PROFICIENCY_ERROR_MESSAGE = () =>
-  "Please select a proficiency level";
+  "请选择熟练程度";
 export const WELCOME_FORM_USE_CASE_ERROR_MESSAGE = () =>
-  "Please select an use case";
+  "请选择使用场景";
 export const WELCOME_FORM_FULL_NAME_ERROR_MESSAGE = () =>
-  "Please enter your full name";
+  "请输入您的全名";
 
 export const WELCOME_FORM_EMAIL_ERROR_MESSAGE = () =>
-  "Enter a valid email address.";
+  "请输入有效的邮箱地址。";
 
 export const WELCOME_FORM_STRONG_PASSWORD_ERROR_MESSAGE = () =>
-  "Please enter a strong password.";
+  "请输入强度足够的密码。";
 
 export const WELCOME_FORM_GENERIC_ERROR_MESSAGE = () =>
-  "This field is required.";
+  "此字段为必填项。";
 
 export const WELCOME_FORM_PASSWORDS_NOT_MATCHING_ERROR_MESSAGE = () =>
-  "Passwords don't match.";
+  "两次输入的密码不一致。";
 
 export const QUERY_CONFIRMATION_MODAL_MESSAGE = () =>
-  `Are you sure you want to run `;
-export const ENTITY_EXPLORER_TITLE = () => "NAVIGATION";
+  `确定要运行 `;
+export const ENTITY_EXPLORER_TITLE = () => "导航";
 export const MULTI_SELECT_PROPERTY_PANE_MESSAGE = () =>
-  `Select a widget to see it's properties`;
-export const WIDGET_MULTI_SELECT = () => "Multiple selected";
+  `请选择一个组件以查看其属性`;
+export const WIDGET_MULTI_SELECT = () => "已选择多个";
 export const WIDGET_DEPRECATION_MESSAGE = (widgetName: string) =>
-  `Drag the latest ${widgetName} to unlock new features and prevent end-of-life headaches for this widget.`;
+  `拖入最新的 ${widgetName} 组件，即可解锁新功能，并避免该组件停用带来的问题。`;
 
-export const LOCK_ENTITY_EXPLORER_MESSAGE = () => `Lock sidebar open`;
-export const CLOSE_ENTITY_EXPLORER_MESSAGE = () => `Close sidebar`;
+export const LOCK_ENTITY_EXPLORER_MESSAGE = () => `锁定侧边栏打开`;
+export const CLOSE_ENTITY_EXPLORER_MESSAGE = () => `关闭侧边栏`;
 export const JS_TOGGLE_DISABLED_MESSAGE = "Clear the field to toggle back";
 export const JS_TOGGLE_SWITCH_JS_MESSAGE =
-  "Switch to JS mode to customize your data using javascript";
+  "切换到 JS 模式，使用 JavaScript 自定义您的数据";
 export const PROPERTY_PANE_EMPTY_SEARCH_RESULT_MESSAGE =
-  "No properties found based on your search";
+  "根据您的搜索未找到任何属性";
 export const PROPERTY_SEARCH_INPUT_PLACEHOLDER =
-  "Search for controls, labels etc";
-export const PROPERTY_PANE_TITLE_RENAME_DISABLED = () =>
-  "This widget cannot be renamed";
-export const EXPLORER_BETA_ENTITY = () => "BETA";
-export const BINDING_WIDGET_WALKTHROUGH_TITLE = () => "Widget properties";
-export const BINDING_WIDGET_WALKTHROUGH_DESC = () =>
-  `We’ve set the table data property for you. You can change it at anytime. The properties pane is a central hub for configuring widgets, allowing you to easily modify settings.`;
+  "搜索控件、标签等";
 
-// API Pane
-export const API_PANE_NO_BODY = () => "This request does not have a body";
+export const PROPERTY_PANE_TITLE_RENAME_DISABLED = () =>
+  "此组件无法重命名";
+export const EXPLORER_BETA_ENTITY = () => "测试版";
+export const BINDING_WIDGET_WALKTHROUGH_TITLE = () => "组件属性";
+export const BINDING_WIDGET_WALKTHROUGH_DESC = () =>
+  `我们已为您设置了表格的数据属性。您可以随时修改它。属性面板是配置组件的中心枢纽，可轻松调整各项设置。`;
+
+// API 面板
+export const API_PANE_NO_BODY = () => "此请求没有请求体";
 export const API_PANE_AUTO_GENERATED_HEADER = () =>
-  "This content-type header is auto-generated by appsmith based on body type of the API. Create a new header content-type to overwrite this value.";
+  "此 Content-Type 头由 Appsmith 根据 API 请求体类型自动生成。如需覆盖该值，请手动添加新的 Content-Type 头。";
 export const API_PANE_DUPLICATE_HEADER = (headerName: string) =>
-  `This is a duplicate header and will be overridden by the ${headerName} header added by you.`;
+  `这是一个重复的请求头，将被您添加的 ${headerName} 请求头覆盖。`;
 
 export const TABLE_WIDGET_TOTAL_RECORD_TOOLTIP = () =>
-  "It stores the total no. of rows in the table. Helps in calculating the no. of pages that further allows to enable or disable the next/previous control in pagination.";
-export const CREATE_DATASOURCE_TOOLTIP = () => "Add a new datasource";
-export const ADD_QUERY_JS_TOOLTIP = () => "Add a new query/JS Object";
+  "存储表格中的总行数，用于计算分页页数，从而启用或禁用上一页/下一页控件。";
+export const CREATE_DATASOURCE_TOOLTIP = () => "添加新数据源";
+export const ADD_QUERY_JS_TOOLTIP = () => "添加新查询/JS 对象";
 export const LIST_WIDGET_V2_TOTAL_RECORD_TOOLTIP = () =>
-  "Count of all the records in the source data for the list. This helps us calculate the number of pages to be shown";
+  "列表源数据中的记录总数。该值用于计算应显示的页数。";
 
-// Add datasource
-export const GENERATE_APPLICATION_TITLE = () => "Generate page";
+// 添加数据源
+export const GENERATE_APPLICATION_TITLE = () => "生成页面";
 export const GENERATE_APPLICATION_DESCRIPTION = () =>
-  "Quickly generate a page to perform CRUD operations on your database tables";
+  "快速生成一个页面，对数据库表执行增删改查（CRUD）操作";
 export const DELETE_WORKSPACE_SUCCESSFUL = () =>
-  "Workspace deleted successfully";
-// theming
-export const CHANGE_APP_THEME = (name: string) => `Theme ${name} applied`;
+  "工作区已成功删除";
+
+// 主题（Theming）
+export const CHANGE_APP_THEME = (name: string) => `已应用主题 ${name}`;
 export const SET_DEFAULT_SELECTED_THEME = (name: string) =>
-  `Applied the ${name} theme, since custom theme was not found`;
-export const SAVE_APP_THEME = (name: string) => `Theme ${name} saved`;
-export const DELETE_APP_THEME = (name: string) => `Theme ${name} deleted`;
+  `未找到自定义主题，已应用默认主题 ${name}`;
+export const SAVE_APP_THEME = (name: string) => `主题 ${name} 已保存`;
+export const DELETE_APP_THEME = (name: string) => `主题 ${name} 已删除`;
 export const DELETE_APP_THEME_WARNING = () =>
-  `Do you really want to delete this theme? This process cannot be undone.`;
-export const APP_THEME_BETA_CARD_HEADING = () => `🎨 Theme your app`;
+  `确定要删除此主题吗？此操作无法撤销。`;
+export const APP_THEME_BETA_CARD_HEADING = () => `🎨 为您的应用设置主题`;
 export const APP_THEME_BETA_CARD_CONTENT = () =>
-  `Customize your app's look through global styles. Full widget support coming soon`;
+  `通过全局样式自定义应用外观。完整组件支持即将推出。`;
 
 export const UPGRADE_TO_EE = (authLabel: string) =>
-  `Hello, I would like to upgrade and start using ${authLabel} authentication.`;
+  `您好，我想升级并开始使用 ${authLabel} 身份验证。`;
 export const UPGRADE_TO_EE_FEATURE = (feature: string) =>
-  `Hello, I would like to upgrade and start using the ${feature} feature.`;
-export const UPGRADE_TO_EE_GENERIC = () => `Hello, I would like to upgrade`;
-export const ADMIN_AUTH_SETTINGS_TITLE = () => "Authentication";
+  `您好，我想升级并开始使用 ${feature} 功能。`;
+export const UPGRADE_TO_EE_GENERIC = () => `您好，我想升级`;
+export const ADMIN_AUTH_SETTINGS_TITLE = () => "身份验证";
 export const ADMIN_AUTH_SETTINGS_SUBTITLE = () =>
-  "Select a protocol you want to authenticate users with";
-export const DANGER_ZONE = () => "Danger zone";
-export const DISCONNECT_AUTH_METHOD = () => "Disconnect";
-export const DISCONNECT_CONFIRMATION = () => "Are you sure?";
+  "选择您希望用于用户身份验证的协议";
+export const DANGER_ZONE = () => "危险区域";
+export const DISCONNECT_AUTH_METHOD = () => "断开连接";
+export const DISCONNECT_CONFIRMATION = () => "确定吗？";
 
-// Branding
+// 品牌定制（Branding）
 export const ADMIN_BRANDING_SETTINGS_TITLE_UPGRADE = () =>
-  "Custom Branding for your workspaces";
+  "为您的工作区启用自定义品牌";
 export const ADMIN_BRANDING_SETTINGS_SUBTITLE_UPGRADE = () =>
-  "Make your workspaces and apps look more yours in a few clicks as in the example below. Upload your logo and favicon, set your primary color, and preview the new look. To save a look you like, upgrade to our Business plan.";
+  "只需几步点击，即可让您的工作区和应用更具个性（如下方示例）。上传 Logo 和网站图标，设置主色调，并预览新外观。如需保存喜欢的样式，请升级至商业版。";
 export const ADMIN_BRANDING_COLOR_TOOLTIP = () =>
-  `When you choose a primary color, we auto-magically fill in the secondary and accent colors. You can change them to get the look you want.`;
+  `选择主色调后，系统将自动智能填充辅助色和强调色。您也可以手动调整以获得理想效果。`;
 export const ADMIN_BRANDING_LOGO_SIZE_ERROR = () =>
-  `Uploaded file must be less than 2MB`;
+  `上传文件大小必须小于 2MB`;
 export const ADMIN_BRANDING_LOGO_DIMENSION_ERROR = () =>
-  `Logo should  be atleast 256px in height`;
+  `Logo 高度至少应为 256 像素`;
 export const ADMIN_BRANDING_LOGO_FORMAT_ERROR = () =>
-  `Uploaded file must be in .SVG .PNG, and .JPG formats`;
+  `上传文件必须为 .SVG、.PNG 或 .JPG 格式`;
 export const ADMIN_BRANDING_LOGO_REQUIREMENT = () =>
-  `.SVG, .PNG, or .JPG only • Max 2MB`;
+  `仅支持 .SVG、.PNG 或 .JPG • 最大 2MB`;
 export const ADMIN_BRANDING_FAVICON_DIMENSION_ERROR = () =>
-  `Uploaded file must have a max size of 48X48 pixels`;
+  `上传文件尺寸不得超过 48×48 像素`;
 export const ADMIN_BRANDING_FAVICON_SIZE_ERROR = () =>
-  `Uploaded file must be less than 2MB`;
+  `上传文件大小必须小于 2MB`;
 export const ADMIN_BRANDING_FAVICON_FORMAT_ERROR = () =>
-  `Uploaded file must be in .ICO, .PNG, and .JPG formats`;
+  `上传文件必须为 .ICO、.PNG 或 .JPG 格式`;
 export const ADMIN_BRANDING_FAVICON_REQUIREMENT = () =>
-  `.ICO, .PNG, or .JPG only • Max 48X48`;
+  `仅支持 .ICO、.PNG 或 .JPG • 最大 48×48`;
 export const PROFILE_DISPLAY_PICTURE_REQUIREMENT = () =>
-  `.ICO, .PNG, or .JPG only • Max 32X32`;
+  `仅支持 .ICO、.PNG 或 .JPG • 最大 32×32`;
+
 export const ADMIN_BRANDING_COLOR_TOOLTIP_PRIMARY = () =>
-  `Used on buttons, links, and other interactive elements.`;
+  `用于按钮、链接及其他交互元素。`;
 export const ADMIN_BRANDING_COLOR_TOOLTIP_BACKGROUND = () =>
-  `Used as background color for the auth pages`;
+  `用作身份验证页面的背景色。`;
 export const ADMIN_BRANDING_COLOR_TOOLTIP_HOVER = () =>
-  `Used as hover color for the button.`;
+  `用作按钮的悬停颜色。`;
 export const ADMIN_BRANDING_COLOR_TOOLTIP_FONT = () =>
-  `Used as text color for the buttons.`;
+  `用作按钮的文字颜色。`;
 export const ADMIN_BRANDING_COLOR_TOOLTIP_DISABLED = () =>
-  `Used as background color for disabled buttons.`;
+  `用作禁用按钮的背景色。`;
 export const ADMIN_BRANDING_UPGRADE_INTERCOM_MESSAGE = () =>
-  `I would like to enable Custom Branding for my workspace and am interested in Appsmith Business.`;
+  `我希望为我的工作区启用自定义品牌，并对 Appsmith 商业版感兴趣。`;
 
-// Guided tour
-// -- STEPS ---
+// 引导式教程（Guided Tour）
+
+// -- 步骤 ---
 export const STEP_ONE_TITLE = () =>
-  "First step is querying the database. Here we are querying a Postgres database populated with customers data.";
+  "第一步是查询数据库。此处我们正在查询一个包含客户数据的 Postgres 数据库。";
 export const STEP_ONE_SUCCESS_TEXT = () =>
-  "Excellent! You successfully queried the database and you can see the response of the query below. ";
-export const STEP_ONE_BUTTON_TEXT = () => "Proceed to next step";
+  "太棒了！您已成功查询数据库，下方可见查询结果。";
+export const STEP_ONE_BUTTON_TEXT = () => "进入下一步";
 export const STEP_TWO_TITLE = () =>
-  "Let’s display this response in a table. Select the table widget we’ve added for you.";
+  "让我们将此结果显示在表格中。请选择我们为您添加的表格组件。";
 export const STEP_THREE_TITLE = () =>
-  "Display the response of the query in a table.";
+  "将查询结果展示在表格中。";
 export const STEP_THREE_SUCCESS_TEXT = () =>
-  "Great job! The table is now displaying the response of a query. You can use {{ }} in any input field to bind data to widgets.";
-export const STEP_THREE_SUCCESS_BUTTON_TEXT = () => "Proceed to next step";
+  "干得漂亮！表格现已显示查询结果。您可以在任意输入框中使用 {{ }} 绑定数据到组件。";
+export const STEP_THREE_SUCCESS_BUTTON_TEXT = () => "进入下一步";
 export const STEP_FOUR_TITLE = () =>
-  "Let’s build a form to update a customer record ";
-export const STEP_FOUR_HINT_BUTTON_TEXT = () => "Proceed";
+  "接下来，构建一个表单以更新客户记录";
+export const STEP_FOUR_HINT_BUTTON_TEXT = () => "继续";
 export const STEP_FOUR_SUCCESS_TEXT = () =>
-  "Awesome! You connected the input widget to table’s selected row. The input will always show the data from the selected row.";
-export const STEP_FOUR_SUCCESS_BUTTON_TEXT = () => "Proceed to next step";
+  "太好了！您已将输入框与表格选中行关联。输入框将始终显示所选行的数据。";
+export const STEP_FOUR_SUCCESS_BUTTON_TEXT = () => "进入下一步";
 export const STEP_FIVE_TITLE = () =>
-  "Connect all input fields in the Customer Update Form with the table";
+  "将“客户信息更新表单”中的所有输入字段与表格关联";
 export const STEP_FIVE_HINT_TEXT = () =>
-  `Now let's connect rest of widgets in the container to the table's selected row`;
+  `现在，将容器中其余组件与表格的选中行进行绑定。`;
 export const STEP_FIVE_SUCCESS_TEXT = () =>
-  "Great work! All inputs are now connected to the table’s selected row";
-export const STEP_FIVE_SUCCESS_BUTTON_TEXT = () => "Proceed to next step";
+  "做得很好！所有输入框现已与表格选中行关联。";
+export const STEP_FIVE_SUCCESS_BUTTON_TEXT = () => "进入下一步";
 export const STEP_SIX_TITLE = () =>
-  "Add an update button to trigger an update query";
+  "添加一个“更新”按钮以触发更新查询";
 export const STEP_SIX_SUCCESS_TEXT = () =>
-  "Perfect! Your update button is ready to trigger an update query.";
-export const STEP_SIX_SUCCESS_BUTTON_TEXT = () => "Proceed to next step";
+  "完美！您的更新按钮已准备好触发更新查询。";
+export const STEP_SIX_SUCCESS_BUTTON_TEXT = () => "进入下一步";
 export const STEP_SEVEN_TITLE = () =>
-  "Trigger updateCustomerInfo query by binding to the button widget";
+  "通过绑定按钮组件来触发 updateCustomerInfo 查询";
 export const STEP_EIGHT_TITLE = () =>
-  "After successfully triggering the update query, fetch the updated customer data. ";
+  "成功触发更新查询后，重新获取更新后的客户数据。";
 export const STEP_EIGHT_SUCCESS_TEXT = () =>
-  "Exceptional work! You’ve now built a way to see customer data and update it.";
-export const STEP_NINE_TITLE = () => "Final step - test & deploy your app";
-export const CONTINUE = () => "Continue";
-export const PROCEED_TO_NEXT_STEP = () => "Proceed to next step";
-export const PROCEED = () => "Proceed";
-export const COMPLETE = () => "Complete";
-// -- End Tutorial --
-export const END_TUTORIAL = () => "End tutorial";
-export const CANCEL_DIALOG = () => "Cancel";
-// -- Intro content --
+  "出色！您现已构建出一个可查看并更新客户数据的工具。";
+export const STEP_NINE_TITLE = () => "最后一步：测试并部署您的应用";
+export const CONTINUE = () => "继续";
+export const PROCEED_TO_NEXT_STEP = () => "进入下一步";
+export const PROCEED = () => "继续";
+export const COMPLETE = () => "完成";
+
+// -- 结束教程 --
+export const END_TUTORIAL = () => "结束教程";
+export const CANCEL_DIALOG = () => "取消";
+
+// -- 教程介绍 --
 export const TITLE = () =>
-  "In this tutorial we’ll build a tool to display customer information";
+  "在本教程中，我们将构建一个用于展示客户信息的工具";
 export const DESCRIPTION = () =>
-  "This tool has a table that displays customer data and a form to update a particular customer record. Try out the tool below before you start building.";
-export const BUTTON_TEXT = () => "Start building";
-// -- Rating --
+  "该工具包含一个显示客户数据的表格，以及一个用于更新特定客户记录的表单。开始构建前，可先试用下方的示例工具。";
+export const BUTTON_TEXT = () => "开始构建";
+
+// -- 评分 --
 export const RATING_TITLE = () =>
-  "Congratulations! You just built your first app in Appsmith.";
+  "恭喜！您刚刚在 Appsmith 中完成了您的第一个应用。";
 export const RATING_DESCRIPTION = () =>
-  "You can now invite others to this application.";
-export const RATING_TEXT = () => "Rate your experience";
-// -- End Message --
-export const END_TITLE = () => "What’s next? Start building your own apps.";
+  "现在您可以邀请他人使用此应用。";
+export const RATING_TEXT = () => "请评价您的体验";
+
+// -- 结束语 --
+export const END_TITLE = () => "下一步？开始构建您自己的应用吧。";
 export const END_DESCRIPTION = () =>
-  "Inspect properties of queries, components, etc.";
-export const END_BUTTON_TEXT = () => "Start building an app";
+  "检查查询、组件等的属性。";
+export const END_BUTTON_TEXT = () => "开始构建应用";
 
-export const CONTEXT_RENAME = () => "Rename";
-export const CONTEXT_SHOW_BINDING = () => "Show bindings";
-export const CONTEXT_MOVE = () => "Move to page";
-export const CONTEXT_COPY = () => "Copy to page";
-export const CONTEXT_DUPLICATE = () => "Duplicate";
-export const CONTEXT_DELETE = () => "Delete";
-export const CONFIRM_CONTEXT_DELETE = () => "Are you sure?";
-export const CONFIRM_CONTEXT_DELETING = () => "Deleting";
-export const CONTEXT_NO_PAGE = () => "No pages";
-export const CONTEXT_REFRESH = () => "Refresh";
-export const CONTEXT_CLONE = () => "Clone";
-export const CONTEXT_SETTINGS = () => "Settings";
-export const CONTEXT_PARTIAL_EXPORT = () => "Export";
-export const CONTEXT_PARTIAL_IMPORT = () => "Import";
-export const CONTEXT_SET_AS_HOME_PAGE = () => "Set as home page";
-export const CONTEXT_INSPECT_STATE = () => "Inspect state";
-export const PAGE = () => "Page";
-export const PAGES = () => "Pages";
+// 上下文菜单
+export const CONTEXT_RENAME = () => "重命名";
+export const CONTEXT_SHOW_BINDING = () => "显示绑定";
+export const CONTEXT_MOVE = () => "移动到页面";
+export const CONTEXT_COPY = () => "复制到页面";
+export const CONTEXT_DUPLICATE = () => "复制";
+export const CONTEXT_DELETE = () => "删除";
+export const CONFIRM_CONTEXT_DELETE = () => "确定吗？";
+export const CONFIRM_CONTEXT_DELETING = () => "正在删除";
+export const CONTEXT_NO_PAGE = () => "无页面";
+export const CONTEXT_REFRESH = () => "刷新";
+export const CONTEXT_CLONE = () => "克隆";
+export const CONTEXT_SETTINGS = () => "设置";
+export const CONTEXT_PARTIAL_EXPORT = () => "导出";
+export const CONTEXT_PARTIAL_IMPORT = () => "导入";
+export const CONTEXT_SET_AS_HOME_PAGE = () => "设为首页";
+export const CONTEXT_INSPECT_STATE = () => "检查状态";
+export const PAGE = () => "页面";
+export const PAGES = () => "页面";
 
-// Entity explorer
-export const ADD_DATASOURCE_BUTTON = () => "Add datasource";
-export const ADD_WIDGET_BUTTON = () => "Add widget";
-export const ADD_QUERY_JS_BUTTON = () => "Add query/JS";
-export const EMPTY_WIDGET_MAIN_TEXT = () => "No widget to display";
-export const EMPTY_WIDGET_BUTTON_TEXT = () => "New widget";
-export const EMPTY_QUERY_JS_MAIN_TEXT = () => "No query/JS to display";
-export const EMPTY_QUERY_JS_BUTTON_TEXT = () => "New query/JS";
-export const EMPTY_DATASOURCE_MAIN_TEXT = () => "No datasource to display";
-export const EMPTY_DATASOURCE_BUTTON_TEXT = () => "New datasource";
-export const SEARCH_DATASOURCES = () => "Search datasources";
+// 实体资源管理器（Entity Explorer）
+export const ADD_DATASOURCE_BUTTON = () => "添加数据源";
+export const ADD_WIDGET_BUTTON = () => "添加组件";
+export const ADD_QUERY_JS_BUTTON = () => "添加查询/JS";
+export const EMPTY_WIDGET_MAIN_TEXT = () => "暂无组件";
+export const EMPTY_WIDGET_BUTTON_TEXT = () => "新建组件";
+export const EMPTY_QUERY_JS_MAIN_TEXT = () => "暂无查询/JS";
+export const EMPTY_QUERY_JS_BUTTON_TEXT = () => "新建查询/JS";
+export const EMPTY_DATASOURCE_MAIN_TEXT = () => "暂无数据源";
+export const EMPTY_DATASOURCE_BUTTON_TEXT = () => "新建数据源";
+export const SEARCH_DATASOURCES = () => "搜索数据源";
 
 // Templates
-export const MORE = () => "More";
-export const SHOW_LESS = () => "Show less";
-export const CHOOSE_WHERE_TO_FORK = () => "Choose where to fork the template";
-export const SELECT_WORKSPACE = () => "Select workspace";
-export const FORK_TEMPLATE = () => "Fork template";
-export const TEMPLATES = () => "Templates";
-export const FORK_THIS_TEMPLATE = () => "Use template";
-export const FORK_THIS_TEMPLATE_BUILDING_BLOCK = () => "Use building block";
+export const MORE = () => "更多";
+export const SHOW_LESS = () => "收起";
+export const CHOOSE_WHERE_TO_FORK = () => "选择模板派生位置";
+export const SELECT_WORKSPACE = () => "选择工作区";
+export const FORK_TEMPLATE = () => "派生模板";
+export const TEMPLATES = () => "模板";
+export const FORK_THIS_TEMPLATE = () => "使用模板";
+export const FORK_THIS_TEMPLATE_BUILDING_BLOCK = () => "使用构建模块";
 export const COULDNT_FIND_TEMPLATE = () =>
-  "Couldn’t find what you are looking for?";
+  "找不到您想要的内容？";
 export const COULDNT_FIND_TEMPLATE_DESCRIPTION = () =>
-  "Submit suggestions for templates you'd like to see or upvote requests raised by others and our team will work on it.";
-export const REQUEST_TEMPLATE = () => "Request for a template";
-export const REQUEST_BUILDING_BLOCK = () => "Request a building block";
-export const SEARCH_TEMPLATES = () => "Search templates";
-export const INTRODUCING_TEMPLATES = () => "Introducing templates";
+  "提交您希望看到的模板建议，或为他人提出的请求点赞，我们的团队将优先处理。";
+export const REQUEST_TEMPLATE = () => "请求新模板";
+export const REQUEST_BUILDING_BLOCK = () => "请求新构建模块";
+export const SEARCH_TEMPLATES = () => "搜索模板";
+export const INTRODUCING_TEMPLATES = () => "模板上线啦！";
 export const TEMPLATE_NOTIFICATION_DESCRIPTION = () =>
-  "Use these templates to learn, create, and build apps even faster";
-export const GO_BACK = () => "Back";
-export const OVERVIEW = () => "Overview";
-export const FUNCTION = () => "Function";
-export const INDUSTRY = () => "Use case";
-export const DATASOURCES = () => "Datasources";
-export const NOTE = () => "Note: ";
-export const NOTE_MESSAGE = () => "You can add your datasources as well";
-export const WIDGET_USED = () => "Widgets";
-export const SIMILAR_TEMPLATES = () => "Similar templates";
-export const VIEW_ALL_TEMPLATES = () => "View all templates";
-export const FILTERS = () => "Filters";
-export const FILTER_SELECTALL = () => "Select all";
-export const FILTER_SELECT_PAGE = () => "Add selected page";
-export const FILTER_SELECT_PAGES = () => "Add selected pages";
-export const FORKING_TEMPLATE = () => "Setting up the template";
-export const FETCHING_TEMPLATES = () => "Loading template details";
-export const FETCHING_TEMPLATE_LIST = () => "Loading templates list";
+  "使用这些模板快速学习、创建并构建应用";
+export const GO_BACK = () => "返回";
+export const OVERVIEW = () => "概览";
+export const FUNCTION = () => "功能";
+export const INDUSTRY = () => "使用场景";
+export const DATASOURCES = () => "数据源";
+export const NOTE = () => "注意：";
+export const NOTE_MESSAGE = () => "您也可以添加自己的数据源";
+export const WIDGET_USED = () => "组件";
+export const SIMILAR_TEMPLATES = () => "相似模板";
+export const VIEW_ALL_TEMPLATES = () => "查看所有模板";
+export const FILTERS = () => "筛选条件";
+export const FILTER_SELECTALL = () => "全选";
+export const FILTER_SELECT_PAGE = () => "添加所选页面";
+export const FILTER_SELECT_PAGES = () => "添加所选页面";
+export const FORKING_TEMPLATE = () => "正在设置模板";
+export const FETCHING_TEMPLATES = () => "正在加载模板详情";
+export const FETCHING_TEMPLATE_LIST = () => "正在加载模板列表";
 
-export const TEMPLATES_BACK_BUTTON = () => "Back";
+export const TEMPLATES_BACK_BUTTON = () => "返回";
 export const SKIP_START_WITH_USE_CASE_TEMPLATES = () =>
-  "Skip this step, I’ll do it later";
+  "跳过此步骤，稍后再操作";
 
-export const IMAGE_LOAD_ERROR = () => "Unable to display the image";
+export const IMAGE_LOAD_ERROR = () => "无法显示图片";
 
 export const REDIRECT_URL_TOOLTIP = () =>
-  "This URL will be used while configuring your Identity Provider's Callback/Redirect URL";
+  "配置身份提供商（IdP）的回调/重定向 URL 时将使用此地址";
 export const ENTITY_ID_TOOLTIP = () =>
-  "This URL will be used while configuring your Identity Provider's Entity ID URL";
+  "配置身份提供商（IdP）的 Entity ID 时将使用此地址";
 
 export const FORK_APP_MODAL_LOADING_TITLE = () =>
-  "Fetching workspaces to fork to...";
+  "正在获取可派生的工作区...";
 export const FORK_APP_MODAL_EMPTY_TITLE = () =>
-  "No workspace available to fork to";
+  "暂无可派生的工作区";
 export const FORK_APP_MODAL_SUCCESS_TITLE = () =>
-  "Choose where to fork the app";
-export const FORK = () => `Fork`;
+  "选择应用派生位置";
+export const FORK = () => `派生`;
 
 export const CLEAN_URL_UPDATE = {
-  name: () => "Update URLs",
+  name: () => "更新 URL",
   shortDesc: () =>
-    "All URLs in your applications will update to a new readable format that includes the application and page names.",
+    "您应用中的所有 URL 将更新为包含应用名和页面名的新可读格式。",
   description: [
     () =>
-      "All URLs in your applications will be updated to match our new style. This will make your apps easier to find, and URLs easier to remember.",
+      "您应用中的所有 URL 将更新为新样式，使您的应用更易查找，URL 更易记忆。",
     (url: string) =>
-      `The current app’s URL will be:<br /><code style="line-break: anywhere; padding: 2px 4px; line-height: 22px">${url}</code>`,
+      `当前应用的 URL 将变为：<br /><code style="line-break: anywhere; padding: 2px 4px; line-height: 22px">${url}</code>`,
   ],
   disclaimer: () =>
-    "Existing references to <strong>appsmith.URL.fullpath</strong> and <strong>appsmith.URL.pathname</strong> properties will behave differently.",
+    "对 <strong>appsmith.URL.fullpath</strong> 和 <strong>appsmith.URL.pathname</strong> 属性的现有引用行为将发生变化。",
 };
 
 export const MEMBERS_TAB_TITLE = (
   length: number,
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   isFreeInstance?: boolean,
-) => `Users (${length})`;
+) => `用户 (${length})`;
 export const SEARCH_USERS = (
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   isFreeInstance?: boolean,
-) => `Search for users`;
+) => `搜索用户`;
 
-export const CREATE_PAGE = () => "New blank page";
-export const CANVAS_NEW_PAGE_CARD = () => "Create new page";
-export const ADD_PAGE_FROM_TEMPLATE = () => "Add page from template";
+export const CREATE_PAGE = () => "新建空白页面";
+export const CANVAS_NEW_PAGE_CARD = () => "创建新页面";
+export const ADD_PAGE_FROM_TEMPLATE = () => "从模板添加页面";
 export const INVALID_URL = () =>
-  "Please enter a valid URL, for example, https://example.com";
+  "请输入有效的 URL，例如 https://example.com";
 export const SAVE_OR_DISCARD_DATASOURCE_WARNING = () =>
-  `Unsaved changes will be lost if you exit this page, save the changes before exiting.`;
+  `退出此页面将丢失未保存的更改，请先保存。`;
 
-export const APP_SETTINGS_PANE_HEADER = () => "Settings";
-export const APP_SETTINGS_CLOSE_TOOLTIP = () => "Close settings panel";
+export const APP_SETTINGS_PANE_HEADER = () => "设置";
+export const APP_SETTINGS_CLOSE_TOOLTIP = () => "关闭设置面板";
 
-export const GENERAL_SETTINGS_SECTION_HEADER = () => "General";
-export const GENERAL_SETTINGS_SECTION_CONTENT_HEADER = () => "General settings";
-export const GENERAL_SETTINGS_SECTION_HEADER_DESC = () => "App name and icon";
-export const GENERAL_SETTINGS_APP_NAME_LABEL = () => "App name";
+export const GENERAL_SETTINGS_SECTION_HEADER = () => "通用";
+export const GENERAL_SETTINGS_SECTION_CONTENT_HEADER = () => "通用设置";
+export const GENERAL_SETTINGS_SECTION_HEADER_DESC = () => "应用名称与图标";
+export const GENERAL_SETTINGS_APP_NAME_LABEL = () => "应用名称";
 export const GENERAL_SETTINGS_NAME_EMPTY_MESSAGE = () =>
-  "App name cannot be empty";
+  "应用名称不能为空";
 export const GENERAL_SETTINGS_NAME_SPECIAL_CHARACTER_ERROR = () =>
-  "Only alphanumeric or '-()' are allowed";
-export const GENERAL_SETTINGS_APP_ICON_LABEL = () => "App icon";
-export const GENERAL_SETTINGS_APP_URL_LABEL = () => "App slug";
+  "仅允许字母、数字或 '-()' 字符";
+export const GENERAL_SETTINGS_APP_ICON_LABEL = () => "应用图标";
+export const GENERAL_SETTINGS_APP_URL_LABEL = () => "应用路径（Slug）";
 export const GENERAL_SETTINGS_APP_URL_PLACEHOLDER = () => "app-url";
 export const GENERAL_SETTINGS_APP_URL_PLACEHOLDER_FETCHING = () =>
-  "Generating app slug";
+  "正在生成应用路径";
 export const GENERAL_SETTINGS_APP_URL_INVALID_MESSAGE = () =>
-  "Slug can only contain lowercase letters, numbers, and hyphens.";
+  "路径只能包含小写字母、数字和连字符（-）";
 export const GENERAL_SETTINGS_APP_URL_WARNING_MESSAGE = () =>
-  "Changing this application slug will affect both edit and deployed versions of the app.";
+  "修改此应用路径将同时影响编辑版和已部署版的应用。";
 export const GENERAL_SETTINGS_APP_URL_CHECKING_MESSAGE = () =>
-  "Checking availability...";
-export const GENERAL_SETTINGS_APP_URL_AVAILABLE_MESSAGE = () => "Available";
+  "检查可用性中...";
+export const GENERAL_SETTINGS_APP_URL_AVAILABLE_MESSAGE = () => "可用";
 export const GENERAL_SETTINGS_APP_URL_UNAVAILABLE_MESSAGE = () =>
-  "There is already an app with this slug.";
+  "该路径已被其他应用占用。";
 export const GENERAL_SETTINGS_APP_URL_EMPTY_VALUE_MESSAGE = () =>
-  "Enter a value";
+  "请输入内容";
 export const ERROR_IN_DISABLING_STATIC_URL = () =>
-  "Error in disabling static URL. Please try again.";
+  "禁用静态 URL 时出错，请重试。";
 export const STATIC_URL_DISABLED_SUCCESS = () =>
-  "Static URL disabled. The app has reverted to default Appsmith URLs.";
+  "静态 URL 已禁用。应用已恢复为默认 Appsmith URL。";
 export const STATIC_URL_CHANGE_SUCCESS = () =>
-  "App slug updated. All pages now use the new base URL.";
+  "应用路径已更新。所有页面现使用新的基础 URL。";
 export const ERROR_IN_FETCHING_APP_SLUG_SUGGESTION = () =>
-  "Error in fetching app slug suggestion. Please try again.";
+  "获取应用路径建议时出错，请重试。";
 export const ERROR_IN_ENABLING_STATIC_URL = () =>
-  "Error in enabling static URL. Please try again.";
-export const STATIC_URL_DOCS_LINK_TEXT = () => "Learn more in docs";
+  "启用静态 URL 时出错，请重试。";
+export const STATIC_URL_DOCS_LINK_TEXT = () => "在文档中了解更多";
 
 export const PAGE_SETTINGS_PAGE_SLUG_CHECKING_MESSAGE = () =>
-  "Checking availability...";
-export const PAGE_SETTINGS_PAGE_SLUG_AVAILABLE_MESSAGE = () => "Available";
+  "检查可用性中...";
+export const PAGE_SETTINGS_PAGE_SLUG_AVAILABLE_MESSAGE = () => "可用";
 export const PAGE_SETTINGS_PAGE_SLUG_UNAVAILABLE_MESSAGE = () =>
-  "There is already a page with this slug.";
+  "该路径已被其他页面占用。";
 export const PAGE_SETTINGS_PAGE_SLUG_DEPLOY_MESSAGE = () =>
-  "Deploy app to apply this slug";
+  "部署应用以应用此路径";
 export const PAGE_SETTINGS_PAGE_NAME_CONFLICTING_SLUG_MESSAGE = () =>
-  "This page name conflicts with an existing page slug.";
+  "此页面名称与现有页面路径冲突。";
 
-export const THEME_SETTINGS_SECTION_HEADER = () => "Theme";
-export const THEME_SETTINGS_SECTION_CONTENT_HEADER = () => "Theme settings";
+export const THEME_SETTINGS_SECTION_HEADER = () => "主题";
+export const THEME_SETTINGS_SECTION_CONTENT_HEADER = () => "主题设置";
 export const THEME_SETTINGS_SECTION_HEADER_DESC = () =>
-  "Set theme, color and font";
+  "设置主题、颜色和字体";
 
-export const PAGE_SETTINGS_SECTION_HEADER = () => "Page settings";
-export const PAGE_SETTINGS_SECTION_CONTENT_HEADER = () => "settings";
-export const PAGE_SETTINGS_PAGE_NAME_LABEL = () => "Page name";
+export const PAGE_SETTINGS_SECTION_HEADER = () => "页面设置";
+export const PAGE_SETTINGS_SECTION_CONTENT_HEADER = () => "设置";
+export const PAGE_SETTINGS_PAGE_NAME_LABEL = () => "页面名称";
 export const PAGE_SETTINGS_NAME_EMPTY_MESSAGE = () =>
-  "Page name cannot be empty";
+  "页面名称不能为空";
 export const PAGE_SETTINGS_NAME_SPECIAL_CHARACTER_ERROR = () =>
-  "Only alphanumeric or '-' are allowed";
-export const PAGE_SETTINGS_PAGE_URL_LABEL = () => "Change page URL";
-export const PAGE_SETTINGS_PAGE_URL_VERSION_UPDATE_1 = () => "Please";
-export const PAGE_SETTINGS_PAGE_URL_VERSION_UPDATE_2 = () => "update";
+  "仅允许字母、数字或 '-' 字符";
+export const PAGE_SETTINGS_PAGE_URL_LABEL = () => "修改页面 URL";
+export const PAGE_SETTINGS_PAGE_URL_VERSION_UPDATE_1 = () => "请";
+export const PAGE_SETTINGS_PAGE_URL_VERSION_UPDATE_2 = () => "更新";
 export const PAGE_SETTINGS_PAGE_URL_VERSION_UPDATE_3 = () =>
-  "your app URL to the new format to set the page URL.";
-export const PAGE_SETTINGS_SHOW_PAGE_NAV = () => "Show page navigation";
+  "您的应用 URL 至新格式后，方可设置页面 URL。";
+export const PAGE_SETTINGS_SHOW_PAGE_NAV = () => "显示页面导航";
 export const PAGE_SETTINGS_SHOW_PAGE_NAV_TOOLTIP = () =>
-  "Show or hide the page in the appsmith navbar in view mode";
-export const PAGE_SETTINGS_SET_AS_HOMEPAGE = () => "Set as home page";
+  "在预览模式下控制是否在 Appsmith 导航栏中显示此页面";
+export const PAGE_SETTINGS_SET_AS_HOMEPAGE = () => "设为首页";
 export const PAGE_SETTINGS_SET_AS_HOMEPAGE_TOOLTIP = () =>
-  "This is the current home page, you can change this by setting another page as the home page";
+  "这是当前首页，您可通过将其他页面设为首页来更改。";
 export const PAGE_SETTINGS_SET_AS_HOMEPAGE_TOOLTIP_NON_HOME_PAGE = () =>
-  "Set this page as your home page. This will override your previously set home page.";
+  "将此页面设为首页，将覆盖之前设置的首页。";
 export const PAGE_SETTINGS_ACTION_NAME_CONFLICT_ERROR = (name: string) =>
-  `${name} is already being used.`;
+  `${name} 已被使用。`;
 
 export const CODE_EDITOR_LOADING_ERROR = (message?: string) =>
-  `Failed to load the code editor${message ? `: ${message}` : ""}`;
+  `代码编辑器加载失败${message ? `：${message}` : ""}`;
 
 export const UPDATE_VIA_IMPORT_SETTING = {
-  settingHeader: () => "Update through file import",
-  settingDesc: () => "Update app by importing file",
-  settingLabel: () => "Import",
+  settingHeader: () => "通过文件导入更新",
+  settingDesc: () => "通过导入文件更新应用",
+  settingLabel: () => "导入",
   settingContent: () =>
-    "This action will override your existing application. Please exercise caution while selecting the file to import.",
-  settingActionButtonTxt: () => "Import",
+    "此操作将覆盖您现有的应用。请选择文件时务必谨慎。",
+  settingActionButtonTxt: () => "导入",
   disabledForGit: () =>
-    "This feature is not supported for apps connected to Git version control. Please use git pull to update and sync your app.",
+    "此功能不支持已连接 Git 版本控制的应用。请使用 git pull 来更新和同步您的应用。",
 };
 
 export const IN_APP_EMBED_SETTING = {
-  applicationUrl: () => "application url",
-  allowEmbeddingLabel: () => "Embedding enabled",
+  applicationUrl: () => "应用地址",
+  allowEmbeddingLabel: () => "允许嵌入",
   allowEmbeddingTooltip: () =>
-    "This app can be embedded in all domains, including malicious ones",
+    "此应用可在任意域名（包括恶意网站）中嵌入",
   forkApplicationConfirmation: {
-    title: () => "Allow developers to fork this app to their workspace?",
-    body: () => "Forking allows developers to copy your app to their workspace",
-    cancel: () => "Cancel",
-    confirm: () => "Allow forking",
+    title: () => "允许开发者将此应用派生到其工作区吗？",
+    body: () => "派生功能允许开发者将您的应用复制到其工作区",
+    cancel: () => "取消",
+    confirm: () => "允许派生",
   },
-  copy: () => "Copy",
-  copied: () => "Copied",
-  limitEmbeddingLabel: () => "Embedding restricted",
-  limitEmbeddingTooltip: () => "This app can be embedded in approved URLs only",
-  disableEmbeddingLabel: () => "Embedding disabled",
+  copy: () => "复制",
+  copied: () => "已复制",
+  limitEmbeddingLabel: () => "限制嵌入",
+  limitEmbeddingTooltip: () => "此应用仅可在已批准的 URL 中嵌入",
+  disableEmbeddingLabel: () => "禁止嵌入",
   disableEmbeddingTooltip: () =>
-    "This app cannot be embedded anywhere on the internet",
-  embed: () => "Embed",
-  embedSnippetTitle: () => "Embed URL",
-  change: () => "Change",
-  copiedEmbedCode: () => "Embed code copied to clipboard",
-  embedSize: () => "Embed size",
-  previewEmbeddedApp: () => "Preview embedded app",
-  sectionHeader: () => "Share & Embed",
-  sectionContentHeader: () => "Share",
-  sectionHeaderDesc: () => "Make public, embed properties",
-  showNavigationBar: () => "Show navigation bar",
-  forkContentHeader: () => "Fork",
-  forkLabel: () => "Make application forkable",
+    "此应用无法在互联网任何地方嵌入",
+  embed: () => "嵌入",
+  embedSnippetTitle: () => "嵌入地址",
+  change: () => "修改",
+  copiedEmbedCode: () => "嵌入代码已复制到剪贴板",
+  embedSize: () => "嵌入尺寸",
+  previewEmbeddedApp: () => "预览嵌入效果",
+  sectionHeader: () => "分享与嵌入",
+  sectionContentHeader: () => "分享",
+  sectionHeaderDesc: () => "公开设置、嵌入属性",
+  showNavigationBar: () => "显示导航栏",
+  forkContentHeader: () => "派生",
+  forkLabel: () => "允许应用被派生",
   forkLabelTooltip: () =>
-    "Forking allows developers to copy your app to their workspace",
+    "派生功能允许开发者将您的应用复制到其工作区",
   upgradeHeading: () =>
-    "Embedding in public mode is supported in the free plan. To make your app public, please contact your administrator.",
-  upgradeHeadingForInviteModal: () => "Public apps",
+    "免费计划支持公开模式下的嵌入。如需将应用设为公开，请联系管理员。",
+  upgradeHeadingForInviteModal: () => "公开应用",
   upgradeSubheadingForInviteModal: () =>
-    "Make your app public by visiting the share settings, and easily embed your Appsmith app into legacy applications",
-  privateAppsText: () => "Private apps",
+    "前往分享设置将应用设为公开，即可轻松将 Appsmith 应用嵌入旧系统",
+  privateAppsText: () => "私有应用",
   rampSubtextModal: () =>
-    "Embed private Appsmith apps and seamlessly authenticate users through SSO in our Enterprise Plan",
+    "在企业版中，可嵌入私有 Appsmith 应用并通过 SSO 无缝认证用户",
   rampSubtextSidebar: () =>
-    "To embed private Appsmith apps and seamlessly authenticate users through SSO, try our ",
-  rampLinktext: () => "Try Enterprise",
-  rampLinktextvariant2: () => "Enterprise Plan",
-  upgradeContent: () => "Private embedding is now available in",
-  appsmithEnterpriseEdition: () => "Appsmith Enterprise Plan.",
+    "要嵌入私有 Appsmith 应用并通过 SSO 无缝认证用户，请尝试 ",
+  rampLinktext: () => "试用企业版",
+  rampLinktextvariant2: () => "企业计划",
+  upgradeContent: () => "私有嵌入现已支持于",
+  appsmithEnterpriseEdition: () => "Appsmith 企业计划。",
   secondaryHeadingForAppSettings: () =>
-    "Make your app public to embed your Appsmith app into legacy applications",
+    "将应用设为公开，即可将其嵌入旧系统",
   secondaryHeading: () =>
-    "Embedding in public mode is supported in the free plan. To make your app public, please contact your administrator.",
+    "免费计划支持公开模式下的嵌入。如需将应用设为公开，请联系管理员。",
   chromeExtensionBannerTitle: (isInstalled: boolean) =>
-    isInstalled ? "Appsmith Agents extension" : "Install the Chrome extension",
+    isInstalled ? "Appsmith Agents 扩展" : "安装 Chrome 扩展",
   chromeExtensionBannerDescription: () =>
-    "Bring powerful AI assistance to the tools you and your teams use.",
+    "为您的团队日常使用的工具带来强大的 AI 助手。",
   chromeExtensionBannerButton: (isInstalled: boolean) =>
-    isInstalled ? "Extension settings" : "Get the extension",
+    isInstalled ? "扩展设置" : "获取扩展",
 };
 
 export const APP_NAVIGATION_SETTING = {
-  sectionHeader: () => "Navigation",
-  sectionHeaderDesc: () => "Customize the navigation bar",
-  showNavbarLabel: () => "Show navbar",
-  orientationLabel: () => "Orientation",
-  navStyleLabel: () => "Variant",
-  positionLabel: () => "Position",
-  itemStyleLabel: () => "Item style",
-  colorStyleLabel: () => "Background color",
+  sectionHeader: () => "导航栏",
+  sectionHeaderDesc: () => "自定义导航栏",
+  showNavbarLabel: () => "显示导航栏",
+  orientationLabel: () => "方向",
+  navStyleLabel: () => "样式",
+  positionLabel: () => "位置",
+  itemStyleLabel: () => "项目样式",
+  colorStyleLabel: () => "背景色",
   logoLabel: () => "Logo",
-  logoConfigurationLabel: () => "Logo configuration",
-  showSignInLabel: () => "Show sign in",
+  logoConfigurationLabel: () => "Logo 配置",
+  showSignInLabel: () => "显示登录按钮",
   showSignInTooltip: () =>
-    "Toggle to show the sign-in button for users who are not logged in.",
-  logoUploadFormatError: () => `Uploaded file must be in .PNG or .JPG formats.`,
-  logoUploadSizeError: () => `Uploaded file must be less than 1MB.`,
-  showLogoLabel: () => "Show logo",
-  showApplicationTitleLabel: () => "Show application title",
+    "切换是否向未登录用户显示登录按钮。",
+  logoUploadFormatError: () => `上传文件必须为 .PNG 或 .JPG 格式。`,
+  logoUploadSizeError: () => `上传文件大小必须小于 1MB。`,
+  showLogoLabel: () => "显示 Logo",
+  showApplicationTitleLabel: () => "显示应用标题",
 };
 
-export const LOCK_SIDEBAR_MESSAGE = () => `Lock sidebar open`;
-export const CLOSE_SIDEBAR_MESSAGE = () => `Close sidebar`;
+export const LOCK_SIDEBAR_MESSAGE = () => `锁定侧边栏展开`;
+export const CLOSE_SIDEBAR_MESSAGE = () => `关闭侧边栏`;
 
-// Datasource/New query
-export const NEW_QUERY_BUTTON_TEXT = () => "New query";
-export const NEW_API_BUTTON_TEXT = () => "New API";
-export const NEW_AI_BUTTON_TEXT = () => "New AI Query";
-export const GENERATE_NEW_PAGE_BUTTON_TEXT = () => "Generate new page";
-export const RECONNECT_BUTTON_TEXT = () => "Reconnect";
-export const SAVE_BUTTON_TEXT = () => "Save";
-export const TEST_BUTTON_TEXT = () => "Test configuration";
-export const SAVE_AND_AUTHORIZE_BUTTON_TEXT = () => "Save & Authorize";
-export const CONNECT_DATASOURCE_BUTTON_TEXT = () => "Connect Datasource";
-export const CONNECT_DATASOURCE_BUTTON_TEXT_FOR_AGENTS = () => "Connect";
-export const SAVE_AND_RE_AUTHORIZE_BUTTON_TEXT = () => "Save & Re-Authorize";
-export const DISCARD_POPUP_DONT_SAVE_BUTTON_TEXT = () => "Don't save";
+// 数据源 / 新建查询
+export const NEW_QUERY_BUTTON_TEXT = () => "新建查询";
+export const NEW_API_BUTTON_TEXT = () => "新建 API";
+export const NEW_AI_BUTTON_TEXT = () => "新建 AI 查询";
+export const GENERATE_NEW_PAGE_BUTTON_TEXT = () => "生成新页面";
+export const RECONNECT_BUTTON_TEXT = () => "重新连接";
+export const SAVE_BUTTON_TEXT = () => "保存";
+export const TEST_BUTTON_TEXT = () => "测试配置";
+export const SAVE_AND_AUTHORIZE_BUTTON_TEXT = () => "保存并授权";
+export const CONNECT_DATASOURCE_BUTTON_TEXT = () => "连接数据源";
+export const CONNECT_DATASOURCE_BUTTON_TEXT_FOR_AGENTS = () => "连接";
+export const SAVE_AND_RE_AUTHORIZE_BUTTON_TEXT = () => "保存并重新授权";
+export const DISCARD_POPUP_DONT_SAVE_BUTTON_TEXT = () => "不保存";
 export const GSHEET_AUTHORISED_FILE_IDS_KEY = () => "userAuthorizedSheetIds";
 export const GOOGLE_SHEETS_INFO_BANNER_MESSAGE = () =>
-  "Appsmith will require access to your google drive to access google sheets.";
-export const GOOGLE_SHEETS_AUTHORIZE_DATASOURCE = () => "Authorize datasource";
-export const GOOGLE_SHEETS_LEARN_MORE = () => "Learn more";
-export const DATASOURCE_SCHEMA_NOT_AVAILABLE = () => "Schema is not available";
+  "Appsmith 需要访问您的 Google Drive 以读取 Google 表格。";
+export const GOOGLE_SHEETS_AUTHORIZE_DATASOURCE = () => "授权数据源";
+export const GOOGLE_SHEETS_LEARN_MORE = () => "了解更多";
+export const DATASOURCE_SCHEMA_NOT_AVAILABLE = () => "无可用结构信息";
 export const DATASOURCE_INTERCOM_TEXT = () =>
-  "Do you need help setting up a Google Sheets datasource?";
-export const GOOGLE_SHEETS_ASK_FOR_SUPPORT = () => "Ask for support";
+  "需要帮助设置 Google 表格数据源吗？";
+export const GOOGLE_SHEETS_ASK_FOR_SUPPORT = () => "寻求支持";
 export const GOOGLE_SHEETS_FILE_PICKER_TITLE = () =>
-  "Select Google Sheets to query";
-export const DATASOURCE_GENERATE_PAGE_BUTTON = () => "Generate new page";
-export const FETCHING_DATASOURCE_PREVIEW_DATA = () => "Loading data";
+  "选择要查询的 Google 表格";
+export const DATASOURCE_GENERATE_PAGE_BUTTON = () => "生成新页面";
+export const FETCHING_DATASOURCE_PREVIEW_DATA = () => "正在加载数据";
 export const SCHEMA_PREVIEW_NO_DATA = () =>
-  "No data records to show or the table header begins with an index other than 1";
-export const GSHEET_SPREADSHEET_LABEL = () => "Spreadsheets";
-export const GSHEET_SPREADSHEET_LOADING = () => "Loading Spreadsheets";
-export const GSHEET_SHEET_LOADING = () => "Loading Sheets";
-export const GSHEET_DATA_LOADING = () => "Loading attributes";
-export const GSHEET_SEARCH_PLACEHOLDER = () => "Search for spreadsheet";
+  "无数据记录可显示，或表格标题行起始索引不为 1";
+export const GSHEET_SPREADSHEET_LABEL = () => "电子表格";
+export const GSHEET_SPREADSHEET_LOADING = () => "正在加载电子表格";
+export const GSHEET_SHEET_LOADING = () => "正在加载工作表";
+export const GSHEET_DATA_LOADING = () => "正在加载字段";
+export const GSHEET_SEARCH_PLACEHOLDER = () => "搜索电子表格";
 
-//Layout Conversion flow
-export const CONVERT = () => "Convert layout";
-export const BUILD_RESPONSIVE = () => "Build responsive apps";
+// 布局转换流程
+export const CONVERT = () => "转换布局";
+export const BUILD_RESPONSIVE = () => "构建响应式应用";
 export const BUILD_RESPONSIVE_TEXT = () =>
-  "Appsmith will convert your application's UI to auto-layout, a new mode designed for building mobile-friendly apps in no time";
-export const BUILD_FIXED_LAYOUT = () => "Use fixed-layout";
+  "Appsmith 将把您的应用界面转换为自动布局（Auto-layout）——一种专为快速构建移动友好型应用而设计的新模式。";
+export const BUILD_FIXED_LAYOUT = () => "使用固定布局";
 export const BUILD_FIXED_LAYOUT_TEXT = () =>
-  "Appsmith will convert your application’s UI to fixed layout, the default mode.";
-export const USE_SNAPSHOT = () => "Use snapshot";
-export const USE_SNAPSHOT_HEADER = () => "Use snapshot";
-export const DISCARD_SNAPSHOT_HEADER = () => "Discarding a snapshot";
+  "Appsmith 将把您的应用界面转换为固定布局（Fixed Layout），即默认模式。";
+export const USE_SNAPSHOT = () => "使用快照";
+export const USE_SNAPSHOT_HEADER = () => "使用快照";
+export const DISCARD_SNAPSHOT_HEADER = () => "丢弃快照";
 export const SAVE_SNAPSHOT = () =>
-  "Save a snapshot of your current layout for 5 days";
+  "保存当前布局快照，有效期 5 天";
 export const SAVE_SNAPSHOT_TEXT = () =>
-  "We save a snapshot of your current layout so you can go back if auto-layout doesn't work for you in this beta.";
-export const CREATE_SNAPSHOT = () => "Creating a snapshot";
-export const CONVERTING_APP = () => "Converting your app";
-export const RESTORING_SNAPSHOT = () => "Removing changes made";
-export const REFRESH_THE_APP = () => "Refresh the app";
-export const CONVERT_ANYWAYS = () => "Convert anyways";
-export const CONVERSION_SUCCESS_HEADER = () => "All done";
+  "我们将保存当前布局快照，以便在自动布局不符合预期时回退（当前为测试版）。";
+export const CREATE_SNAPSHOT = () => "正在创建快照";
+export const CONVERTING_APP = () => "正在转换您的应用";
+export const RESTORING_SNAPSHOT = () => "正在撤销更改";
+export const REFRESH_THE_APP = () => "刷新应用";
+export const CONVERT_ANYWAYS = () => "仍要转换";
+export const CONVERSION_SUCCESS_HEADER = () => "转换完成";
 export const DISCARD_SNAPSHOT_TEXT = () =>
-  "You are about to discard this snapshot:";
+  "您即将丢弃以下快照：";
 export const CONVERSION_SUCCESS_TEXT = () =>
-  "Check all your pages and start using your new layout";
+  "请检查所有页面，开始使用新布局";
 export const CONVERSION_WARNING_HEADER = () =>
-  "All done, some adjustments needed";
+  "转换完成，但需手动调整";
 export const CONVERSION_WARNING_TEXT = () =>
-  "You might need to manually position some of the widgets your layout contains";
-export const CONVERSION_ERROR_HEADER = () => "Conversion failed";
+  "您可能需要手动调整部分组件的位置";
+export const CONVERSION_ERROR_HEADER = () => "转换失败";
 export const CONVERSION_ERROR = () =>
-  "Appsmith ran into a critical error while trying to convert to auto-layout";
-export const SEND_REPORT = () => "Send us a report";
-export const CONVERSION_ERROR_TEXT = () => "No changes were made to your app";
-export const DROPDOWN_LABEL_TEXT = () => "Target canvas size";
-export const CONVERSION_WARNING = () => "Conversion will change your layout";
+  "Appsmith 在尝试转换为自动布局时遇到严重错误";
+export const SEND_REPORT = () => "发送错误报告";
+export const CONVERSION_ERROR_TEXT = () => "您的应用未作任何更改";
+export const DROPDOWN_LABEL_TEXT = () => "目标画布尺寸";
+export const CONVERSION_WARNING = () => "转换将改变您的布局";
 export const SNAPSHOT_LABEL = () =>
-  "To revert back to the original state use this snapshot";
+  "如需恢复原始状态，请使用此快照";
 export const USE_SNAPSHOT_TEXT = () =>
-  "Your app will look and work exactly like it used to before the conversion. Widgets, datasources, queries, JS Objects added and any changes you made after conversion will not be present.";
+  "您的应用将完全恢复至转换前的状态。转换后添加的组件、数据源、查询、JS 对象及所有更改将不会保留。";
 export const SNAPSHOT_WARNING_MESSAGE = () =>
-  "Any changes you made after conversion will not be present.";
-export const CONVERT_TO_FIXED_TITLE = () => "Convert to fixed layout";
-export const CONVERT_TO_FIXED_BUTTON = () => "Convert to fixed layout (Beta)";
-export const CONVERT_TO_AUTO_TITLE = () => "Convert to auto-layout";
-export const CONVERT_TO_AUTO_BUTTON = () => "Convert to auto-layout (Beta)";
+  "转换后所做的任何更改将不会保留。";
+export const CONVERT_TO_FIXED_TITLE = () => "转换为固定布局";
+export const CONVERT_TO_FIXED_BUTTON = () => "转换为固定布局（测试版）";
+export const CONVERT_TO_AUTO_TITLE = () => "转换为自动布局";
+export const CONVERT_TO_AUTO_BUTTON = () => "转换为自动布局（测试版）";
 export const SNAPSHOT_BANNER_MESSAGE = () =>
-  "Confirm this layout is per expectations before you discard the snapshot. Use the snapshot to go back.";
-export const USE_SNAPSHOT_CTA = () => "Use snapshot";
-export const DISCARD_SNAPSHOT_CTA = () => "Discard snapshot";
-export const MORE_DETAILS = () => "More details";
+  "确认布局符合预期后再丢弃快照。可随时使用快照回退。";
+export const USE_SNAPSHOT_CTA = () => "使用快照";
+export const DISCARD_SNAPSHOT_CTA = () => "丢弃快照";
+export const MORE_DETAILS = () => "更多详情";
 export const CONVERSION_ERROR_MESSAGE_HEADER = () =>
-  "To resolve this error please:";
+  "请按以下步骤解决此错误：";
 export const CONVERSION_ERROR_MESSAGE_TEXT_ONE = () =>
-  "Check your internet connection.";
+  "检查您的网络连接。";
 export const CONVERSION_ERROR_MESSAGE_TEXT_TWO = () =>
-  "Send us a report. Sending a report will only inform us that the failure happened and will give us your email address to reach out to.";
+  "发送错误报告。报告仅告知我们失败发生，并附上您的邮箱以便联系。";
 export const SNAPSHOT_TIME_FROM_MESSAGE = (
   timeSince: string,
   readableDate: string,
-) => `Snapshot from ${timeSince} ago (${readableDate})`;
+) => `快照创建于 ${timeSince} 前（${readableDate}）`;
 export const SNAPSHOT_TIME_TILL_EXPIRATION_MESSAGE = (
   timeTillExpiration: string,
-) => `Snapshot of your previous layout expires in ${timeTillExpiration}`;
-export const DISCARD = () => "Discard";
-// Alert options and labels for showMessage types
+) => `当前布局快照将在 ${timeTillExpiration} 后过期`;
+export const DISCARD = () => "丢弃";
+
+// showMessage 类型的提示样式选项
 export const ALERT_STYLE_OPTIONS = [
-  { label: "Info", value: "'info'", id: "info" },
+  { label: "信息", value: "'info'", id: "info" },
   {
-    label: "Success",
-    value: "'success'",
+    label: "成功", value: "'success'",
     id: "success",
   },
-  { label: "Error", value: "'error'", id: "error" },
-  { label: "Warning", value: "'warning'", id: "warning" },
+  { label: "错误", value: "'error'", id: "error" },
+  { label: "警告", value: "'warning'", id: "warning" },
 ];
 
 export const customJSLibraryMessages = {
-  ADD_JS_LIBRARY: () => "Add JS libraries",
-  REC_LIBRARY: () => "Recommended libraries",
+  ADD_JS_LIBRARY: () => "添加 JS 库",
+  REC_LIBRARY: () => "推荐库",
   INSTALLATION_SUCCESSFUL: (accessor: string) =>
-    `Installation Successful. You can access the library via ${accessor}`,
-  INSTALLATION_FAILED: () => "Installation failed",
+    `安装成功。你可以通过 ${accessor} 访问该库`,
+  INSTALLATION_FAILED: () => "安装失败",
   INSTALLED_ALREADY: (accessor: string) =>
-    `This library is already installed. You could access it via ${accessor}.`,
+    `该库已安装。你可以通过 ${accessor} 访问它。`,
   UNINSTALL_FAILED: (name: string) =>
-    `Couldn't uninstall ${name}. Please try again after sometime.`,
+    `无法卸载 ${name}。请稍后再试。`,
   UNINSTALL_SUCCESS: (accessor: string) =>
-    `${accessor} is uninstalled successfully.`,
-  LEARN_MORE_DESC: () => "Learn more about Custom JS libraries",
-  UNSUPPORTED_LIB: () => `Library is unsupported`,
+    `${accessor} 已成功卸载。`,
+  LEARN_MORE_DESC: () => "了解更多关于自定义 JS 库的信息",
+  UNSUPPORTED_LIB: () => `不支持的库`,
   UNSUPPORTED_LIB_DESC: () =>
-    `Unfortunately, this library cannot be supported due to platform limitations. Please try installing a different library.`,
-  LEARN_MORE: () => `Learn more`,
-  REPORT_ISSUE: () => `Report issue`,
+    `很抱歉，由于平台限制，此库无法被支持。请尝试安装其他库。`,
+  LEARN_MORE: () => `了解更多`,
+  REPORT_ISSUE: () => `报告问题`,
   AUTOCOMPLETE_FAILED: (name: string) =>
-    `Code completion for ${name} will not work.`,
-  CLIENT_LOAD_FAILED: (url: string) => `Failed to load the script at ${url}.`,
-  LIB_OVERRIDE_ERROR: (
-    name: string,
-  ) => `The library ${name} is already installed.
-  If you are trying to install a different version, uninstall the library first.`,
+    `无法为 ${name} 提供代码自动补全功能。`,
+  CLIENT_LOAD_FAILED: (url: string) => `加载脚本失败：${url}`,
+  LIB_OVERRIDE_ERROR: (name: string) =>
+    `库 ${name} 已安装。
+    如果你想安装不同版本，请先卸载当前库。`,
   DEFS_FAILED_ERROR: (name: string) =>
-    `Failed to generate autocomplete definitions for ${name}.`,
+    `为 ${name} 生成自动补全定义失败。`,
   IMPORT_URL_ERROR: (url: string) =>
-    `The script at ${url} cannot be installed.`,
+    `无法安装位于 ${url} 的脚本。`,
   NAME_COLLISION_ERROR: (accessors: string) =>
-    `Name collision detected: ${accessors}`,
+    `检测到名称冲突：${accessors}`,
 };
 
-// Business Plan upgrade page
+// 商业版升级页面
 export const MOVE_TO_BUSINESS_EDITION = (trailingChar: string) =>
-  `Move to Business plan${trailingChar ? trailingChar : ""}`;
+  `升级到商业版${trailingChar ? trailingChar : ""}`;
 
-//Datasource environment
+// 数据源环境
 export const START_SWITCH_ENVIRONMENT = (environment: string) =>
-  `Switching your environment to ${environment.toLowerCase()}, and running all associated pageload actions`;
+  `正在切换环境至 ${environment.toLowerCase()}，并运行所有关联的页面加载操作`;
 export const SWITCH_ENVIRONMENT_SUCCESS = (environment: string) =>
-  `Environment switched to ${environment.toLowerCase()} successfully`;
-export const SWITCH_ENV_DISABLED_TOOLTIP_TEXT = (): string =>
-  "To access environments for datasources, try out our ";
+  `已成功切换至 ${environment.toLowerCase()} 环境`;
+export const SWITCH_ENV_DISABLED_TOOLTIP_TEXT: () => string =
+  () => "要使用数据源的多环境功能，请尝试我们的 ";
 
 export const TEST_DATASOURCE_SUCCESS = (
   datasourceName: string,
   environmentName: string,
 ) => {
   return environmentName
-    ? `Test was successful, ${datasourceName} ${environmentName.toLowerCase()} environment is correctly configured.`
-    : `Test was successful, ${datasourceName} is correctly configured.`;
+    ? `测试成功，${datasourceName} 的 ${environmentName.toLowerCase()} 环境配置正确。`
+    : `测试成功，${datasourceName} 配置正确。`;
 };
 
 export const TEST_DATASOURCE_ERROR = () =>
-  "Test failed, couldn't establish a connection";
+  "测试失败，无法建立连接";
 
-// Camera widget
-export const DEFAULT_CAMERA_LABEL = () => "Default mobile camera";
+// 相机组件
+export const DEFAULT_CAMERA_LABEL = () => "默认手机摄像头";
 export const DEFAULT_CAMERA_LABEL_DESCRIPTION = () =>
-  "Default choice for mobile users. Not applicable for other devices";
-export const FRONT_CAMERA_LABEL = () => "Front (Selfie)";
-export const BACK_CAMERA_LABEL = () => "Back (Rear)";
+  "移动端用户的默认选项。其他设备不可用";
+export const FRONT_CAMERA_LABEL = () => "前置（自拍）";
+export const BACK_CAMERA_LABEL = () => "后置（主摄）";
 
-// Color picker
-export const FULL_COLOR_PICKER_LABEL = () => "Full color picker";
+// 颜色选择器
+export const FULL_COLOR_PICKER_LABEL = () => "完整颜色选择器";
 
-// Column selector modal
-export const EDIT_FIELDS = () => "Edit fields";
-export const FIELDS_CONFIGURATION = () => "Fields Configuration";
-export const SAVE_CHANGES = () => "Save changes";
-export const COLUMN_TYPE = () => "Column type";
-export const COLUMN_NAME = () => "Column name";
+// 列选择弹窗
+export const EDIT_FIELDS = () => "编辑字段";
+export const FIELDS_CONFIGURATION = () => "字段配置";
+export const SAVE_CHANGES = () => "保存更改";
+export const COLUMN_TYPE = () => "列类型";
+export const COLUMN_NAME = () => "列名";
 export const EDIT_FIELDS_DISABLED_TOOLTIP_TEXT = () =>
-  "Select a table to edit fields";
+  "请选择一个表格以编辑字段";
 
 export const SAVE_CHANGES_DISABLED_TOOLTIP_TEXT = () =>
-  "You have to select at least 1 field to save";
+  "至少需要选择 1 个字段才能保存";
 
 export const NO_CONNECTABLE_WIDGET_FOUND = () =>
-  "Add a table or list widget with data to get the values from";
+  "请添加一个包含数据的表格或列表组件以获取值";
 
-export const CONNECT_BUTTON_TEXT = () => "Connect data";
+export const CONNECT_BUTTON_TEXT = () => "连接数据";
 
-export const NO_FIELDS_ADDED = () => "No fields added";
+export const NO_FIELDS_ADDED = () => "未添加任何字段";
 
-// One click binding control
+// 一键绑定控件
 export const DATASOURCE_DROPDOWN_OPTIONS = {
-  CONNECT_TO_QUERY: () => "Connect to query",
-  CONNECT_TO: () => "Connect to",
-  CHOOSE_DATASOURCE_TO_CONNECT: () => "Choose datasource to connect",
-  CREATE_OR_EDIT_RECORDS: () => "Create or Edit records",
-  WRITE_JSON_SCHEMA: () => "Write JSON schema",
-  SELECT_A_DATASOURCE: () => "Select a datasource",
-  CONNECT_DATA: () => "Connect data",
-  OTHER_ACTIONS: () => "Other actions",
+  CONNECT_TO_QUERY: () => "连接到查询",
+  CONNECT_TO: () => "连接到",
+  CHOOSE_DATASOURCE_TO_CONNECT: () => "选择要连接的数据源",
+  CREATE_OR_EDIT_RECORDS: () => "创建或编辑记录",
+  WRITE_JSON_SCHEMA: () => "编写 JSON 模式",
+  SELECT_A_DATASOURCE: () => "选择一个数据源",
+  CONNECT_DATA: () => "连接数据",
+  OTHER_ACTIONS: () => "其他操作",
 };
 
 export const COMMUNITY_TEMPLATES = {
-  tabTitle: () => "Showcase",
-  cancel: () => "Cancel",
+  tabTitle: () => "展示区",
+  cancel: () => "取消",
   publishSuccessPage: {
-    title: () => "Live on Appsmith community",
+    title: () => "已在 Appsmith 社区上线",
     description: () =>
-      "This application is live on community as a template for users to fork and remix.",
-    viewTemplateButton: () => "View template",
+      "此应用已在社区作为模板发布，供其他用户复制和再创作。",
+    viewTemplateButton: () => "查看模板",
   },
   publishFormPage: {
-    title: () => "Publish to community",
+    title: () => "发布到社区",
     footer: {
-      publishButton: () => "Publish to community",
+      publishButton: () => "发布到社区",
       tnCText: () =>
-        "I understand publishing this app will allow users outside my workspace to fork it to their workspace.",
+        "我理解发布此应用将允许我工作区外的用户将其复制到他们自己的工作区。",
     },
     preview: {
-      thumbnail: () => "Thumbnail will be generated automatically",
+      thumbnail: () => "缩略图将自动生成",
     },
     templateForm: {
-      titleInputLabel: () => "Title",
-      titleInputPlaceholder: () => "Title of the template",
-      titleRequiredError: () => `Please provide title`,
+      titleInputLabel: () => "标题",
+      titleInputPlaceholder: () => "模板标题",
+      titleRequiredError: () => `请输入标题`,
 
-      excerptInputLabel: () => "Headline",
-      excerptInputPlaceholder: () => "One line excerpt",
+      excerptInputLabel: () => "摘要",
+      excerptInputPlaceholder: () => "一行简短描述",
 
-      descriptionInputLabel: () => "Description",
-      descriptionInputPlaceholder: () => "Description of the template",
+      descriptionInputLabel: () => "描述",
+      descriptionInputPlaceholder: () => "模板说明",
 
-      useCasesInputLabel: () => "Use-cases",
-      useCasesInputPlaceholder: () => "Select use cases",
+      useCasesInputLabel: () => "应用场景",
+      useCasesInputPlaceholder: () => "选择应用场景",
     },
     authorDetails: {
-      title: () => "Author details",
-      displayNameLabel: () => "Display name",
-      displayNamePlaceholder: () => "Display name",
-      nameRequiredError: () => `Please provide name`,
+      title: () => "作者信息",
+      displayNameLabel: () => "显示名称",
+      displayNamePlaceholder: () => "显示名称",
+      nameRequiredError: () => `请输入名称`,
 
-      emailLabel: () => "Email",
-      emailPlaceholder: () => "Email",
+      emailLabel: () => "邮箱",
+      emailPlaceholder: () => "邮箱",
     },
     applicationSettings: {
-      title: () => "Application settings",
-      publicSetting: () => "Make application public",
-      forkableSetting: () => "Make application forkable",
+      title: () => "应用设置",
+      publicSetting: () => "设为公开应用",
+      forkableSetting: () => "允许他人复制",
     },
     publishedInfo: {
-      title: () => "What is published?",
+      title: () => "哪些内容会被发布？",
       correct: [
-        () => "Widgets & their properties",
-        () => "Queries & JS Objects",
-        () => "Datasource types",
+        () => "组件及其属性",
+        () => "查询与 JS 对象",
+        () => "数据源类型",
       ],
       incorrect: [
-        () => "Datasource credentials",
-        () => "API authentication details",
-        () => "Environment variables",
-        () => "Git credentials",
+        () => "数据源凭证",
+        () => "API 认证信息",
+        () => "环境变量",
+        () => "Git 凭据",
       ],
     },
-    publishedFailedError: () => "Unable to publish",
+    publishedFailedError: () => "无法发布",
   },
   modals: {
     unpublishedInfo: {
-      title: () => "Publish to Appsmith community",
+      title: () => "发布到 Appsmith 社区",
       description: () =>
-        "Publish this app to Appsmith community for the public to view, fork, and remix.",
-      publishBtn: () => "Start publishing",
+        "将此应用发布到 Appsmith 社区，供公众查看、复制和再创作。",
+      publishBtn: () => "开始发布",
     },
     publishedInfo: {
-      title: () => "Live on Appsmith community!",
+      title: () => "已在 Appsmith 社区上线！",
       description: () =>
-        "This application is live on community as a template for users to fork and remix.",
-      viewTemplate: () => "View template",
+        "此应用已在社区作为模板发布，供其他用户复制和再创作。",
+      viewTemplate: () => "查看模板",
     },
   },
 };
 
-// Interim data state info
-export const EMPTY_TABLE_TITLE_TEXT = () => "Empty table";
-export const EMPTY_SCHEMA_TITLE_TEXT = () => "Empty schema";
+// 临时数据状态提示
+export const EMPTY_TABLE_TITLE_TEXT = () => "空表格";
+export const EMPTY_SCHEMA_TITLE_TEXT = () => "空结构";
 export const EMPTY_TABLE_MESSAGE_TEXT = () =>
-  "There are no data records to show";
+  "没有可显示的数据记录";
 export const EMPTY_SCHEMA_MESSAGE_TEXT = () =>
-  "There are no schema records to show";
-export const NO_COLUMNS_MESSAGE_TEXT = () => "There are no columns to show";
-export const LOADING_RECORDS_TITLE_TEXT = () => "Loading columns";
-export const LOADING_SCHEMA_TITLE_TEXT = () => "Loading schema";
-export const LOADING_RECORDS_MESSAGE_TEXT = () => "This may take a few seconds";
-export const FAILED_RECORDS_TITLE_TEXT = () => "Failed to load datasource";
+  "没有可显示的结构记录";
+export const NO_COLUMNS_MESSAGE_TEXT = () => "没有可显示的列";
+export const LOADING_RECORDS_TITLE_TEXT = () => "正在加载列";
+export const LOADING_SCHEMA_TITLE_TEXT = () => "正在加载结构";
+export const LOADING_RECORDS_MESSAGE_TEXT = () => "可能需要几秒钟";
+export const FAILED_RECORDS_TITLE_TEXT = () => "加载数据源失败";
 export const FAILED_RECORDS_MESSAGE_TEXT = () =>
-  "Please check the datasource configuration and retry.";
-export const DATASOURCE_SWITCHER_MENU_GROUP_NAME = () => "Select a datasource";
+  "请检查数据源配置后重试。";
+export const DATASOURCE_SWITCHER_MENU_GROUP_NAME = () => "选择一个数据源";
 export const CANT_SHOW_SCHEMA = () =>
-  "We can’t show the schema for this datasource";
-export const COLUMNS_TITLE = () => "Columns";
+  "我们无法为此数据源显示结构";
+export const COLUMNS_TITLE = () => "列";
 export const COLUMNS_SEARCH_PLACEHOLDER = (tableName: string) =>
-  `Search columns in ${tableName}`;
+  `在 ${tableName} 中搜索列`;
 export const NO_ACCESS_TITLE_TEXT = () =>
-  "You do not have access to this datasource";
+  "你没有访问此数据源的权限";
 export const NO_ACCESS_MESSAGE_TEXT = () =>
-  "Please contact your workspace administrator to gain access";
+  "请联系你的工作区管理员以获取访问权限";
 
-export const DATA_PANE_TITLE = () => "Datasources in your workspace";
+export const DATA_PANE_TITLE = () => "你工作区中的数据源";
 export const DATASOURCE_LIST_BLANK_DESCRIPTION = () =>
-  "Connect a datasource to write your first query";
-export const DATASOURCE_BLANK_STATE_MESSAGE = () => "No datasources to display";
-export const DATASOURCE_BLANK_STATE_CTA = () => "Bring your data";
+  "连接一个数据源以编写你的第一个查询";
+export const DATASOURCE_BLANK_STATE_MESSAGE = () => "暂无数据源";
+export const DATASOURCE_BLANK_STATE_CTA = () => "接入你的数据";
 
-// Create New Apps Intermediary step
-export const CREATE_NEW_APPS_STEP_TITLE = () => "How would you like to start?";
+// 创建新应用中间步骤
+export const CREATE_NEW_APPS_STEP_TITLE = () => "你想如何开始？";
 export const CREATE_NEW_APPS_STEP_SUBTITLE = () =>
-  "Choose an option that fits your approach, and let's shape your app together.";
-export const START_FROM_TEMPLATE_TITLE = () => "Start with template";
+  "选择适合你的方式，让我们一起打造你的应用。";
+export const START_FROM_TEMPLATE_TITLE = () => "从模板开始";
 export const START_FROM_TEMPLATE_SUBTITLE = () =>
-  "Begin with an app for a specific scenario. We'll guide you through tailoring your app.";
-export const START_FROM_SCRATCH_TITLE = () => "Start from scratch";
+  "从特定场景的应用模板起步。我们将引导你定制应用。";
+export const START_FROM_SCRATCH_TITLE = () => "从零开始";
 export const START_FROM_SCRATCH_SUBTITLE = () =>
-  "Create an app from the ground up. Design every detail of your app on a blank canvas.";
-export const START_WITH_DATA_TITLE = () => "Start with data";
+  "从空白画布开始构建应用。自由设计每一个细节。";
+export const START_WITH_DATA_TITLE = () => "从数据开始";
 export const START_WITH_DATA_SUBTITLE = () =>
-  "Get started with connecting your data, and easily craft a functional application.";
-export const START_WITH_TEMPLATE_CONNECT_HEADING = () => "Select a template";
+  "先连接你的数据，轻松构建功能型应用。";
+export const START_WITH_TEMPLATE_CONNECT_HEADING = () => "选择一个模板";
 export const START_WITH_TEMPLATE_CONNECT_SUBHEADING = () =>
-  "Choose an option below to embark on your app-building adventure!";
+  "从下方选择一个选项，开启你的应用构建之旅！";
 
 export const EDITOR_PANE_TEXTS = {
-  queries_tab: () => "Queries",
+  queries_tab: () => "查询",
   js_tab: () => "JS",
   ui_tab: () => "UI",
-  query_blank_state: () => "No queries to display",
-  js_blank_state: () => "No JS objects to display",
+  query_blank_state: () => "暂无查询",
+  js_blank_state: () => "暂无 JS 对象",
   query_blank_state_description: () =>
-    "Write your first query or API to access data",
+    "编写你的第一个查询或 API 以访问数据",
   js_blank_state_description: () =>
-    "Use JS to transform your data or write business logic",
+    "使用 JS 转换数据或编写业务逻辑",
   widget_blank_state_description: () =>
-    "Drag & drop UI elements to create your app",
-  query_add_button: () => "New query / API",
-  js_add_button: () => "New JS object",
-  js_blank_object_item: () => "Blank JS object",
-  widget_add_button: () => "New UI element",
-  query_create_tab_title: () => "Create new query from",
-  widgets_create_tab_title: () => "Drag & drop UI elements",
-  js_create_tab_title: () => "Create JS object from",
+    "拖放 UI 元素来创建你的应用",
+  query_add_button: () => "新建查询 / API",
+  js_add_button: () => "新建 JS 对象",
+  js_blank_object_item: () => "空白 JS 对象",
+  widget_add_button: () => "新增 UI 元素",
+  query_create_tab_title: () => "从以下位置创建新查询",
+  widgets_create_tab_title: () => "拖放 UI 元素",
+  js_create_tab_title: () => "从以下位置创建 JS 对象",
   js_create_modules: (isBeta: boolean) =>
-    `JS modules ${isBeta ? "(Beta)" : ""}`,
-  queries_create_from_existing: () => "Datasources",
-  queries_create_new: () => "Quick actions",
+    `JS 模块 ${isBeta ? "（Beta）" : ""}`,
+  queries_create_from_existing: () => "数据源",
+  queries_create_new: () => "快捷操作",
   queries_create_modules: (isBeta: boolean) =>
-    `Query modules ${isBeta ? "(Beta)" : ""}`,
-  loading_building_blocks: () => "Loading building blocks",
-  empty_search_result: (type: string) => `No ${type} match your search`,
+    `查询模块 ${isBeta ? "（Beta）" : ""}`,
+  loading_building_blocks: () => "正在加载构建模块",
+  empty_search_result: (type: string) => `没有匹配的 ${type}`,
   search_objects: {
-    jsObject: () => "JS object",
-    queries: () => "queries",
-    datasources: () => "datasources",
+    jsObject: () => "JS 对象",
+    queries: () => "查询",
+    datasources: () => "数据源",
   },
 };
 
 export const PARTIAL_IMPORT_EXPORT = {
   export: {
-    modalHeading: () => "Export",
-    modalSubHeading: () => "Select entities below to export from the Page",
-    cta: () => "Export selected entities",
+    modalHeading: () => "导出",
+    modalSubHeading: () => "从页面中选择要导出的实体",
+    cta: () => "导出所选实体",
     sections: {
-      jsObjects: () => "JS objects",
-      databases: () => "Databases",
-      queries: () => "Queries",
-      customLibs: () => "Custom libraries",
-      widgets: () => "Widgets",
+      jsObjects: () => "JS 对象",
+      databases: () => "数据库",
+      queries: () => "查询",
+      customLibs: () => "自定义库",
+      widgets: () => "组件",
     },
   },
   import: {
-    modalHeading: () => "Import",
-    modalSubheading: () => "Import partial application from file",
+    modalHeading: () => "导入",
+    modalSubheading: () => "从文件导入部分应用内容",
   },
 };
 
 export const CUSTOM_WIDGET_FEATURE = {
   addEvent: {
-    addCTA: () => "Add",
-    cancelCTA: () => "Cancel",
-    addEventCTA: () => "Add Event",
-    nameLabel: () => "Name",
+    addCTA: () => "添加",
+    cancelCTA: () => "取消",
+    addEventCTA: () => "添加事件",
+    nameLabel: () => "名称",
     errors: {
-      restricted: () => "Event name is restricted",
-      duplicate: () => "Event name already exists",
+      restricted: () => "事件名称受限",
+      duplicate: () => "事件名称已存在",
     },
   },
   editSource: {
-    editSourceCTA: () => "Edit source",
-    goToSourceCTA: () => "Go to source editor",
+    editSourceCTA: () => "编辑源码",
+    goToSourceCTA: () => "前往源码编辑器",
   },
   builder: {
-    header: () => "Custom Widget Builder",
-    close: () => "Close",
+    header: () => "自定义组件构建器",
+    close: () => "关闭",
     connectionLost: () =>
-      "Connection lost because the custom widget was deselected. Please reselect this widget to continue editing.",
+      "因取消选择自定义组件导致连接中断。请重新选中该组件以继续编辑。",
     editor: {
       css: {
-        contextTooltipScss: () => "Supports SCSS syntax.",
-        contextTooltipVariables: () => "You can use following css variables.",
+        contextTooltipScss: () => "支持 SCSS 语法。",
+        contextTooltipVariables: () => "你可以使用以下 CSS 变量。",
         placeholder: () =>
-          "/* you can access string and number properties of your model using `var(--appsmith-model-<property-name>)`*/",
+          "/* 你可以通过 var(--appsmith-model-<属性名>) 访问模型中的字符串和数字属性 */",
       },
       html: {
         placeholder: () =>
-          "<!-- no need to write html, head, body tags, it is handled by the widget -->",
+          "<!-- 无需编写 html、head、body 标签，由组件自动处理 -->",
       },
       js: {
         placeholder: () =>
-          "// no need to write window onLoad, it is handled by the widget",
+          "// 无需编写 window onLoad，由组件自动处理",
       },
     },
   },
   templateKey: {
-    blank: () => "Blank",
-    vanillaJs: () => "Vanilla JS",
+    blank: () => "空白",
+    vanillaJs: () => "原生 JS",
     react: () => "React",
     vue: () => "Vue",
   },
   template: {
     modal: {
-      header: () => "Are you sure?",
+      header: () => "你确定吗？",
       body: () =>
-        "This will replace the current changes in the HTML, CSS and JS files.",
-      successCTA: () => "Replace",
-      cancelCTA: () => "Cancel",
+        "这将替换 HTML、CSS 和 JS 文件中的当前更改。",
+      successCTA: () => "替换",
+      cancelCTA: () => "取消",
     },
-    buttonCTA: () => "Templates",
-    revert: () => "Revert to Original",
+    buttonCTA: () => "模板",
+    revert: () => "恢复原始内容",
   },
   layout: {
-    tab: () => "Tabs",
-    split: () => "Splits",
+    tab: () => "标签页",
+    split: () => "分屏",
   },
   referrences: {
-    title: () => "References",
+    title: () => "引用参考",
     tooltip: {
-      open: () => "Open references",
-      close: () => "Close references",
+      open: () => "打开引用参考",
+      close: () => "关闭引用参考",
     },
     liveModel: {
       helpMessage: [
-        () => "- Use `appsmith.model` to access your model in javascript",
+        () => "- 在 JavaScript 中使用 `appsmith.model` 访问你的模型",
         () =>
-          "- Use `appsmith.updateModel()` to update your model from javascript",
+          "- 使用 `appsmith.updateModel()` 从 JavaScript 更新你的模型",
       ],
-      label: () => "Live Model",
+      label: () => "实时模型",
     },
     events: {
       helpMessage: [
         () =>
-          "- Use `appsmith.triggerEvent(&lt;EVENT_NAME&gt;)` to trigger an event",
+          "- 使用 `appsmith.triggerEvent(<事件名>)` 触发事件",
         () =>
-          "- `appsmith.triggerEvent()` also accepts context data as second arg",
+          "- `appsmith.triggerEvent()` 也接受上下文数据作为第二个参数",
       ],
-      label: () => "Events",
+      label: () => "事件",
       emptyMessage: () =>
-        "You haven’t created any events. Return to the app editor to add events to this custom widget.",
+        "你尚未创建任何事件。请返回应用编辑器为该自定义组件添加事件。",
     },
     help: {
       message: () =>
-        "Learn how custom widgets work, and how to access data from the rest of your app within this widget.",
-      buttonCTA: () => "Documentation",
+        "了解自定义组件的工作原理，以及如何在此组件内访问应用其他部分的数据。",
+      buttonCTA: () => "文档",
     },
   },
   debugger: {
-    title: () => "Console",
-    emptyMessage: () => "Errors and logs will appear here",
+    title: () => "控制台",
+    emptyMessage: () => "错误和日志将显示在此处",
     helpDropdown: {
-      stackoverflow: () => "Search StackOverflow",
+      stackoverflow: () => "搜索 StackOverflow",
     },
     noOnReadyWarning: (url: string) =>
-      `Missing appsmith.onReady() function call. Initiate your component inside 'appsmith.onReady()' for your custom widget to work as expected. For more information - ${url}`,
+      `缺少 appsmith.onReady() 函数调用。请在 'appsmith.onReady()' 内初始化你的组件，以确保自定义组件正常工作。更多信息：${url}`,
   },
   preview: {
-    eventFired: () => "Event fired:",
-    modelUpdated: () => "Model updated",
+    eventFired: () => "事件已触发：",
+    modelUpdated: () => "模型已更新",
   },
 };
 
 export const WIDGET_PANEL_EMPTY_MESSAGE = () =>
-  "We couldn’t find any UI elements called";
+  "找不到名为的 UI 元素";
 
-export const UI_ELEMENT_PANEL_SEARCH_TEXT = () => "Search UI elements";
+export const UI_ELEMENT_PANEL_SEARCH_TEXT = () => "搜索 UI 元素";
 
-export const HTTP_PROTOCOL_INPUT_PLACEHOLDER = () => `Select HTTP Protocol`;
+export const HTTP_PROTOCOL_INPUT_PLACEHOLDER = () => `选择 HTTP 协议`;
 
 export const ADD_PAGE_FROM_TEMPLATE_MODAL = {
-  title: () => "Add page(s) from a template",
-  buildingBlocksTitle: () => "Building Blocks",
+  title: () => "从模板添加页面",
+  buildingBlocksTitle: () => "构建模块",
 };
 
 export const HEADER_TITLES = {
-  DATA: () => "Data",
-  PAGES: () => "Pages",
-  EDITOR: () => "Editor",
-  SETTINGS: () => "Settings",
-  LIBRARIES: () => "Libraries",
+  DATA: () => "数据",
+  PAGES: () => "页面",
+  EDITOR: () => "编辑器",
+  SETTINGS: () => "设置",
+  LIBRARIES: () => "库",
 };
 
-export const PASTE_FAILED = (str: string): string => `Paste failed! ${str}`;
+export const PASTE_FAILED = (str: string): string => `粘贴失败！${str}`;
 
-export const CREATE_A_NEW_ITEM = (item: string) => `Create a new ${item}`;
+export const CREATE_A_NEW_ITEM = (item: string) => `创建新的 ${item}`;
 
 export const MAXIMIZE_BUTTON_TOOLTIP = () =>
-  `Expand code editor to full-screen`;
-export const MINIMIZE_BUTTON_TOOLTIP = () => `Open code editor next to the UI`;
+  `将代码编辑器全屏展开`;
+export const MINIMIZE_BUTTON_TOOLTIP = () => `在 UI 旁边打开代码编辑器`;
 export const SPLITPANE_ANNOUNCEMENT = {
-  TITLE: () => "Code and UI, side-by-side",
+  TITLE: () => "代码与 UI 并排显示",
   DESCRIPTION: () =>
-    "Write queries and JS functions while you refer to the UI on the side! This is a beta version that we will continue to improve with your feedback.",
+    "一边参考旁边的 UI，一边编写查询和 JS 函数！这是测试版功能，我们将根据你的反馈持续优化。",
 };
 
 export const CANVAS_VIEW_MODE_TOOLTIP = (shortcutKey: string) =>
-  `💡 ${shortcutKey} click a widget to navigate to UI mode.`;
+  `💡 按住 ${shortcutKey} 并点击组件即可切换到 UI 模式。`;
 
 export const EMPTY_CANVAS_HINTS = {
-  DRAG_DROP_WIDGET_HINT: () => "Drag and drop a widget here",
+  DRAG_DROP_WIDGET_HINT: () => "在此处拖放一个组件",
   DRAG_DROP_BUILDING_BLOCK_HINT: {
-    TITLE: () => "Drag & drop a building block",
-    DESCRIPTION: () => "Make a working app in seconds using functional blocks",
+    TITLE: () => "拖放一个构建模块",
+    DESCRIPTION: () => "使用功能模块，几秒钟内打造可运行的应用",
   },
 };
 
-export const BETA_TAG = () => `Beta`;
+export const BETA_TAG = () => `测试版`;
 
-export const BUTTON_WIDGET_DEFAULT_LABEL = () => "Do something";
+export const BUTTON_WIDGET_DEFAULT_LABEL = () => "执行操作";
 
-export const PAGE_ENTITY_NAME = "Page";
+export const PAGE_ENTITY_NAME = "页面";
 
 export const EMPTY_DATASOURCE_TOOLTIP_SIDEBUTTON = () =>
-  "Create a datasource to power your app with data.";
+  "创建一个数据源，为你的应用提供数据支持。";
 
-export const FIELD_REQUIRED_MESSAGE = () => `This field is required`;
+export const FIELD_REQUIRED_MESSAGE = () => `此字段为必填项`;
 
 export const PREPARED_STATEMENT_WARNING = {
   MESSAGE: () =>
-    "Prepared statements are currently enabled, which may be causing the query error. Turn them off and try running the query again",
-  LINK: () => "Open settings",
+    "当前已启用预处理语句，这可能导致查询出错。请关闭后重试查询。",
+  LINK: () => "打开设置",
 };
 
 export const JS_EDITOR_SETTINGS = {
-  TITLE: () => "Settings",
-  ON_LOAD_TITLE: () => "Choose functions run behavior",
+  TITLE: () => "设置",
+  ON_LOAD_TITLE: () => "选择函数运行行为",
 };
 
 export const CUSTOM_WIDGET_BUILDER_TAB_TITLE = {
   AI: () => "AI",
   HTML: () => "HTML",
-  STYLE: () => "Style",
-  JS: () => "Javascript",
+  STYLE: () => "样式",
+  JS: () => "JavaScript",
 };
 
 export const REQUEST_NEW_INTEGRATIONS = {
-  UNABLE_TO_FIND: () => "Can’t find what you are looking for?",
-  REQUEST_NEW_BUTTON: () => "Request a new integration",
-  REQUEST_BUTTON: () => "Request integration",
-  CANCEL_BUTTON: () => "Cancel",
-  REQUEST_MODAL_HEADING: () => "Request new integration",
+  UNABLE_TO_FIND: () => "找不到你需要的集成？",
+  REQUEST_NEW_BUTTON: () => "申请新集成",
+  REQUEST_BUTTON: () => "申请集成",
+  CANCEL_BUTTON: () => "取消",
+  REQUEST_MODAL_HEADING: () => "申请新集成",
   REQUEST_MODAL_INTEGRATION: {
-    LABEL: () => "Integration name",
-    PLACEHOLDER: () => "E.g. Zendesk, JIRA, Slack, others",
+    LABEL: () => "集成名称",
+    PLACEHOLDER: () => "例如：Zendesk、JIRA、Slack 等",
     NAME: "integration",
-    ERROR: () => "Please enter integration name",
+    ERROR: () => "请输入集成名称",
   },
   REQUEST_MODAL_USECASE: {
-    LABEL: () => "How would this integration help you?",
+    LABEL: () => "该集成将如何帮助你？",
     PLACEHOLDER: () =>
-      "For example, organizing client data or automating reports.",
+      "例如：整理客户数据或自动化生成报告。",
     NAME: "useCase",
   },
   REQUEST_MODAL_EMAIL: {
-    LABEL: () => "Email",
+    LABEL: () => "邮箱",
     DESCRIPTION: () =>
-      "We’ll use this email solely to follow up on your request.",
+      "我们将仅用此邮箱跟进你的请求。",
     NAME: "email",
-    ERROR: () => "Please enter email",
+    ERROR: () => "请输入邮箱",
   },
-  SUCCESS_TOAST_MESSAGE: () => "Thank you! We are looking into your request.",
+  SUCCESS_TOAST_MESSAGE: () => "感谢提交！我们正在评估你的请求。",
 };
 
 export const PREMIUM_DATASOURCES = {
   RELEVANT_EMAIL_DESCRIPTION: (integrationName: string) =>
-    `Ready to connect with ${integrationName}? This feature is part of our premium plans. Schedule a call with our team to explore the right plan for your needs. We’re excited to help you get started!`,
+    `准备连接 ${integrationName} 了吗？此功能属于我们的高级套餐。预约一次通话，我们的团队将为你推荐最适合的方案。期待助你顺利起步！`,
   NON_RELEVANT_EMAIL_DESCRIPTION: (integrationName: string) =>
-    `Ready to connect with ${integrationName}? This feature is part of our premium plans. We'll help you find a plan that fits your needs. Simply share your email, and we'll be in touch soon.`,
-  LEARN_MORE: () => "Learn more about Premium",
-  SCHEDULE_CALL: () => "Schedule a call",
-  SUBMIT: () => "Submit",
+    `准备连接 ${integrationName} 了吗？此功能属于我们的高级套餐。只需留下邮箱，我们将尽快联系你，帮你找到合适的方案。`,
+  LEARN_MORE: () => "了解更多高级功能",
+  SCHEDULE_CALL: () => "预约通话",
+  SUBMIT: () => "提交",
   SUCCESS_TOAST_MESSAGE: () =>
-    "Thank you! The Appsmith Team will contact you shortly.",
+    "感谢提交！Appsmith 团队将很快与你联系。",
   FORM_EMAIL: {
-    LABEL: () => "Email",
+    LABEL: () => "邮箱",
     DESCRIPTION: () =>
-      "We’ll use this email solely to follow up on your request.",
+      "我们将仅用此邮箱跟进你的请求。",
     NAME: "email",
-    ERROR: () => "Please enter email",
+    ERROR: () => "请输入邮箱",
   },
-  PREMIUM_TAG: () => "Premium",
-  SOON_TAG: () => "Soon",
-  COMING_SOON_SUFFIX: () => "is coming soon",
+  PREMIUM_TAG: () => "高级",
+  SOON_TAG: () => "即将推出",
+  COMING_SOON_SUFFIX: () => "即将推出",
   COMING_SOON_DESCRIPTION: () =>
-    "This integration is currently in development. Submit your email below to be notified as soon as it’s available.",
-  NOTIFY_ME: () => "Notify me",
+    "此集成功能正在开发中。在下方提交你的邮箱，上线后我们将第一时间通知你。",
+  NOTIFY_ME: () => "通知我",
 };
 
 export const DATASOURCE_SECURE_TEXT = () =>
-  `When connecting datasources, your passwords are AES-256 encrypted and we never store any of your data.`;
+  `连接数据源时，你的密码会通过 AES-256 加密，且我们绝不会存储你的任何数据。`;
 
-export const TABLE_LOADING_RECORDS = () => "loading records";
+export const TABLE_LOADING_RECORDS = () => "正在加载记录";
 
-export const TABLE_LOAD_MORE = () => "Load More";
+export const TABLE_LOAD_MORE = () => "加载更多";
 
-export const UPCOMING_SAAS_INTEGRATIONS = () => "Upcoming SaaS Integrations";
+export const UPCOMING_SAAS_INTEGRATIONS = () => "即将推出的 SaaS 集成";
 
 export const NO_SEARCH_COMMAND_FOUND_EXTERNAL_SAAS = () =>
-  "No actions match your search";
+  "没有匹配你搜索的操作";
 
-export const ADD_CUSTOM_ACTION = () => "Add custom action";
+export const ADD_CUSTOM_ACTION = () => "添加自定义操作";
 
-export const ADD_CUSTOM_GRAPHQL_ACTION = () => "Add custom GraphQL action";
+export const ADD_CUSTOM_GRAPHQL_ACTION = () => "添加自定义 GraphQL 操作";
 
-export const CONFIG_PROPERTY_COMMAND = () => "command";
+export const CONFIG_PROPERTY_COMMAND = () => "命令";
 
-export const CUSTOM_ACTION_LABEL = () => "Custom Action";
+export const CUSTOM_ACTION_LABEL = () => "自定义操作";
 
-export const CUSTOM_GRAPHQL_ACTION_LABEL = () => "Custom GraphQL Action";
+export const CUSTOM_GRAPHQL_ACTION_LABEL = () => "自定义 GraphQL 操作";
 
 export const AUTH_LOGIN_TOO_MANY_ATTEMPTS = () =>
-  "Too many login attempts. Please try again after some time.";
+  "登录尝试次数过多，请稍后再试。";
 export const AUTH_ACCOUNT_SUSPENDED_FOR_RATE_LIMIT = () =>
-  "Your account is suspended for 24 hours. Please reset your password to continue";
+  "你的账户已被暂停 24 小时。请重置密码以继续使用。";
 export const AUTH_INVALID_CREDENTIALS = () =>
-  "Invalid credentials provided. Did you input the credentials correctly?";
-export const AUTH_UNAUTHORIZED = () => "Unauthorized access";
+  "提供的凭据无效。请确认输入是否正确？";
+export const AUTH_UNAUTHORIZED = () => "未授权访问";
 export const AUTH_NOT_LOGGED_IN = () =>
-  "You are not logged in. Please sign in with the registered email ID or sign up";
+  "你尚未登录。请使用注册邮箱登录，或注册新账号。";
 export const AUTH_RESET_PASSWORD_REQUEST_INVALID = () =>
-  'Cannot find an outstanding reset password request for this email. Please initiate a request via "forgot password" button to reset your password';
+  '未找到该邮箱的密码重置请求。请通过“忘记密码”按钮发起新请求以重置密码。';
 export const AUTH_LOGIN_METHOD_NOT_SUPPORTED = () =>
-  "Login with this method is not supported.";
+  "不支持通过此方式登录。";
 export const AUTH_ACCOUNT_LOCKED = () =>
-  "Account temporarily locked due to multiple failed attempts. Please try again later.";
+  "因多次登录失败，账户已被临时锁定。请稍后再试。";
 export const AUTH_SESSION_INVALID = () =>
-  "User session is invalid. Please log out and log in again.";
+  "用户会话无效。请退出并重新登录。";
 
-// Signup & Email verification
+// 注册与邮箱验证
 export const EMAIL_VERIFICATION_NOT_ENABLED = () =>
-  "Email Verification not enabled";
+  "未启用邮箱验证";
 export const GOOGLE_RECAPTCHA_FAILED = () =>
-  "Google reCAPTCHA verification failed";
+  "Google reCAPTCHA 验证失败";
 export const PASSWORD_INSUFFICIENT_STRENGTH = () =>
-  "Insufficient password strength";
+  "密码强度不足";
 
 export const PLUGIN_NOT_INSTALLED = () =>
-  "Upgrade your plan to unlock access to these integrations.";
+  "升级你的套餐以解锁这些集成功能。";
 
-// Multi-org login footer constants
+// 多组织登录页脚文案
 export const MULTI_ORG_FOOTER_NOT_RIGHT_ORG_LEFT_TEXT = () =>
-  "Not the right organization?";
+  "不是正确的组织？";
 export const MULTI_ORG_FOOTER_NOT_RIGHT_ORG_RIGHT_TEXT = () =>
-  "Enter other URL";
+  "输入其他 URL";
 
 export const MULTI_ORG_FOOTER_NOT_PART_OF_ORG_LEFT_TEXT = () =>
-  "Not part of the organization?";
-export const MULTI_ORG_FOOTER_NOT_PART_OF_ORG_RIGHT_TEXT = () => "Sign up";
+  "不属于该组织？";
+export const MULTI_ORG_FOOTER_NOT_PART_OF_ORG_RIGHT_TEXT = () => "注册账号";
 
 export const MULTI_ORG_FOOTER_CREATE_ORG_LEFT_TEXT = () =>
-  "Looking to create one?";
+  "想创建自己的组织？";
 export const MULTI_ORG_FOOTER_CREATE_ORG_RIGHT_TEXT = () =>
-  "Create an organization";
+  "创建组织";
 
-export const PENDING_INVITATIONS = () => "Pending invitations";
+export const PENDING_INVITATIONS = () => "待处理的邀请";

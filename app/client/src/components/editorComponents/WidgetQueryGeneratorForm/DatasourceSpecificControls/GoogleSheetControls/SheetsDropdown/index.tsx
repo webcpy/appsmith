@@ -35,7 +35,7 @@ export default memo(function SheetsDropdown() {
           isValid={!error}
           onSelect={onSelect}
           options={options}
-          placeholder="Select sheet"
+          placeholder="选择工作表"
           showSearch
           value={selected}
         />

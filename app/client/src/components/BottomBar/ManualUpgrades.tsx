@@ -92,7 +92,7 @@ function UpdatesModal({
         onInteractOutside={(e) => e.preventDefault()}
         style={{ width: "640px" }}
       >
-        <ModalHeader>Product updates</ModalHeader>
+        <ModalHeader>产品更新</ModalHeader>
         <ModalBody id="manual-upgrades-modal">
           {updates.slice(applicationVersion - 1).map((update) => (
             <div className="" key={update.name}>
@@ -132,7 +132,7 @@ function UpdatesModal({
             }}
             size="md"
           >
-            Update
+            更新
           </Button>
         </ModalFooter>
       </ModalContent>
@@ -184,7 +184,7 @@ function ManualUpgrades(props: {
 
   const tooltipContent = (
     <div>
-      {`${latestVersion - applicationVersion} pending update(s)`}
+      {`${latestVersion - applicationVersion} 个待更新项`}
       <ul className="mt-1">
         {updates.slice(applicationVersion - 1).map((u) => (
           <li key={u.name}>{u.shortDesc}</li>

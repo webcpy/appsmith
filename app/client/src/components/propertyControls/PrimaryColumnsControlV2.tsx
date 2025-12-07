@@ -221,7 +221,7 @@ class PrimaryColumnsControlV2 extends BaseControl<ControlProps, State> {
               renderComponent={(props: any) =>
                 DraggableListCard({
                   ...props,
-                  placeholder: "Column title",
+                  placeholder: "列标题",
                 })
               }
               toggleCheckbox={this.toggleCheckbox}

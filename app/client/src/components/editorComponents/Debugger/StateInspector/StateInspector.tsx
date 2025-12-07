@@ -39,7 +39,7 @@ export const StateInspector = () => {
         <Flex p="spaces-3">
           <SearchInput
             onChange={setSearchTerm}
-            placeholder="Search entities"
+            placeholder="搜索实体"
             value={searchTerm}
           />
         </Flex>

@@ -164,7 +164,7 @@ function DataControlComponent(props: RenderComponentProps) {
             },
           }}
           mode={EditorModes.TEXT_WITH_BINDING}
-          placeholder="Series Name"
+          placeholder="系列名称"
           positionCursorInsideBinding
           size={EditorSize.EXTENDED}
           tabBehaviour={TabBehaviour.INPUT}

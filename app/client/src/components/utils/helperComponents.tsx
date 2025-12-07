@@ -59,7 +59,7 @@ export function BackButton({ goTo }: { goTo?: string }) {
       onClick={onBack}
       startIcon="back-control"
     >
-      Back
+      返回
     </StyledBackLink>
   );
 }

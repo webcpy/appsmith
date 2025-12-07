@@ -220,7 +220,7 @@ class PrimaryColumnsControlWDS extends BaseControl<ControlProps, State> {
                 DraggableListCard({
                   ...props,
                   showCheckbox: false,
-                  placeholder: "Column title",
+                  placeholder: "列标题",
                 })
               }
               toggleCheckbox={this.toggleCheckbox}

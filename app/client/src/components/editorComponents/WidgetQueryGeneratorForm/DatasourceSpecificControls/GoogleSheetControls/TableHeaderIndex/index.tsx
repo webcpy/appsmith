@@ -47,7 +47,7 @@ export default memo(function TableHeaderIndex() {
           isRequired
           labelPosition="top"
           onChange={onChange}
-          placeholder="Table header index"
+          placeholder="表头索引"
           size="md"
           type="number"
           value={value.toString()}

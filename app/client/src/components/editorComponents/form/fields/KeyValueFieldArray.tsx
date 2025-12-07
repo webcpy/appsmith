@@ -203,11 +203,11 @@ function KeyValueRow(props: Props & WrappedFieldArrayProps) {
                       border={CodeEditorBorder.ALL_SIDE}
                       className={`t--${field}.value.${index}`}
                       dataTreePath={`${props.dataTreePath}[${index}].value`}
-                      evaluatedPopUpLabel={"Value"}
+                      evaluatedPopUpLabel={"值"}
                       expected={expected}
                       hoverInteraction
                       name={`${field}.value`}
-                      placeholder={`Value ${index + 1}`}
+                      placeholder={`值 ${index + 1}`}
                       size={EditorSize.COMPACT_RETAIN_FORMATTING}
                       theme={props.theme}
                     />
@@ -225,7 +225,7 @@ function KeyValueRow(props: Props & WrappedFieldArrayProps) {
                           props.actionConfig[index].editable === undefined
                         )
                       }
-                      evaluatedPopUpLabel={"Value"}
+                      evaluatedPopUpLabel={"值"}
                       expected={expected}
                       name={`${field}.value`}
                       placeholder={

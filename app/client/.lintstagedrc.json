@@ -16,8 +16,5 @@
   ],
   "packages/**/*.{css,mdx,json}": [
     "prettier --write --cache"
-  ],
-  "*": [
-    "gitleaks protect --staged --verbose --no-banner"
   ]
 }

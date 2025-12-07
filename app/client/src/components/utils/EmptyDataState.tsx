@@ -24,8 +24,8 @@ const TableColumnEmptyWrapper = styled.div`
 function EmptyDataState() {
   return (
     <TableColumnEmptyWrapper>
-      <img alt="No data" src={NoDataImage} />
-      <div className="no-data-title">No data found</div>
+      <img alt="无数据" src={NoDataImage} />
+      <div className="no-data-title">未找到数据</div>
     </TableColumnEmptyWrapper>
   );
 }

@@ -165,7 +165,7 @@ class PrimaryColumnsControl extends BaseControl<ControlProps, State> {
               DraggableListCard({
                 ...props,
                 isDelete: false,
-                placeholder: "Column title",
+                placeholder: "列标题",
               })
             }
             toggleVisibility={this.toggleVisibility}

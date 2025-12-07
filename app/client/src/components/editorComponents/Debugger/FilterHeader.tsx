@@ -101,7 +101,7 @@ function FilterHeader(props: FilterHeaderProps) {
           className="debugger-search"
           data-testid="t--debugger-search"
           onChange={props.onChange}
-          placeholder="Filter"
+          placeholder="筛选"
           ref={searchRef}
           value={props.value}
         />

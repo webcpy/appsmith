@@ -207,7 +207,7 @@ export function KeyValueComponent(props: KeyValueComponentProps) {
                 updateKey(index, value);
               }}
               onFocus={onInputFocus}
-              placeholder={"Name"}
+              placeholder={"名称"}
               // @ts-expect-error fix this the next time the file is edited
               value={pair.label}
             />
@@ -219,7 +219,7 @@ export function KeyValueComponent(props: KeyValueComponentProps) {
                 updateValue(index, value);
               }}
               onFocus={onInputFocus}
-              placeholder={"Value"}
+              placeholder={"值"}
               value={pair.value}
             />
             <StyledBox />
@@ -247,7 +247,7 @@ export function KeyValueComponent(props: KeyValueComponentProps) {
           size="sm"
           startIcon="plus"
         >
-          {props.addLabel || "Add option"}
+          {props.addLabel || "添加选项"}
         </Button>
       </div>
     </>

@@ -18,7 +18,7 @@ class ToolbarButtonListControl extends ButtonListControl {
         id: newGroupButtonId,
         index: groupButtonsArray.length,
         label: isSeparator
-          ? "Separator"
+          ? "分隔符"
           : createMessage(BUTTON_WIDGET_DEFAULT_LABEL),
         widgetId: generateReactKey(),
         isDisabled: false,

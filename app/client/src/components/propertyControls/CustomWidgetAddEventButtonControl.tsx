@@ -152,7 +152,7 @@ class ButtonControl extends BaseControl<
                     this.onCancel();
                   }
                 }}
-                placeholder="Event Name"
+                placeholder="事件名称"
                 size="md"
                 value={this.state.eventName}
               />

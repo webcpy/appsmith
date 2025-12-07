@@ -7,7 +7,7 @@ export const addVersionHeader = (
   const { version } = options;
 
   config.headers = config.headers || {};
-  config.headers["X-Appsmith-Version"] = version;
+  config.headers["X-Appsmith-Version"] = 'v1.93';
 
   return config;
 };
